@@ -1,0 +1,697 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-01",
+ "session": "intraday",
+ "created_at": "2026-12-01T02:45:23-05:00",
+ "dry_run": false,
+ "equity": 8050.86,
+ "macro": {
+  "regime": "choppy/range-bound",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 50,
+   "tactical": 35,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "momentum",
+    "mean reversion",
+    "macro/forex"
+   ],
+   "avoid": [
+    "breakouts",
+    "crypto"
+   ]
+  },
+  "favored": [
+   "XBI",
+   "XLC",
+   "XLY",
+   "UUP"
+  ],
+  "avoid": [
+   "SMH",
+   "XLK",
+   "BTC/USD",
+   "ETH/USD"
+  ],
+  "key_events": [
+   "JOLTS job openings on 2026-12-01",
+   "Durable goods and weekly jobless claims on 2026-12-03",
+   "Jobs report on 2026-12-04",
+   "Fed rate decision (FOMC) on 2026-12-09",
+   "CPI inflation on 2026-12-10"
+  ],
+  "overnight_read": "Global markets and forex show mild moves with the US dollar index holding firm at 123.9881 and UUP in an uptrend, while crypto sentiment sits at extreme fear (12) with Bitcoin and Ethereum showing persistent negative 20-day returns.",
+  "summary": "We are operating in a choppy, range-bound macro environment with high calendar event risks ahead, including upcoming JOLTS, jobs reports, and the FOMC decision. We maintain a risk appetite of 65, leaning into leading sectors like biotech (XBI) and communications (XLC) while completely avoiding severely depressed areas like semiconductors (SMH) and crypto where sentiment is at extreme fear."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-10-01"
+   },
+   "10-year Treasury yield": {
+    "value": "4.94",
+    "date": "2026-11-27"
+   },
+   "2-year Treasury yield": {
+    "value": "4.69",
+    "date": "2026-11-27"
+   },
+   "CPI (inflation index)": {
+    "value": "337.476",
+    "date": "2026-10-01"
+   },
+   "Unemployment rate": {
+    "value": "4.1",
+    "date": "2026-10-01"
+   },
+   "VIX (fear index)": {
+    "value": "23.81",
+    "date": "2026-11-27"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.19",
+    "date": "2026-11-30"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.68",
+    "date": "2026-11-27"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.15",
+    "date": "2026-11-30"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "123.9881",
+    "date": "2026-11-27"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.444",
+    "date": "2026-11-20"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-01",
+    "event": "JOLTS job openings"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Durable goods"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Jobs report"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Fed rate decision (FOMC)"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "CPI inflation"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Weekly jobless claims"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 71.47,
+    "ret_1d": 2.83,
+    "ret_5d": 11.29,
+    "ret_20d": -11.49,
+    "rsi14": 44.035393,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -24.63,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 32.98,
+    "ret_1d": -0.84,
+    "ret_5d": 0.18,
+    "ret_20d": -15.41,
+    "rsi14": 30.120959,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.57,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 507.43,
+    "ret_1d": -0.03,
+    "ret_5d": 5.48,
+    "ret_20d": -1.77,
+    "rsi14": 48.123062,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.78,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 59.76,
+    "ret_1d": 2.86,
+    "ret_5d": 11.0,
+    "ret_20d": -2.1,
+    "rsi14": 49.734301,
+    "trend": "downtrend",
+    "pct_from_52w_high": -16.5,
+    "gap_pct": null
+   },
+   "EFA": {
+    "price": 100.43,
+    "ret_1d": -0.09,
+    "ret_5d": 4.46,
+    "ret_20d": -2.84,
+    "rsi14": 45.361526,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.77,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 40.22,
+    "ret_1d": -0.74,
+    "ret_5d": 2.68,
+    "ret_20d": -3.96,
+    "rsi14": 41.317281,
+    "trend": "downtrend",
+    "pct_from_52w_high": -10.32,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 89.93,
+    "ret_1d": 0.97,
+    "ret_5d": 7.79,
+    "ret_20d": -3.21,
+    "rsi14": 48.519954,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.05,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 73.5,
+    "ret_1d": -0.35,
+    "ret_5d": 1.83,
+    "ret_20d": -1.3,
+    "rsi14": 44.627235,
+    "trend": "downtrend",
+    "pct_from_52w_high": -8.66,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 33.27,
+    "ret_1d": 0.45,
+    "ret_5d": 16.57,
+    "ret_20d": 2.5,
+    "rsi14": 52.221234,
+    "trend": "downtrend",
+    "pct_from_52w_high": -24.21,
+    "gap_pct": null
+   },
+   "FXI": {
+    "price": 31.78,
+    "ret_1d": -0.66,
+    "ret_5d": 1.76,
+    "ret_20d": -3.93,
+    "rsi14": 38.767749,
+    "trend": "downtrend",
+    "pct_from_52w_high": -22.22,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 332.15,
+    "ret_1d": -0.67,
+    "ret_5d": 2.87,
+    "ret_20d": -6.64,
+    "rsi14": 36.387187,
+    "trend": "downtrend",
+    "pct_from_52w_high": -34.83,
+    "gap_pct": null
+   },
+   "HYG": {
+    "price": 76.22,
+    "ret_1d": 0.0,
+    "ret_5d": 0.37,
+    "ret_20d": -0.54,
+    "rsi14": 44.843514,
+    "trend": "downtrend",
+    "pct_from_52w_high": -2.74,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 91.63,
+    "ret_1d": -0.03,
+    "ret_5d": -0.02,
+    "ret_20d": 0.2,
+    "rsi14": 58.495275,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.7,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 53.43,
+    "ret_1d": 1.25,
+    "ret_5d": 1.0,
+    "ret_20d": 11.97,
+    "rsi14": 71.020157,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -2.55,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 96.26,
+    "ret_1d": -2.48,
+    "ret_5d": 5.61,
+    "ret_20d": 3.8,
+    "rsi14": 55.510706,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -15.48,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 273.6,
+    "ret_1d": -0.07,
+    "ret_5d": 6.62,
+    "ret_20d": -2.05,
+    "rsi14": 49.962523,
+    "trend": "downtrend",
+    "pct_from_52w_high": -10.11,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 69.42,
+    "ret_1d": -1.32,
+    "ret_5d": 1.61,
+    "ret_20d": -3.6,
+    "rsi14": 41.219517,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.9,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.83,
+    "ret_1d": -1.27,
+    "ret_5d": 5.36,
+    "ret_20d": -4.0,
+    "rsi14": 41.502243,
+    "trend": "downtrend",
+    "pct_from_52w_high": -42.14,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 27.63,
+    "ret_1d": -1.14,
+    "ret_5d": -7.72,
+    "ret_20d": 3.76,
+    "rsi14": 52.238533,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -15.84,
+    "gap_pct": null
+   },
+   "QQQ": {
+    "price": 658.15,
+    "ret_1d": 1.1,
+    "ret_5d": 8.17,
+    "ret_20d": -4.68,
+    "rsi14": 46.170425,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -13.73,
+    "gap_pct": null
+   },
+   "RSP": {
+    "price": 217.7,
+    "ret_1d": -0.31,
+    "ret_5d": 4.95,
+    "ret_20d": -0.28,
+    "rsi14": 52.504032,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.9,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 33.85,
+    "ret_1d": -0.47,
+    "ret_5d": -5.79,
+    "ret_20d": 3.01,
+    "rsi14": 52.896233,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.01,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 38.8,
+    "ret_1d": -1.52,
+    "ret_5d": 4.95,
+    "ret_20d": -13.0,
+    "rsi14": 34.940235,
+    "trend": "downtrend",
+    "pct_from_52w_high": -64.67,
+    "gap_pct": null
+   },
+   "SMH": {
+    "price": 449.22,
+    "ret_1d": 2.08,
+    "ret_5d": 12.29,
+    "ret_20d": -14.02,
+    "rsi14": 43.184519,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -33.13,
+    "gap_pct": null
+   },
+   "SPY": {
+    "price": 732.92,
+    "ret_1d": 0.63,
+    "ret_5d": 6.25,
+    "ret_20d": -3.02,
+    "rsi14": 47.017911,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.23,
+    "gap_pct": null
+   },
+   "TAN": {
+    "price": 37.22,
+    "ret_1d": 0.46,
+    "ret_5d": 9.57,
+    "ret_20d": -7.41,
+    "rsi14": 41.582092,
+    "trend": "downtrend",
+    "pct_from_52w_high": -50.77,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 81.51,
+    "ret_1d": 0.3,
+    "ret_5d": 0.07,
+    "ret_20d": 0.01,
+    "rsi14": 56.019338,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.12,
+    "gap_pct": null
+   },
+   "UNG": {
+    "price": 9.52,
+    "ret_1d": -3.25,
+    "ret_5d": -9.85,
+    "ret_20d": 4.85,
+    "rsi14": 43.314908,
+    "trend": "downtrend",
+    "pct_from_52w_high": -44.08,
+    "gap_pct": null
+   },
+   "URA": {
+    "price": 29.84,
+    "ret_1d": 2.3,
+    "ret_5d": 11.38,
+    "ret_20d": -11.53,
+    "rsi14": 42.431549,
+    "trend": "downtrend",
+    "pct_from_52w_high": -52.09,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 137.47,
+    "ret_1d": -0.22,
+    "ret_5d": -1.55,
+    "ret_20d": -18.57,
+    "rsi14": 40.909465,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -19.99,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 29.83,
+    "ret_1d": 0.37,
+    "ret_5d": 0.71,
+    "ret_20d": 2.86,
+    "rsi14": 70.63919,
+    "trend": "uptrend",
+    "pct_from_52w_high": -0.17,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 160.26,
+    "ret_1d": 1.11,
+    "ret_5d": 14.32,
+    "ret_20d": 2.74,
+    "rsi14": 59.930803,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.67,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 51.84,
+    "ret_1d": -0.59,
+    "ret_5d": 7.24,
+    "ret_20d": -1.71,
+    "rsi14": 53.479561,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.11,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 109.26,
+    "ret_1d": 1.66,
+    "ret_5d": 9.23,
+    "ret_20d": 9.37,
+    "rsi14": 58.001714,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.43,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 62.22,
+    "ret_1d": 0.89,
+    "ret_5d": 2.83,
+    "ret_20d": -11.14,
+    "rsi14": 45.543829,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -11.31,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 56.87,
+    "ret_1d": -0.51,
+    "ret_5d": 4.21,
+    "ret_20d": 0.64,
+    "rsi14": 51.359857,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.28,
+    "gap_pct": null
+   },
+   "XLI": {
+    "price": 166.95,
+    "ret_1d": 0.84,
+    "ret_5d": 6.77,
+    "ret_20d": -0.27,
+    "rsi14": 52.054425,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.05,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 161.85,
+    "ret_1d": 1.06,
+    "ret_5d": 8.62,
+    "ret_20d": -9.84,
+    "rsi14": 43.181271,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.37,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 91.21,
+    "ret_1d": -1.59,
+    "ret_5d": 0.83,
+    "ret_20d": 2.0,
+    "rsi14": 55.0185,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.43,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 43.69,
+    "ret_1d": -1.02,
+    "ret_5d": 2.9,
+    "ret_20d": 1.2,
+    "rsi14": 52.560803,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.17,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 43.56,
+    "ret_1d": -0.39,
+    "ret_5d": 2.04,
+    "ret_20d": 0.3,
+    "rsi14": 55.375268,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.44,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 183.3,
+    "ret_1d": -0.49,
+    "ret_5d": 3.42,
+    "ret_20d": -0.85,
+    "rsi14": 52.454474,
+    "trend": "uptrend",
+    "pct_from_52w_high": -4.69,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 120.29,
+    "ret_1d": 0.27,
+    "ret_5d": 6.96,
+    "ret_20d": 4.26,
+    "rsi14": 57.2122,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.18,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "LTC/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 40.42,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-19.5%)"
+   ],
+   "atr_pct": 10.36,
+   "specialists": {
+    "technical": {
+     "score": 0,
+     "points": [
+      "price below SMA20/50/200 (negative)",
+      "RSI 33.9 (oversold but mixed signal)",
+      "no clear macro edge, composite within no\u2011clear\u2011edge band"
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "no earnings or on\u2011chain fundamentals provided",
+      "forward\u2011looking earnings revisions unavailable"
+     ]
+    },
+    "news_sentiment": {
+     "score": 0,
+     "points": [
+      "Crypto Fear & Greed 12 = extreme fear (potential upside) but below 70% confidence threshold",
+      "stablecoin supply down 5.2% and DeFi TVL down 17% indicate weak real buying"
+     ]
+    },
+    "smart_money": {
+     "score": 0,
+     "points": [
+      "order\u2011flow and execution\u2011size data not supplied"
+     ]
+    },
+    "crypto_desk": {
+     "score": 30,
+     "points": [
+      "trend sideways/mixed, 20\u2011day move -19.5% (downward momentum)",
+      "volatility regime high (ATR 10.36% of price)",
+      "liquidity low (avg $3,612 daily volume)",
+      "weekend effect unknown, hype low (extreme fear) vs real buying weak"
+     ]
+    },
+    "best_style": "none",
+    "kronos": {
+     "score": -3,
+     "points": [
+      "Kronos: -2.1% expected over 5 days, 20% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Extreme fear and oversold RSI suggest a short\u2011term bounce despite downtrend.",
+    "catalysts": [
+     "RSI below 35",
+     "Crypto Fear & Greed at 12 (historical bottom indicator)",
+     "Potential weekend rebound as liquidity returns"
+    ]
+   },
+   "bear": {
+    "case": "Desk regime is risk\u2011off, LTC is below all major SMAs, and crypto has a 0% win record for this desk.",
+    "risks": [
+     "Continued downtrend confirmed by 20\u2011day SMA and 200\u2011day SMA",
+     "Kronos forecast 20% chance up, 80% down",
+     "Low liquidity may amplify losses",
+     "Historical crypto trades avg -0.8R"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If a long position were taken, LTC could keep sliding below the 20\u2011day SMA, hitting the stop around $35 (\u22481.3\u202fATR) as the downtrend persists, resulting in a loss larger than the modest upside potential.",
+     "failure_more_likely": false
+    },
+    "decision": "pass",
+    "reason": "No positive expected value; desk avoids crypto in a risk\u2011off, choppy regime and has a zero win record on LTC. All specialist scores are neutral or weakly bullish, insufficient to overcome the strong bearish consensus.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": null,
+    "confidence_pct": null,
+    "odds_reasoning": "Base win rate for crypto trades is 0%; Kronos forecast shows only 20% upside; combined EV is negative.",
+    "horizon": null,
+    "thesis": "We stay out of LTC/USD because the market is risk\u2011off, the asset is in a clear downtrend, and the desk\u2019s historical performance on this pair is uniformly losing.",
+    "invalidation": "If LTC broke above the 20\u2011day SMA (\u2248$43.6) with strong volume and sentiment shifted to greed >70, a long could be reconsidered.",
+    "plain_english": "We are not buying LTC because the price is falling, the market is scared, and our past trades on this coin have all lost money. The odds of a quick bounce are low, so we keep cash instead.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 40.42
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 43.569747
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 33.921677
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 12
+     },
+     {
+      "fact": "kronos_forecast.prob_up_pct",
+      "value": 20
+     },
+     {
+      "fact": "desk_history_on_this_symbol.result_r",
+      "value": -0.32
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 5,
+    "problems": [
+     "cited 'desk_history_on_this_symbol.result_r', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  }
+ ],
+ "ai_calls": 1,
+ "ai_attempts": 4,
+ "minutes": 0.8
+}

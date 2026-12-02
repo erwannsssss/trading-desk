@@ -1,0 +1,984 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-02",
+ "session": "intraday",
+ "created_at": "2026-12-02T09:36:13-05:00",
+ "dry_run": false,
+ "equity": 7940.16,
+ "macro": {
+  "regime": "choppy/range-bound",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 50,
+   "tactical": 35,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "momentum",
+    "breakouts",
+    "macro/forex"
+   ],
+   "avoid": [
+    "mean reversion",
+    "earnings plays"
+   ]
+  },
+  "favored": [
+   "XLC",
+   "XBI",
+   "XLY",
+   "UUP"
+  ],
+  "avoid": [
+   "SMH",
+   "KRE",
+   "XLE",
+   "GLD"
+  ],
+  "key_events": [
+   "Durable goods (2026-12-03)",
+   "Weekly jobless claims (2026-12-03)",
+   "Jobs report (2026-12-04)",
+   "Fed rate decision FOMC (2026-12-09)"
+  ],
+  "overnight_read": "The dollar index is firm at 123.9881 with UUP showing an uptrend and RSI at 72.58, indicating strong greenback momentum. Meanwhile, crypto sentiment remains in extreme fear with a fear and greed index of 12, and major cryptocurrencies like ETH and SOL remain in downtrends. Equity internals show 65.0 percent of measured stocks up today, led over the 20-day period by XLC and XBI.",
+  "summary": "Markets are exhibiting choppy, mixed conditions as investors await heavy upcoming macroeconomic data including the jobs report and the Fed rate decision. The dollar is showing strength while crypto remains depressed under extreme fear. Risk appetite is moderately aggressive at 65, focusing capital on leading sectors like communication services and biotech while avoiding lagging areas like semiconductors and regional banks."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "4.93",
+    "date": "2026-11-30"
+   },
+   "2-year Treasury yield": {
+    "value": "4.74",
+    "date": "2026-11-30"
+   },
+   "CPI (inflation index)": {
+    "value": "337.476",
+    "date": "2026-10-01"
+   },
+   "Unemployment rate": {
+    "value": "4.1",
+    "date": "2026-10-01"
+   },
+   "VIX (fear index)": {
+    "value": "21.96",
+    "date": "2026-11-30"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.19",
+    "date": "2026-11-30"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.6",
+    "date": "2026-11-30"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.15",
+    "date": "2026-11-30"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "123.9881",
+    "date": "2026-11-27"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.407",
+    "date": "2026-11-27"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-03",
+    "event": "Durable goods"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Jobs report"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Fed rate decision (FOMC)"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "CPI inflation"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Weekly jobless claims"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 73.81,
+    "ret_1d": 3.27,
+    "ret_5d": 6.42,
+    "ret_20d": -6.52,
+    "rsi14": 48.391474,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -22.16,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 33.15,
+    "ret_1d": 0.52,
+    "ret_5d": -1.95,
+    "ret_20d": -15.8,
+    "rsi14": 31.642513,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.16,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 509.16,
+    "ret_1d": 0.34,
+    "ret_5d": 2.69,
+    "ret_20d": -1.85,
+    "rsi14": 49.396235,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.46,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 59.88,
+    "ret_1d": -0.89,
+    "ret_5d": 5.63,
+    "ret_20d": -2.0,
+    "rsi14": 49.97445,
+    "trend": "downtrend",
+    "pct_from_52w_high": -16.33,
+    "gap_pct": -0.89
+   },
+   "EFA": {
+    "price": 101.0,
+    "ret_1d": 0.57,
+    "ret_5d": 2.27,
+    "ret_20d": -2.6,
+    "rsi14": 47.579732,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.25,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 40.42,
+    "ret_1d": 0.5,
+    "ret_5d": 0.82,
+    "ret_20d": -4.13,
+    "rsi14": 43.171392,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.88,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 90.89,
+    "ret_1d": 1.07,
+    "ret_5d": 4.59,
+    "ret_20d": -2.1,
+    "rsi14": 51.303926,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -9.09,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 73.24,
+    "ret_1d": -0.35,
+    "ret_5d": 0.69,
+    "ret_20d": -3.48,
+    "rsi14": 43.425873,
+    "trend": "downtrend",
+    "pct_from_52w_high": -8.98,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 32.39,
+    "ret_1d": -0.67,
+    "ret_5d": 10.55,
+    "ret_20d": 2.08,
+    "rsi14": 48.103249,
+    "trend": "downtrend",
+    "pct_from_52w_high": -26.22,
+    "gap_pct": -0.67
+   },
+   "FXI": {
+    "price": 31.75,
+    "ret_1d": -0.09,
+    "ret_5d": 0.38,
+    "ret_20d": -4.4,
+    "rsi14": 38.509181,
+    "trend": "downtrend",
+    "pct_from_52w_high": -22.3,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 336.83,
+    "ret_1d": 1.88,
+    "ret_5d": 3.5,
+    "ret_20d": -6.24,
+    "rsi14": 40.919856,
+    "trend": "downtrend",
+    "pct_from_52w_high": -33.92,
+    "gap_pct": 1.88
+   },
+   "HYG": {
+    "price": 76.24,
+    "ret_1d": 0.03,
+    "ret_5d": 0.14,
+    "ret_20d": -0.33,
+    "rsi14": 45.443112,
+    "trend": "downtrend",
+    "pct_from_52w_high": -2.72,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 90.52,
+    "ret_1d": -0.88,
+    "ret_5d": -0.89,
+    "ret_20d": -0.73,
+    "rsi14": 47.537172,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.54,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 52.97,
+    "ret_1d": -0.86,
+    "ret_5d": 1.59,
+    "ret_20d": 9.33,
+    "rsi14": 65.970164,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -2.98,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 94.8,
+    "ret_1d": -1.52,
+    "ret_5d": 1.61,
+    "ret_20d": -2.24,
+    "rsi14": 52.206869,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -16.76,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 275.52,
+    "ret_1d": 0.7,
+    "ret_5d": 3.68,
+    "ret_20d": -1.3,
+    "rsi14": 51.988224,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.48,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 68.89,
+    "ret_1d": -0.76,
+    "ret_5d": -0.93,
+    "ret_20d": -6.56,
+    "rsi14": 38.922065,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -11.58,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.71,
+    "ret_1d": -0.55,
+    "ret_5d": 1.4,
+    "ret_20d": -7.02,
+    "rsi14": 40.528751,
+    "trend": "downtrend",
+    "pct_from_52w_high": -42.46,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 27.32,
+    "ret_1d": 0.66,
+    "ret_5d": -4.11,
+    "ret_20d": 1.79,
+    "rsi14": 50.155282,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -16.78,
+    "gap_pct": 0.66
+   },
+   "QQQ": {
+    "price": 667.32,
+    "ret_1d": -0.4,
+    "ret_5d": 4.58,
+    "ret_20d": -2.62,
+    "rsi14": 48.858335,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.52,
+    "gap_pct": -0.4
+   },
+   "RSP": {
+    "price": 218.59,
+    "ret_1d": 0.41,
+    "ret_5d": 2.71,
+    "ret_20d": -0.63,
+    "rsi14": 54.003354,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.5,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 33.54,
+    "ret_1d": -0.92,
+    "ret_5d": -2.13,
+    "ret_20d": 1.54,
+    "rsi14": 50.091007,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.82,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 39.99,
+    "ret_1d": 2.49,
+    "ret_5d": 8.55,
+    "ret_20d": -10.82,
+    "rsi14": 39.596937,
+    "trend": "downtrend",
+    "pct_from_52w_high": -63.59,
+    "gap_pct": 2.49
+   },
+   "SMH": {
+    "price": 456.28,
+    "ret_1d": -2.32,
+    "ret_5d": 6.92,
+    "ret_20d": -12.0,
+    "rsi14": 45.094555,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -32.08,
+    "gap_pct": -2.32
+   },
+   "SPY": {
+    "price": 740.27,
+    "ret_1d": 0.17,
+    "ret_5d": 2.99,
+    "ret_20d": -1.87,
+    "rsi14": 50.113189,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.29,
+    "gap_pct": 0.17
+   },
+   "TAN": {
+    "price": 38.8,
+    "ret_1d": 4.25,
+    "ret_5d": 9.67,
+    "ret_20d": -7.77,
+    "rsi14": 47.25886,
+    "trend": "downtrend",
+    "pct_from_52w_high": -48.68,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 79.91,
+    "ret_1d": 0.04,
+    "ret_5d": -1.54,
+    "ret_20d": -1.09,
+    "rsi14": 46.245521,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.58,
+    "gap_pct": 0.04
+   },
+   "UNG": {
+    "price": 9.85,
+    "ret_1d": -0.1,
+    "ret_5d": -4.55,
+    "ret_20d": 7.89,
+    "rsi14": 47.729463,
+    "trend": "downtrend",
+    "pct_from_52w_high": -42.14,
+    "gap_pct": -0.1
+   },
+   "URA": {
+    "price": 30.49,
+    "ret_1d": 2.18,
+    "ret_5d": 7.47,
+    "ret_20d": -7.41,
+    "rsi14": 45.329306,
+    "trend": "downtrend",
+    "pct_from_52w_high": -51.04,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 143.55,
+    "ret_1d": 4.42,
+    "ret_5d": 7.64,
+    "ret_20d": -8.49,
+    "rsi14": 49.044066,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -16.45,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 29.91,
+    "ret_1d": 0.27,
+    "ret_5d": 0.44,
+    "ret_20d": 3.28,
+    "rsi14": 72.584343,
+    "trend": "uptrend",
+    "pct_from_52w_high": -0.08,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 160.36,
+    "ret_1d": 0.06,
+    "ret_5d": 8.97,
+    "ret_20d": 5.47,
+    "rsi14": 60.030863,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.61,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 51.7,
+    "ret_1d": -0.27,
+    "ret_5d": 3.61,
+    "ret_20d": -3.67,
+    "rsi14": 52.612254,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.36,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 110.89,
+    "ret_1d": 1.49,
+    "ret_5d": 7.04,
+    "ret_20d": 10.6,
+    "rsi14": 61.19318,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.07,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 63.09,
+    "ret_1d": 1.4,
+    "ret_5d": 5.38,
+    "ret_20d": -6.19,
+    "rsi14": 49.739853,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.07,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 57.19,
+    "ret_1d": 0.62,
+    "ret_5d": 1.92,
+    "ret_20d": 0.0,
+    "rsi14": 53.338419,
+    "trend": "uptrend",
+    "pct_from_52w_high": -4.75,
+    "gap_pct": 0.62
+   },
+   "XLI": {
+    "price": 170.02,
+    "ret_1d": 1.84,
+    "ret_5d": 4.65,
+    "ret_20d": 0.18,
+    "rsi14": 56.816003,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -9.41,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 165.54,
+    "ret_1d": 2.28,
+    "ret_5d": 1.95,
+    "ret_20d": -4.98,
+    "rsi14": 46.810032,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.55,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 90.52,
+    "ret_1d": -0.76,
+    "ret_5d": 0.15,
+    "ret_20d": -0.34,
+    "rsi14": 51.798033,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.17,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 43.56,
+    "ret_1d": -0.3,
+    "ret_5d": 1.54,
+    "ret_20d": -0.18,
+    "rsi14": 51.230819,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.45,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 43.89,
+    "ret_1d": 0.76,
+    "ret_5d": 1.32,
+    "ret_20d": 0.5,
+    "rsi14": 59.060759,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.74,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 180.79,
+    "ret_1d": -1.37,
+    "ret_5d": 0.76,
+    "ret_20d": -2.06,
+    "rsi14": 47.482515,
+    "trend": "uptrend",
+    "pct_from_52w_high": -6.0,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 121.41,
+    "ret_1d": 0.93,
+    "ret_5d": 3.83,
+    "ret_20d": 2.75,
+    "rsi14": 59.403811,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -2.28,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "RKT",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 16.09,
+   "why_scanned": [
+    "one of today's most-traded stocks"
+   ],
+   "setups": [
+    "breakout above 20-day high",
+    "strong 20-day move (+16.5%)",
+    "pre-market gap +6.8%"
+   ],
+   "atr_pct": 4.06,
+   "specialists": {
+    "technical": {
+     "score": 70,
+     "points": [
+      "price > sma20 (16.09 > 14.405)",
+      "price > sma50 (16.09 > 12.7726)",
+      "price > sma200 (16.09 > 14.02845)",
+      "rsi14 68.83 (near overbought but still bullish)",
+      "breakout above 20\u2011day high (price 16.09 > high_20 15.4)",
+      "vol_ratio 1.7 (strong volume)"
+     ]
+    },
+    "fundamental": {
+     "score": 45,
+     "points": [
+      "eps_growth_yoy_pct 393.33 (very high growth)",
+      "revenue_growth_yoy_pct 93.98 (strong growth)",
+      "analyst_target_upside_pct -8.9 (target below price)",
+      "pe_ratio 32.796 (expensive vs growth)",
+      "short_pct_of_float 8.9 (moderate short pressure)",
+      "short_volume_pct_latest 56.7 (high short\u2011sale activity)"
+     ]
+    },
+    "news_sentiment": {
+     "score": 60,
+     "points": [
+      "headline: Rocket Companies to join S&P 500 (positive index inclusion)",
+      "options put_call_volume_ratio 0.08 (calls dominate)",
+      "short_volume high but news bullish",
+      "no negative news spikes"
+     ]
+    },
+    "smart_money": {
+     "score": 40,
+     "points": [
+      "short_volume_pct_latest 56.7 (large short\u2011sale flow)",
+      "short_volume_pct_5d_avg 52.9 (consistent short pressure)",
+      "no large block trades reported"
+     ]
+    },
+    "event_desk": {
+     "score": 55,
+     "points": [
+      "upcoming earnings not within next 5 days (no earnings play)",
+      "recent surprise EPS +3.4% (Sept) and +26.4% (Mar) show volatility",
+      "price already gap up 6.8% pre\u2011market",
+      "risk of gap\u2011down if S&P addition stalls"
+     ]
+    },
+    "best_style": "breakout",
+    "kronos": {
+     "score": -3,
+     "points": [
+      "Kronos: -2.9% expected over 5 days, 30% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Technical breakout, strong volume, high growth fundamentals and positive index\u2011inclusion news suggest upside.",
+    "catalysts": [
+     "breakout above 20\u2011day high",
+     "S&P 500 addition",
+     "rapid earnings\u2011growth history"
+    ]
+   },
+   "bear": {
+    "case": "Valuation is stretched, analyst target implies downside, short\u2011interest and short\u2011sale volume are elevated, and Kronos forecasts a 2.85% drop.",
+    "risks": [
+     "potential short squeeze on positive news",
+     "high beta (2.27) could amplify reversals",
+     "price already near breakout may be exhausted"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "The stock could rally sharply on the S&P 500 inclusion, triggering a short squeeze as short sellers scramble to cover, pushing price well above the entry and invalidating the stop.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Conflicting signals (bullish breakout vs bearish valuation and Kronos down forecast) give a negative expected value; the desk's edge for short/fade is poor and the risk of a rapid upside move is high.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base short/fade win rate 12% and Kronos 30% up probability make the trade EV negative.",
+    "horizon": null,
+    "thesis": "No trade is taken on RKT today; the upside upside from index inclusion outweighs the modest downside forecast, and the desk's historical short/fade performance is weak.",
+    "invalidation": "If price breaks above 16.50 with volume >2\u00d7 average, consider a long entry.",
+    "plain_english": "We skip trading RKT because the chances of it moving up on the news are higher than the modest expected drop. Shorting would be risky and our past short trades have lost money. If the price jumps past $16.50 on strong volume, we might reconsider a long.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 16.09
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 68.829857
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 8.83
+     },
+     {
+      "fact": "kronos_forecast.direction",
+      "value": "down"
+     },
+     {
+      "fact": "short_interest_and_analysts.short_pct_of_float",
+      "value": 8.9
+     },
+     {
+      "fact": "news[0].headline",
+      "value": "Rocket Companies to Join S&P 500"
+     }
+    ],
+    "base_win_pct": 31,
+    "base_trades": 13
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 4,
+    "problems": [
+     "cited 'kronos_forecast.direction', which isn't in the data",
+     "cited 'news[0].headline', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "SNOW",
+   "venue": "alpaca",
+   "asset": "stock",
+   "status": "error",
+   "error": "All AI models failed:\ngemini-3.8-flash: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current us"
+  },
+  {
+   "symbol": "IREN",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 15.21,
+   "why_scanned": [
+    "one of today's most-traded stocks"
+   ],
+   "setups": [
+    "strong 20-day move (-37.8%)",
+    "pre-market gap -3.6%"
+   ],
+   "atr_pct": 15.7,
+   "specialists": {
+    "technical": {
+     "score": 45,
+     "points": [
+      "RSI 39.03 (oversold) suggests bullish but price below SMA20 (16.73) and SMA50 (26.76) with strong downtrend, neutralizing signal"
+     ]
+    },
+    "fundamental": {
+     "score": 30,
+     "points": [
+      "Revenue growth -5.12% QoQ, net margin -194.36%, ROE -37.31%, debt/equity 1.995 and beta 4.53 indicate weak fundamentals"
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "No news or sentiment data available, neutral"
+     ]
+    },
+    "smart_money": {
+     "score": 40,
+     "points": [
+      "Short interest 28.3% of float and short volume 43.7% indicate bearish pressure but no order\u2011flow imbalance data"
+     ]
+    },
+    "event_desk": {
+     "score": 35,
+     "points": [
+      "Recent earnings showed huge negative surprises (e.g., -256% Q2), risk of a gap down; no upcoming earnings, so trade reaction rather than hold"
+     ]
+    },
+    "best_style": "short_fade",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -4.9% expected over 5 days, 35% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Bull sees a potential bounce because the RSI is deep in oversold territory and volume ratio 1.12 hints at buying interest, but the overall downtrend and weak fundamentals limit conviction",
+    "catalysts": [
+     "RSI 39.03 (oversold)",
+     "Volume ratio 1.12 (slightly above average)"
+    ]
+   },
+   "bear": {
+    "case": "Bear points to the crushing combination of a 28.3% short\u2011float, 43.7% short\u2011volume, deteriorating earnings and a 4.53 beta that amplifies downside moves, arguing the stock is primed for further decline",
+    "risks": [
+     "Potential short\u2011squeeze if unexpected positive news arrives",
+     "Rapid price spikes could trigger stop loss"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A sudden positive catalyst (e.g., unexpected earnings beat) triggers a rapid short\u2011squeeze, driving the price above the stop level and forcing a loss; alternatively, the stock gaps lower past the stop before the trade can be entered, erasing the edge",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "All quantitative signals (low short\u2011fade win rate 12%, Kronos down probability 65% with weak signal strength 0.38, and no strong macro or sentiment edge) give a negative expected value; the desk\u2019s historical record on similar setups is poor, so the prudent action is to stay out",
+    "bucket": null,
+    "style": null,
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base win rate for short/fade is 12% and Kronos only shows a modest 65% down probability; combined with weak fundamentals the EV is negative",
+    "horizon": "1-5 days",
+    "thesis": "Given the heavy downtrend, weak fundamentals, and high short interest, the stock lacks a reliable upside catalyst; the risk of a short\u2011squeeze or unexpected positive news outweighs the modest bearish bias, so we avoid a position",
+    "invalidation": "If the stock breaks above the 20\u2011day SMA (16.73) with strong volume, the bearish thesis is invalidated",
+    "plain_english": "The stock is falling fast and its financials are weak, but there\u2019s a big chance it could jump higher if good news appears. Because we can\u2019t be sure the price will keep falling, we decide not to trade it right now. In trading, a \"stop\" is a price that limits loss, and a \"short\" means betting the price will go down.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 39.028483
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 16.73025
+     },
+     {
+      "fact": "fundamentals.net_margin_pct",
+      "value": -194.36
+     },
+     {
+      "fact": "short_interest_and_analysts.short_pct_of_float",
+      "value": 28.3
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 11.77
+     }
+    ],
+    "base_win_pct": 31,
+    "base_trades": 13
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "XYZ",
+   "venue": "alpaca",
+   "asset": "stock",
+   "status": "error",
+   "error": "All AI models failed:\ngroq:openai/gpt-oss-120b: Groq rate limit (retry in 52s)\ngroq:qwen/qwen3.8-27b: Groq error 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m50794gmebsrgzvym9p211h9` service tier `on_demand` on input tokens per minute (ITPM): Limit"
+  },
+  {
+   "symbol": "MU",
+   "venue": "alpaca",
+   "asset": "stock",
+   "status": "error",
+   "error": "All AI models failed:\ngroq:openai/gpt-oss-120b: Groq error 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50794gmebsrgzvym9p211h9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9603,\ngroq:qwen/qwen3.8-27b: Groq error 4"
+  },
+  {
+   "symbol": "BTC/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 59344.239,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-16.9%)"
+   ],
+   "atr_pct": 4.61,
+   "specialists": {
+    "technical": {
+     "score": 2,
+     "points": [
+      "RSI14 28 (oversold but price below SMA20/50/200)",
+      "trend sideways/mixed with -16.9% 20\u2011day move",
+      "macro dollar strength suggests risk\u2011off"
+     ]
+    },
+    "fundamental": {
+     "score": 2,
+     "points": [
+      "Macro risk flags: dollar index firm, crypto fear index 12",
+      "no earnings or sector fundamentals for BTC"
+     ]
+    },
+    "news_sentiment": {
+     "score": 2,
+     "points": [
+      "Crypto fear\u2011greed index 12 extreme fear",
+      "vol_ratio 0.1 indicates low trading volume"
+     ]
+    },
+    "smart_money": {
+     "score": 5,
+     "points": [
+      "Futures spec net long 15.1% of open interest",
+      "weekly change +7.2 pts suggests bullish positioning"
+     ]
+    },
+    "crypto_desk": {
+     "score": 3,
+     "points": [
+      "Trend sideways, RSI low, volatility regime 4.61% ATR",
+      "Liquidity low, weekend effect unclear, hype low"
+     ]
+    },
+    "best_style": "quant_momentum",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: -0.0% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Bull argues that extreme fear and oversold RSI signal a potential bottom; price is near 20\u2011day low and could attract short\u2011cover rally; low volatility may allow a quick bounce.",
+    "catalysts": [
+     "Short\u2011covering pressure",
+     "Potential inflow from stablecoin supply decline",
+     "Speculative buying on low liquidity"
+    ]
+   },
+   "bear": {
+    "case": "Bear highlights that BTC is well below its 20\u2011day, 50\u2011day and 200\u2011day SMAs, the dollar is strong, and sentiment is at extreme fear, indicating continued downside; low volume and liquidity increase risk of further drops.",
+    "risks": [
+     "Break of 20\u2011day low 55120.65",
+     "Continued risk\u2011off macro environment",
+     "Speculators could unwind long positions"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If we entered a long, the price could slide further below the 20\u2011day low as the strong dollar and extreme fear persist, hitting the stop and eroding capital.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "All indicators point bearish and the expected value of a long is negative; the desk's crypto win rate is 0%, and no strong edge exists.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base win rate for crypto trades is 0%; combined bearish technical, macro and sentiment signals give <40% chance of upside",
+    "horizon": "",
+    "thesis": "No trade taken due to negative expected value and lack of conviction.",
+    "invalidation": "",
+    "plain_english": "We are not buying Bitcoin because it is far below its moving averages, the dollar is strong, and market sentiment is extremely fearful. These factors suggest the price will likely keep falling, so taking a long position would have a negative expected return.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 28.014642
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 61590.9829
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 71922.50803
+     },
+     {
+      "fact": "technicals.sma200",
+      "value": 71310.166538
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 12
+     },
+     {
+      "fact": "futures_positioning.BITCOIN.spec_net_pct_of_open_interest",
+      "value": 15.1
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "USD_MXN",
+   "venue": "oanda",
+   "asset": "forex",
+   "status": "error",
+   "error": "All AI models failed:\ngroq:openai/gpt-oss-120b: Groq rate limit (retry in 44s)"
+  }
+ ],
+ "ai_calls": 3,
+ "ai_attempts": 28,
+ "minutes": 8.2
+}

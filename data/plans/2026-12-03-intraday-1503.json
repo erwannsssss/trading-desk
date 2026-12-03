@@ -1,0 +1,863 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-03",
+ "session": "intraday",
+ "created_at": "2026-12-03T15:03:11-05:00",
+ "dry_run": false,
+ "equity": 7954.27,
+ "macro": {
+  "regime": "choppy/range-bound",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 50,
+   "tactical": 35,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "mean reversion",
+    "macro/forex",
+    "momentum"
+   ],
+   "avoid": [
+    "breakouts",
+    "earnings plays"
+   ]
+  },
+  "favored": [
+   "XLU",
+   "XLV",
+   "GLD",
+   "UUP"
+  ],
+  "avoid": [
+   "SMH",
+   "XLK",
+   "BTC/USD",
+   "ETH/USD"
+  ],
+  "key_events": [
+   "Durable goods (2026-12-03)",
+   "Weekly jobless claims (2026-12-03)",
+   "Jobs report (2026-12-04)",
+   "Fed rate decision FOMC (2026-12-09)"
+  ],
+  "overnight_read": "Crypto markets are experiencing heavy liquidation with Bitcoin down -10.66% and extreme fear at 13, while the US dollar index remains strong near 123.99 and equities hover with mixed intraday futures signals ahead of key employment data.",
+  "summary": "Markets are navigating a choppy macro backdrop with elevated yields at 5.06% and extreme fear in crypto, prompting a defensive yet active posture. We maintain a risk appetite of 65, focusing capital into defensive sectors like utilities and healthcare while avoiding battered tech and crypto assets. Key upcoming labor data and the impending FOMC rate decision dictate a disciplined approach with tight risk controls."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "5.06",
+    "date": "2026-12-01"
+   },
+   "2-year Treasury yield": {
+    "value": "4.84",
+    "date": "2026-12-01"
+   },
+   "CPI (inflation index)": {
+    "value": "337.476",
+    "date": "2026-10-01"
+   },
+   "Unemployment rate": {
+    "value": "4.1",
+    "date": "2026-10-01"
+   },
+   "VIX (fear index)": {
+    "value": "18.38",
+    "date": "2026-12-02"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.21",
+    "date": "2026-12-02"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.48",
+    "date": "2026-12-02"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.16",
+    "date": "2026-12-02"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "123.9881",
+    "date": "2026-11-27"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.407",
+    "date": "2026-11-27"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-03",
+    "event": "Durable goods"
+   },
+   {
+    "date": "2026-12-03",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Jobs report"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "Fed rate decision (FOMC)"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "CPI inflation"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Weekly jobless claims"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 74.5,
+    "ret_1d": -0.39,
+    "ret_5d": 10.6,
+    "ret_20d": -7.3,
+    "rsi14": 49.605638,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -21.43,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 33.805,
+    "ret_1d": 0.46,
+    "ret_5d": 3.98,
+    "ret_20d": -12.4,
+    "rsi14": 37.401131,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.58,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 511.415,
+    "ret_1d": -0.23,
+    "ret_5d": 2.02,
+    "ret_20d": -3.96,
+    "rsi14": 50.977792,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.04,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 60.4,
+    "ret_1d": 0.73,
+    "ret_5d": 7.09,
+    "ret_20d": -1.98,
+    "rsi14": 51.619626,
+    "trend": "downtrend",
+    "pct_from_52w_high": -15.61,
+    "gap_pct": null
+   },
+   "EFA": {
+    "price": 101.905,
+    "ret_1d": 0.04,
+    "ret_5d": 2.75,
+    "ret_20d": -3.61,
+    "rsi14": 50.994525,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.41,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 40.525,
+    "ret_1d": -0.04,
+    "ret_5d": 1.11,
+    "ret_20d": -6.84,
+    "rsi14": 44.189354,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.64,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 91.63,
+    "ret_1d": 0.45,
+    "ret_5d": 5.02,
+    "ret_20d": -2.38,
+    "rsi14": 53.48126,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.35,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 73.015,
+    "ret_1d": -1.62,
+    "ret_5d": -0.44,
+    "ret_20d": -4.37,
+    "rsi14": 43.344887,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.26,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 31.25,
+    "ret_1d": -2.98,
+    "ret_5d": 3.61,
+    "ret_20d": -3.1,
+    "rsi14": 43.144662,
+    "trend": "downtrend",
+    "pct_from_52w_high": -28.82,
+    "gap_pct": null
+   },
+   "FXI": {
+    "price": 31.185,
+    "ret_1d": -1.81,
+    "ret_5d": -0.37,
+    "ret_20d": -9.84,
+    "rsi14": 33.675317,
+    "trend": "downtrend",
+    "pct_from_52w_high": -23.68,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 344.18,
+    "ret_1d": 2.61,
+    "ret_5d": 5.11,
+    "ret_20d": -7.6,
+    "rsi14": 46.579183,
+    "trend": "downtrend",
+    "pct_from_52w_high": -32.47,
+    "gap_pct": null
+   },
+   "HYG": {
+    "price": 76.325,
+    "ret_1d": -0.01,
+    "ret_5d": 0.26,
+    "ret_20d": -1.03,
+    "rsi14": 48.029621,
+    "trend": "downtrend",
+    "pct_from_52w_high": -2.61,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 90.43,
+    "ret_1d": 0.02,
+    "ret_5d": -1.44,
+    "ret_20d": -1.01,
+    "rsi14": 46.539087,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.64,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 52.475,
+    "ret_1d": -0.62,
+    "ret_5d": -1.36,
+    "ret_20d": 4.89,
+    "rsi14": 60.714455,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.88,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 94.15,
+    "ret_1d": -0.45,
+    "ret_5d": -4.26,
+    "ret_20d": -6.13,
+    "rsi14": 50.686886,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -17.33,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 276.02,
+    "ret_1d": -0.34,
+    "ret_5d": 2.66,
+    "ret_20d": -2.82,
+    "rsi14": 52.341448,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.32,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 67.025,
+    "ret_1d": -2.08,
+    "ret_5d": -4.02,
+    "ret_20d": -9.58,
+    "rsi14": 31.808625,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -13.97,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.295,
+    "ret_1d": -2.09,
+    "ret_5d": 0.59,
+    "ret_20d": -12.44,
+    "rsi14": 37.218386,
+    "trend": "downtrend",
+    "pct_from_52w_high": -43.56,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 27.12,
+    "ret_1d": -0.66,
+    "ret_5d": -5.44,
+    "ret_20d": 1.95,
+    "rsi14": 48.717691,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -17.39,
+    "gap_pct": null
+   },
+   "QQQ": {
+    "price": 670.14,
+    "ret_1d": 0.58,
+    "ret_5d": 5.71,
+    "ret_20d": -3.15,
+    "rsi14": 49.759895,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.15,
+    "gap_pct": null
+   },
+   "RSP": {
+    "price": 219.57,
+    "ret_1d": -0.02,
+    "ret_5d": 1.78,
+    "ret_20d": -1.68,
+    "rsi14": 55.634413,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.07,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 33.62,
+    "ret_1d": 0.21,
+    "ret_5d": -2.72,
+    "ret_20d": 3.73,
+    "rsi14": 50.863947,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.61,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 41.81,
+    "ret_1d": 3.88,
+    "ret_5d": 12.7,
+    "ret_20d": -11.34,
+    "rsi14": 45.984199,
+    "trend": "downtrend",
+    "pct_from_52w_high": -61.93,
+    "gap_pct": null
+   },
+   "SMH": {
+    "price": 464.83,
+    "ret_1d": 2.07,
+    "ret_5d": 10.03,
+    "ret_20d": -7.82,
+    "rsi14": 47.08253,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -30.81,
+    "gap_pct": null
+   },
+   "SPY": {
+    "price": 737.64,
+    "ret_1d": -0.17,
+    "ret_5d": 2.92,
+    "ret_20d": -3.8,
+    "rsi14": 48.96458,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.63,
+    "gap_pct": null
+   },
+   "TAN": {
+    "price": 39.65,
+    "ret_1d": 2.56,
+    "ret_5d": 12.77,
+    "ret_20d": -13.41,
+    "rsi14": 50.301898,
+    "trend": "downtrend",
+    "pct_from_52w_high": -47.55,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 79.92,
+    "ret_1d": 0.15,
+    "ret_5d": -2.43,
+    "ret_20d": -1.85,
+    "rsi14": 46.480047,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.57,
+    "gap_pct": null
+   },
+   "UNG": {
+    "price": 10.27,
+    "ret_1d": 4.05,
+    "ret_5d": -0.29,
+    "ret_20d": 10.79,
+    "rsi14": 53.090482,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -39.68,
+    "gap_pct": null
+   },
+   "URA": {
+    "price": 31.17,
+    "ret_1d": 1.66,
+    "ret_5d": 12.49,
+    "ret_20d": -4.68,
+    "rsi14": 48.422971,
+    "trend": "downtrend",
+    "pct_from_52w_high": -49.95,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 140.21,
+    "ret_1d": -3.61,
+    "ret_5d": 0.23,
+    "ret_20d": -3.58,
+    "rsi14": 45.339233,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.4,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 30.02,
+    "ret_1d": 0.2,
+    "ret_5d": 1.42,
+    "ret_20d": 3.88,
+    "rsi14": 75.126806,
+    "trend": "uptrend",
+    "pct_from_52w_high": -0.07,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 164.25,
+    "ret_1d": -0.02,
+    "ret_5d": 4.89,
+    "ret_20d": 3.24,
+    "rsi14": 63.784524,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.32,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 52.115,
+    "ret_1d": 1.08,
+    "ret_5d": 1.77,
+    "ret_20d": -3.31,
+    "rsi14": 55.006391,
+    "trend": "uptrend",
+    "pct_from_52w_high": -4.6,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 108.48,
+    "ret_1d": -1.89,
+    "ret_5d": 2.94,
+    "ret_20d": 3.35,
+    "rsi14": 54.197955,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -9.08,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 62.925,
+    "ret_1d": -1.12,
+    "ret_5d": 3.33,
+    "ret_20d": -0.94,
+    "rsi14": 48.837087,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.3,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 56.475,
+    "ret_1d": -1.28,
+    "ret_5d": -0.06,
+    "ret_20d": -4.6,
+    "rsi14": 48.588881,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.94,
+    "gap_pct": null
+   },
+   "XLI": {
+    "price": 172.49,
+    "ret_1d": 0.94,
+    "ret_5d": 5.85,
+    "ret_20d": 1.79,
+    "rsi14": 60.39486,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.1,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 166.58,
+    "ret_1d": 1.53,
+    "ret_5d": 6.93,
+    "ret_20d": -5.62,
+    "rsi14": 48.106487,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.04,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 91.6,
+    "ret_1d": -0.08,
+    "ret_5d": -0.76,
+    "ret_20d": -0.37,
+    "rsi14": 56.031537,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.01,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 43.78,
+    "ret_1d": -0.02,
+    "ret_5d": -0.18,
+    "ret_20d": -2.97,
+    "rsi14": 53.359014,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.97,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 44.645,
+    "ret_1d": 0.33,
+    "ret_5d": 2.37,
+    "ret_20d": 2.37,
+    "rsi14": 66.067583,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.13,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 182.09,
+    "ret_1d": -0.95,
+    "ret_5d": -0.87,
+    "ret_20d": -3.99,
+    "rsi14": 49.876924,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.32,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 120.52,
+    "ret_1d": -0.69,
+    "ret_5d": 2.58,
+    "ret_20d": -1.48,
+    "rsi14": 56.736339,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.99,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "NOW",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 87.575,
+   "why_scanned": [
+    "trending on Reddit (#27)"
+   ],
+   "setups": [
+    "strong 20-day move (-19.5%)"
+   ],
+   "atr_pct": 5.82,
+   "specialists": {
+    "technical": {
+     "score": 45,
+     "points": [
+      "RSI 27.77 indicates deep oversold condition",
+      "Price 87.58 is below SMA20 94.95 and SMA50 120.16",
+      "20\u2011day move down 19.5% shows strong downside momentum"
+     ]
+    },
+    "fundamental": {
+     "score": 48,
+     "points": [
+      "EPS growth YoY -16.02% signals earnings weakness",
+      "Revenue growth YoY 21.82% provides some top\u2011line upside",
+      "PE ratio 64.68 is very high for a downtrend stock"
+     ]
+    },
+    "news_sentiment": {
+     "score": 52,
+     "points": [
+      "Reddit rank improved to 27 with 22 mentions today",
+      "Recent partnership with TBM Council adds positive narrative",
+      "Sentiment scores not above 70% threshold for a directional call"
+     ]
+    },
+    "smart_money": {
+     "score": 48,
+     "points": [
+      "Short\u2011volume latest 21.6% above normal market\u2011making range",
+      "No large block trades reported",
+      "Order\u2011flow imbalance data unavailable"
+     ]
+    },
+    "event_desk": {
+     "score": 60,
+     "points": [
+      "No earnings release imminent, so no gap risk",
+      "Recent news already priced in partnership announcement",
+      "Recommendation: hold through event, trade on price reaction"
+     ]
+    },
+    "best_style": "mean_reversion_long",
+    "kronos": {
+     "score": 5,
+     "points": [
+      "Kronos: +5.5% expected over 5 days, 100% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "The stock is deeply oversold with RSI 27 and price well under its 20\u2011day SMA, while a new partnership provides a catalyst and Kronos forecasts a 5.5% upside.",
+    "catalysts": [
+     "TBM Council partnership announcement",
+     "Kronos forecast direction up with 5.47% expected move",
+     "Reddit buzz up to rank 27"
+    ]
+   },
+   "bear": {
+    "case": "Despite the oversold signal, NOW remains in a long\u2011term downtrend, has a sky\u2011high PE, negative EPS growth, and elevated short\u2011sale activity that could push it lower.",
+    "risks": [
+     "Downtrend confirmed by SMA20/50/200 all above price",
+     "High short\u2011sale volume 21.6% suggests bearish pressure",
+     "Valuation (PE 64.68) is stretched for a falling stock"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If the stock continues its multi\u2011month decline, the price could break below the 20\u2011day low of 86.85 and trigger stop\u2011losses, leading to a loss as the anticipated catalyst fails to lift sentiment.",
+     "failure_more_likely": false
+    },
+    "decision": "long",
+    "reason": "Oversold technicals plus a concrete partnership catalyst give a modest edge despite the broader downtrend.",
+    "bucket": "core",
+    "style": "mean_reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": 87.58,
+    "stop": 79.9,
+    "target": 92.7,
+    "conviction": 6,
+    "confidence_pct": 55,
+    "odds_reasoning": "Back\u2011tested oversold long setups win 60.6% (avg R\u202f0.375); adjusting for downtrend and modest news gives ~55% confidence",
+    "horizon": "1-5 days",
+    "thesis": "NOW is trading far below its 20\u2011day SMA with RSI at 27, indicating deep oversold conditions. A new multi\u2011year partnership with the TBM Council adds a tangible catalyst. Kronos forecasts a 5.5% upside, and the stock\u2019s implied move is ~6.4%, supporting a short\u2011term bounce target around $92.7. A stop at $79.9 protects against a breakdown below the 20\u2011day low.",
+    "invalidation": "Price falls below $79.9 or breaches the 20\u2011day low of $86.85 with volume confirming a breakdown",
+    "plain_english": "The stock looks very cheap right now (RSI low) and is below its short\u2011term average. A new partnership could push it up a bit. We\u2019ll buy at about $87.6, aim for $92.7, and sell if it drops to $79.9. This is a short\u2011term trade lasting a few days.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 27.772554
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 94.95025
+     },
+     {
+      "fact": "technicals.price",
+      "value": 87.575
+     },
+     {
+      "fact": "technicals.atr14",
+      "value": 5.095468
+     },
+     {
+      "fact": "fundamentals.eps_growth_yoy_pct",
+      "value": -16.02
+     },
+     {
+      "fact": "fundamentals.revenue_growth_yoy_pct",
+      "value": 21.82
+     },
+     {
+      "fact": "short_volume.short_volume_pct_latest",
+      "value": 21.6
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 6.39
+     },
+     {
+      "fact": "kronos_forecast.expected_move_pct",
+      "value": 5.47
+     },
+     {
+      "fact": "reddit.rank",
+      "value": 27
+     }
+    ],
+    "reach_odds": {
+     "target_distance_atr": 1.15,
+     "holding_days": 5,
+     "reached_pct": 36.4,
+     "windows": 495
+    },
+    "base_win_pct": 31,
+    "base_trades": 13,
+    "reward_to_risk": 0.67,
+    "confidence_used_pct": 41.4,
+    "expected_r": -0.31
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 10,
+    "problems": [
+     "reward-to-risk is only 0.67",
+     "negative expected value (-0.31R: 41.4% to make 0.67x the risk)"
+    ]
+   },
+   "kronos_odds": {
+    "expected_r": 0.15,
+    "model_expected_r": 0.48,
+    "target_first_pct": 70,
+    "stop_first_pct": 5,
+    "paths": 20
+   },
+   "status": "blocked_by_fact_check"
+  },
+  {
+   "symbol": "SNOW",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 288.6,
+   "why_scanned": [
+    "trending on Reddit (#10)"
+   ],
+   "setups": [
+    "volume surge (2.62x normal)"
+   ],
+   "atr_pct": 5.83,
+   "specialists": {
+    "technical": {
+     "score": 50,
+     "points": [
+      "RSI14 is 48.58, residing squarely in the neutral band.",
+      "Price is trading between the 20-day SMA (282.22) and 50-day SMA (310.6518), representing a choppy sideways/mixed trend.",
+      "Composite technical score falls inside the predefined no-clear-edge 45-55% confidence band, requiring a neutral stance."
+     ]
+    },
+    "fundamental": {
+     "score": 5,
+     "points": [
+      "Robust YoY revenue growth of 32.04% and last quarter growth of 35.09%.",
+      "Net margin remains negative at -20.07% with a price-to-sales ratio of 19.39.",
+      "Composite fundamental score falls within the narrow band around zero, indicating no dominant fundamental directional edge."
+     ]
+    },
+    "news_sentiment": {
+     "score": 65,
+     "points": [
+      "Reddit mentions increased from 17 to 59 over 24 hours, ranking #10.",
+      "Positive headline flow regarding expanded partnership with Microsoft Azure and Q3 results exceeding analyst expectations.",
+      "Combined score fails to comfortably exceed the >70% confidence threshold required for a definitive trade call."
+     ]
+    },
+    "smart_money": {
+     "score": 52,
+     "points": [
+      "Institutional ownership stands at 83.9% with Point72 holding a notable stake.",
+      "Short interest is moderate at 5.1% of float with 3.9 days to cover.",
+      "Order-flow imbalance and execution-size metrics do not exceed the statistically-significant threshold for a high-conviction directional bet."
+     ]
+    },
+    "event_desk": {
+     "score": 45,
+     "points": [
+      "Upcoming earnings date is listed as 2026-12-31.",
+      "Past earnings surprise for the most recent quarter (2026-12-31 reporting period) was -6.4% on actual EPS of 0.57 vs 0.6087 expected.",
+      "Stock reacted well to recent Azure partnership and Q3 results news, but gap risk into the next event remains moderate and desk rules forbid earnings plays outside dedicated style."
+     ]
+    },
+    "best_style": "mean reversion",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: +0.6% expected over 5 days, 55% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Snowflake is demonstrating accelerating enterprise cloud adoption, underscored by an expanded multiyear partnership with Microsoft Azure and recent Q3 results that beat expectations. With high institutional sponsorship from funds like Point72 and robust top-line revenue growth exceeding 32%, the underlying business momentum is strong despite choppy technical consolidation.",
+    "catalysts": [
+     "Expanded multiyear partnership and multibillion-dollar commitment with Microsoft Azure",
+     "Strong Reddit attention (#10 ranking) and rising social volume",
+     "Robust revenue growth of 32.04% YoY"
+    ]
+   },
+   "bear": {
+    "case": "The bull thesis ignores valuation froth and heavy insider selling, with insiders offloading over $460 million in open-market transactions over the last 90 days. Furthermore, the stock is trapped in a sideways range below its 50-day moving average, and our desk record for single-stock momentum and mean-reversion trades is net negative.",
+    "risks": [
+     "Heavy insider selling totaling $460,951,824 over the last 90 days",
+     "Negative net margin of -20.07% and high price-to-sales ratio of 19.39",
+     "Sideways/mixed trend with price below the 50-day SMA of 310.65"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "We buy SNOW on the recent Microsoft Azure partnership news and Reddit momentum, but the broader market choppy regime and risk-off tone pull tech lower. Price fails to break out of its 20-day range, drops below support at the 20-day SMA, and stops us out near 255.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "The composite signals across technical, fundamental, and smart money trackers show a neutral or mixed setup, and our desk rules and poor historical win rates on stock momentum/mean-reversion suggest passing on marginal setups.",
+    "bucket": "tactical",
+    "style": "momentum",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 3,
+    "confidence_pct": 42,
+    "odds_reasoning": "Based on our desk base rate for stock trades (31% win rate, -0.48 average R) and conflicting technical/fundamental indicators, the expected value is negative.",
+    "horizon": "1-5 days",
+    "thesis": "Although Snowflake has positive news catalysts like the Microsoft Azure partnership and solid revenue growth, the technical structure is neutral/sideways, and heavy insider selling creates distribution overhead. Given the choppy market regime and desk instructions to trade only high-edge setups, we choose to pass.",
+    "invalidation": "A decisive breakout above the 50-day SMA with high volume and positive smart money accumulation.",
+    "plain_english": "We are passing on Snowflake [a cloud data platform company]. Even though they announced a big partnership with Microsoft, the stock is stuck in a sideways trading range and insiders have been selling shares. Our trading desk has a poor track record with these setups right now, so we prefer to stay in cash.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 48.575984
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 310.6518
+     },
+     {
+      "fact": "fundamentals.revenue_growth_yoy_pct",
+      "value": 32.04
+     },
+     {
+      "fact": "insiders_last_90d.sell_value_usd",
+      "value": 460951824
+     }
+    ],
+    "base_win_pct": 31,
+    "base_trades": 13
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 4,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "ONDO/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "status": "error",
+   "error": "All AI models failed:\ngemini-3.8-flash: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current us"
+  }
+ ],
+ "ai_calls": 2,
+ "ai_attempts": 19,
+ "minutes": 2.9
+}

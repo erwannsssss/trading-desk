@@ -1,0 +1,1154 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-08",
+ "session": "overnight",
+ "created_at": "2026-12-08T08:32:54-05:00",
+ "dry_run": false,
+ "equity": 7935.51,
+ "macro": {
+  "regime": "risk-off/defensive",
+  "risk_appetite": 55,
+  "bucket_weights": {
+   "core": 40,
+   "tactical": 40,
+   "high_risk": 20
+  },
+  "playbook": {
+   "use": [
+    "macro/forex",
+    "mean reversion",
+    "short-term momentum (crypto bounce)"
+   ],
+   "avoid": [
+    "long-only equity momentum",
+    "long vol strategies",
+    "breakout chasing"
+   ]
+  },
+  "favored": [
+   "USD pairs (USD_CHF, USD_MXN)",
+   "Crypto (BTC, ETH, SOL) for oversold bounces",
+   "Gold (PAXG)"
+  ],
+  "avoid": [
+   "AUD, NZD, CAD (weak risk assets)",
+   "Equity long positions (VIX 23.26, Fear & Greed 7)",
+   "JPY shorts (crowded long positioning)"
+  ],
+  "key_events": [
+   "Fed rate decision (FOMC) on 2026-12-09: High binary risk, expect volatility spike.",
+   "CPI inflation on 2026-12-10: Critical for rate path, likely to drive forex and crypto moves.",
+   "Weekly jobless claims on 2026-12-10: Labor market health check."
+  ],
+  "overnight_read": "Crypto is in 'Extreme Fear' (7/100) with BTC down 24.6% in 20 days, suggesting a potential technical bounce is due but risky. Forex shows strong USD strength (DXY 124.58) with USD_CHF and USD_MXN in uptrends, while risk currencies (AUD, NZD) are weak. VIX is elevated at 23.26, indicating caution in equities. The market is bracing for the Fed decision tomorrow.",
+  "summary": "The market is in a defensive mode with high fear (VIX 23, Crypto Fear 7). We are favoring the strong US Dollar and looking for oversold bounces in crypto like Bitcoin. We are avoiding long equity positions and weak currencies like the Australian Dollar. The main event is the Fed decision tomorrow, so we will keep positions light and ready to react to the announcement."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "5.01",
+    "date": "2026-12-04"
+   },
+   "2-year Treasury yield": {
+    "value": "4.79",
+    "date": "2026-12-04"
+   },
+   "CPI (inflation index)": {
+    "value": "337.476",
+    "date": "2026-10-01"
+   },
+   "Unemployment rate": {
+    "value": "4",
+    "date": "2026-11-01"
+   },
+   "VIX (fear index)": {
+    "value": "21.67",
+    "date": "2026-12-04"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.22",
+    "date": "2026-12-07"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.55",
+    "date": "2026-12-04"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.12",
+    "date": "2026-12-07"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "124.5892",
+    "date": "2026-12-04"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.407",
+    "date": "2026-11-27"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-09",
+    "event": "Fed rate decision (FOMC)"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "CPI inflation"
+   },
+   {
+    "date": "2026-12-10",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-15",
+    "event": "PPI producer inflation"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Retail sales"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Industrial production"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Consumer sentiment (UMich)"
+   }
+  ],
+  "etfs": {}
+ },
+ "ideas": [
+  {
+   "symbol": "ONDO/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 0.226558,
+   "why_scanned": [],
+   "setups": [
+    "deeply oversold (bounce candidate)",
+    "strong 20-day move (-23.9%)"
+   ],
+   "atr_pct": 15.17,
+   "specialists": {
+    "technical": {
+     "score": 42,
+     "points": [
+      "RSI is 24.38, indicating deep oversold conditions, but price is below all major SMAs (20, 50, 200).",
+      "Trend is firmly down (-23.9% in 20 days, -52.98% in 60 days).",
+      "Price is 38.5% below the 200-day average, confirming a strong long-term downtrend.",
+      "No clear higher-low candle close confirmed yet, violating mean-reversion entry rules."
+     ]
+    },
+    "fundamental": {
+     "score": 35,
+     "points": [
+      "DeFi Value Locked has dropped 26.25% in 30 days, indicating capital flight from the sector.",
+      "Stablecoin supply (proxy for dry powder) is down 3.71% in 30 days, reducing buying power.",
+      "No positive fundamental catalysts present; asset is in a structural downtrend."
+     ]
+    },
+    "news_sentiment": {
+     "score": 15,
+     "points": [
+      "Crypto Fear & Greed Index is at 7 (Extreme Fear), which historically marks bottoms but also signals panic.",
+      "No specific news catalysts provided in the dossier to justify a reversal.",
+      "Sentiment is extremely negative, but without a volume spike or news trigger, it remains a falling knife."
+     ]
+    },
+    "smart_money": {
+     "score": 20,
+     "points": [
+      "Volume ratio is 0.05, indicating extremely low liquidity and lack of institutional interest.",
+      "Average dollar volume is only $3,056, making the asset illiquid and prone to slippage.",
+      "No evidence of smart money accumulation or order flow imbalance supporting a bounce."
+     ]
+    },
+    "crypto_desk": {
+     "score": 25,
+     "points": [
+      "ONDO is underperforming the broader crypto market which is already in 'Extreme Fear' (7/100).",
+      "Volatility regime is high (ATR 15.17%), but liquidity is too thin to support a reliable bounce.",
+      "Weekend effects and low volume suggest any bounce would be fragile and likely to fade quickly."
+     ]
+    },
+    "best_style": "pass",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -1.6% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "ONDO is deeply oversold with an RSI of 24.38 and a 20-day return of -23.9%. The 'deeply oversold' setup has a 59.2% win rate in backtests. Extreme Fear (7/100) often precedes a technical bounce.",
+    "catalysts": [
+     "RSI < 30",
+     "Extreme Fear sentiment",
+     "Price near 52-week low"
+    ]
+   },
+   "bear": {
+    "case": "The desk has a 0% win rate on crypto trades and an average R of -0.8. The market regime is risk-off, and the desk rulebook explicitly states: 'Do not execute long cryptocurrency trades when the broader market regime is classified as risk-off.' Additionally, 'Suspend all cryptocurrency trades... until the overall crypto win-rate rises above 10%.' The current win rate is 0%.",
+    "risks": [
+     "Risk-off regime prohibits long crypto trades per desk rules.",
+     "Crypto win rate is 0%, below the 10% threshold required to resume trading.",
+     "Low liquidity (vol ratio 0.05) increases slippage risk.",
+     "Strong downtrend with no confirmed reversal signal."
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "The trade fails because the 'oversold' condition persists in a risk-off environment. The low liquidity (vol ratio 0.05) causes slippage on entry, and the price continues to drift lower as the broader crypto market remains in Extreme Fear. The stop is hit due to normal volatility in a thin market, resulting in a loss.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules prohibit long crypto trades in a risk-off regime and require a crypto win rate above 10% to resume trading. Current crypto win rate is 0%. Additionally, the asset has low liquidity and no confirmed reversal signal.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base rate for crypto trades is 0% win rate, and desk rules explicitly suspend crypto trading until win rate exceeds 10%.",
+    "horizon": null,
+    "thesis": "ONDO is deeply oversold but trading in a risk-off regime with extremely low liquidity. The desk's track record on crypto is 0% win rate, and rules prohibit long crypto trades in this environment. No trade is taken.",
+    "invalidation": "N/A",
+    "plain_english": "We are not trading ONDO. The market is in a defensive mode (risk-off), and our rules say we cannot buy crypto in this situation. Also, our past performance on crypto trades is 0% wins, so we are paused on all crypto until we improve. The coin is cheap, but it's a falling knife with very little trading volume.",
+    "evidence": [
+     {
+      "fact": "desk_rules",
+      "value": "Do not execute long cryptocurrency trades when the broader market regime is classified as risk-off."
+     },
+     {
+      "fact": "desk_rules",
+      "value": "Suspend all cryptocurrency trades (both long and short) until the overall crypto win-rate rises above 10%."
+     },
+     {
+      "fact": "desk_record.by_asset.crypto.win_pct",
+      "value": 0
+     },
+     {
+      "fact": "technicals.vol_ratio",
+      "value": 0.05
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 7
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 2,
+    "problems": [
+     "cited 'desk_rules', which isn't in the data",
+     "cited 'desk_rules', which isn't in the data",
+     "cited 'desk_record.by_asset.crypto.win_pct', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "BTC/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 47538.15,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-24.5%)"
+   ],
+   "atr_pct": 7.77,
+   "specialists": {
+    "technical": {
+     "score": 4,
+     "points": [
+      "technicals.price=47538.15 (well below sma20=56176.1771 and sma50=67754.99765)",
+      "technicals.rsi14=26.07 (oversold)",
+      "technicals.trend=downtrend suggests bearish bias",
+      "macro regime=risk\u2011off reduces confidence"
+     ]
+    },
+    "fundamental": {
+     "score": 3,
+     "points": [
+      "technicals.ret_20d=-24.52% and ret_60d=-42.41% indicate strong negative momentum",
+      "crypto_sentiment.fear_greed_now_0_100=7 (extreme fear) but no earnings or sector catalyst",
+      "futures_positioning.BITCOIN.spec_net_pct_of_open_interest=18.0% not a strong bullish signal"
+     ]
+    },
+    "news_sentiment": {
+     "score": 4,
+     "points": [
+      "crypto_sentiment.fear_greed_now_0_100=7 (extreme fear) could hint at bounce but sentiment is overwhelmingly negative",
+      "crypto_sentiment.fear_greed_7d_avg=9.0 and 30d_avg=14.0 show deep fear persists",
+      "no positive news headlines in dossier"
+     ]
+    },
+    "smart_money": {
+     "score": 3,
+     "points": [
+      "futures_positioning.BITCOIN.weekly_change_pts=2.9 modest increase, not a significant imbalance",
+      "spec_net_pct_of_open_interest=18.0% below crowded\u2011trade threshold (85%)",
+      "price_behavior_in_atr.within_5_days.up.0.5_atr=68% vs down 74% shows more downside moves"
+     ]
+    },
+    "crypto_desk": {
+     "score": 3,
+     "points": [
+      "technicals.trend=downtrend and price 45.6% below 52\u2011week high",
+      "vol_ratio=0.3 indicates low liquidity",
+      "stablecoin_supply_change_30d_pct=-3.71% (less buying power)",
+      "weekend effect unknown but extreme fear suggests caution"
+     ]
+    },
+    "best_style": "pass",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -1.1% expected over 5 days, 30% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Imani sees extreme fear (fear_greed_now_0_100=7) and RSI 26 as a classic oversold bounce trigger; the 20\u2011day SMA is above price, offering a mean\u2011reversion entry if the market turns after the Fed decision.",
+    "catalysts": [
+     "Fed rate decision could spark risk\u2011on flow into crypto",
+     "Kronos forecast median_move_pct=-3.12% but signal_strength=0.24 still leaves upside potential",
+     "Historical 20\u2011day mean\u2011reversion win rate 59.2% for deeply oversold setups"
+    ]
+   },
+   "bear": {
+    "case": "Nadia points out the regime is risk\u2011off, the desk\u2019s crypto win\u2011rate is 0% (well below the 10% threshold) and the overall downtrend plus low liquidity make a long highly risky.",
+    "risks": [
+     "Potential for further downside as price remains 45.6% below 52\u2011week high",
+     "ATR\u2011based stop would be >1.5\u00d73694 \u2248 $5,540, risking large loss",
+     "Rule prohibiting crypto longs in risk\u2011off regime"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If we entered a long, BTC could continue its 20\u2011day down move, breaking below the 20\u2011day low (40834.23) and hitting a stop set >1.5\u00d7ATR (~$5,540) below entry, resulting in a loss; the extreme fear environment could persist, preventing a bounce.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Risk\u2011off regime, desk rules forbid crypto longs and the crypto win\u2011rate (0%) is far below the required 10%; expected value is negative.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": null,
+    "confidence_pct": null,
+    "odds_reasoning": "Base crypto win\u2011rate 0% and rule constraints give no edge; even optimistic Kronos odds (30% up) are insufficient.",
+    "horizon": null,
+    "thesis": "No trade is taken because the market environment and internal desk constraints make a long BTC position unattractive and likely unprofitable.",
+    "invalidation": "If BTC breaks above its 20\u2011day SMA (56176) with strong volume and sentiment flips to greed (>50), a re\u2011evaluation would be warranted.",
+    "plain_english": "The desk stays out of Bitcoin right now because the overall market is cautious, the firm\u2019s own crypto track record is poor, and internal rules block long crypto trades in this setting. Even though Bitcoin looks oversold, the odds of a successful bounce are too low to risk money.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 47538.15
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 26.074302
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 56176.1771
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 67754.99765
+     },
+     {
+      "fact": "technicals.trend",
+      "value": "downtrend"
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 7
+     },
+     {
+      "fact": "futures_positioning.BITCOIN.spec_net_pct_of_open_interest",
+      "value": 18.0
+     },
+     {
+      "fact": "desk_record.crypto.win_pct",
+      "value": 0
+     },
+     {
+      "fact": "desk_record.crypto.avg_r",
+      "value": -0.8
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 6,
+    "problems": [
+     "cited 'technicals.trend', which isn't in the data",
+     "cited 'desk_record.crypto.win_pct', which isn't in the data",
+     "cited 'desk_record.crypto.avg_r', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "DOT/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 0.54088,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-24.8%)"
+   ],
+   "atr_pct": 10.98,
+   "specialists": {
+    "technical": {
+     "score": 30,
+     "points": [
+      "price 0.54088 is well below SMA20 0.626051, SMA50 0.802353 and SMA200 0.928854 (downtrend)",
+      "RSI 28.11 indicates oversold but momentum_signal_now is \"short\"",
+      "ATR 0.059374 (10.98% of price) shows high volatility",
+      "setup_history.long_term_trend is \"down\" and reversion_signal avg_r is -0.05"
+     ]
+    },
+    "fundamental": {
+     "score": 40,
+     "points": [
+      "No earnings or cash\u2011flow data for DOT; crypto fundamentals are limited",
+      "Macro regime is risk\u2011off/defensive, reducing upside for risky assets",
+      "Kronos forecast signal_strength 0.46 (below confidence threshold 1.0)"
+     ]
+    },
+    "news_sentiment": {
+     "score": 45,
+     "points": [
+      "Crypto Fear & Greed index 7 (Extreme Fear) suggests possible bounce but also high uncertainty",
+      "Volatility ratio 0.16 shows low recent volume, increasing execution risk",
+      "Stablecoin supply change -3.71% indicates net outflow of buying power"
+     ]
+    },
+    "smart_money": {
+     "score": 35,
+     "points": [
+      "No order\u2011flow or execution\u2011size data provided for DOT/USD",
+      "Historical price_behavior_in_atr shows only 20\u2011day up moves of \u22651\u202fATR in 82 of 480 windows (\u224817%)"
+     ]
+    },
+    "crypto_desk": {
+     "score": 30,
+     "points": [
+      "Trend: strong downtrend (price 0.54088 vs 20\u2011day SMA 0.626, 200\u2011day SMA 0.929)",
+      "Volatility regime: ATR 0.059374 (~11% of price) \u2013 high for crypto",
+      "Liquidity: vol_ratio 0.16 (very low), avg dollar vol 2,669 USD over 20\u202fd",
+      "Weekend effect: no data, but low liquidity raises risk of gaps",
+      "Hype vs real buying: extreme fear index 7 and decreasing stablecoin supply point to weak buying pressure"
+     ]
+    },
+    "best_style": "none (crypto trades suspended by desk rules)",
+    "kronos": {
+     "score": -2,
+     "points": [
+      "Kronos: -4.2% expected over 5 days, 25% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Despite the risk\u2011off regime, the extreme fear reading (7) and RSI 28 suggest DOT/USD is oversold and could rebound on short\u2011term crypto bounce after the Fed decision.",
+    "catalysts": [
+     "Fed rate decision volatility spike",
+     "Potential short\u2011term momentum bounce in crypto (bounce play in playbook)",
+     "Technical oversold condition (RSI <30) near 20\u2011day support"
+    ]
+   },
+   "bear": {
+    "case": "DOT/USD is in a deep downtrend, below all major moving averages, with high volatility and a desk\u2011wide crypto win\u2011rate of 0%; the risk\u2011off macro environment further suppresses upside.",
+    "risks": [
+     "Regime risk\u2011off forbids long crypto trades per desk rule",
+     "Low liquidity (vol_ratio 0.16) could cause slippage or gaps",
+     "Kronos forecast predicts a 4.23% downside move (prob_up 25%)",
+     "Historical mean\u2011reversion win\u2011rate for crypto is negative (avg_r -0.8)"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If a long position were taken, the downtrend would likely continue, ATR\u2011wide volatility could trigger a stop beyond 1.5\u202f\u00d7\u202fATR, and the risk\u2011off regime plus the desk's crypto suspension would cause the trade to be closed at a loss.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "The market regime is risk\u2011off, desk rules explicitly suspend crypto trades until win\u2011rate exceeds 10%, and the expected value is negative.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "",
+    "horizon": null,
+    "thesis": "No trade is taken on DOT/USD because the desk's own rules and the current macro environment remove any edge.",
+    "invalidation": "N/A",
+    "plain_english": "We are not buying DOT/USD because the overall market is cautious, the firm has banned crypto trades until they perform better, and the odds of profit are lower than the odds of loss.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 28.112659
+     },
+     {
+      "fact": "technicals.price",
+      "value": 0.54088
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 0.626051
+     },
+     {
+      "fact": "kronos_forecast.signal_strength",
+      "value": 0.46
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 7
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "ETH/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 1450.248939,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-18.3%)"
+   ],
+   "atr_pct": 7.93,
+   "specialists": {
+    "technical": {
+     "score": 40,
+     "points": [
+      "Price 1450.25 is significantly below SMA20 (1607.52) and SMA50 (1950.77)",
+      "RSI14 at 29.84 indicates an oversold condition",
+      "Trend is confirmed downtrend with a strong 20-day move of -18.3%"
+     ]
+    },
+    "fundamental": {
+     "score": 45,
+     "points": [
+      "DeFi Value Locked change 30d is -26.25%, showing declining network utility",
+      "Stablecoin supply change 30d is -3.71%, suggesting a lack of fresh dry powder"
+     ]
+    },
+    "news_sentiment": {
+     "score": 30,
+     "points": [
+      "Fear & Greed Index is 7 (Extreme Fear), which often precedes bottoms but confirms current panic",
+      "Market regime is explicitly 'risk-off/defensive'"
+     ]
+    },
+    "smart_money": {
+     "score": 50,
+     "points": [
+      "Speculator net % of open interest is 5.6% with a 3-year percentile of 62.0, indicating no crowded positioning to trigger a squeeze"
+     ]
+    },
+    "crypto_desk": {
+     "score": 30,
+     "points": [
+      "Strong downtrend across all timeframes",
+      "Momentum signal is 'short'",
+      "Volatility is high (ATR 115.06) while liquidity/buying pressure is absent"
+     ]
+    },
+    "best_style": "mean reversion",
+    "kronos": {
+     "score": 2,
+     "points": [
+      "Kronos: +2.5% expected over 5 days, 65% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "The asset is deeply oversold with an RSI of 29.84 and Fear & Greed at 7. Kronos forecast shows a 65% probability of an upward move over the next 5 days, suggesting a technical bounce is imminent.",
+    "catalysts": [
+     "Extreme Fear capitulation",
+     "Mean reversion to the 20-day SMA"
+    ]
+   },
+   "bear": {
+    "case": "The trend is aggressively bearish and the broader market is in a risk-off regime. Price is trading below the 20, 50, and 200-day SMAs, and the desk's own track record in crypto is 0% win rate.",
+    "risks": [
+     "Risk-off regime contagion",
+     "Lack of fundamental support (TVL dropping)",
+     "Failure to find a higher-low candle close"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "The trade fails because the risk-off regime persists, and ETH continues to slide toward its 52-week low of 1243.29, ignoring the oversold RSI as the 'falling knife' continues to drop.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Trade violates three hard desk rules: (1) No crypto longs during risk-off regime, (2) All crypto trading suspended due to win-rate (0% < 10%) and R-ratio (-0.8 < -0.3), and (3) No mean-reversion longs below both SMA20 and SMA50 without a catalyst.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": null,
+    "confidence_pct": null,
+    "odds_reasoning": null,
+    "horizon": null,
+    "thesis": null,
+    "invalidation": null,
+    "plain_english": "We are passing on this trade because our firm's safety rules forbid buying crypto when the overall market is in a 'risk-off' [fearful/defensive] mode. Additionally, our recent performance in crypto has been too poor to justify new bets, and the price is currently below its key moving averages [average prices over a set time], which is a major warning sign.",
+    "evidence": [
+     {
+      "fact": "technicals.sma20",
+      "value": 1607.520522
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 1950.768659
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 7
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 3,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "LINK/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 7.5296,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-17.0%)"
+   ],
+   "atr_pct": 9.47,
+   "specialists": {
+    "technical": {
+     "score": 40,
+     "points": [
+      "price 7.5296 below SMA20 8.5749, SMA50 9.9202, SMA200 9.9685",
+      "RSI14 30.63 indicates oversold but trend still down",
+      "20\u2011day move -17% (strong 20\u2011day move setup)"
+     ]
+    },
+    "fundamental": {
+     "score": 20,
+     "points": [
+      "crypto has no earnings or traditional fundamentals",
+      "no sector\u2011specific fundamentals provided"
+     ]
+    },
+    "news_sentiment": {
+     "score": 45,
+     "points": [
+      "Crypto Fear & Greed index 7 (Extreme Fear) suggests potential bounce",
+      "no news headlines or spikes in the dossier"
+     ]
+    },
+    "smart_money": {
+     "score": 30,
+     "points": [
+      "no order\u2011flow or execution\u2011size data for LINK/USD",
+      "cannot assess net imbalance"
+     ]
+    },
+    "crypto_desk": {
+     "score": 35,
+     "points": [
+      "downtrend confirmed by 200\u2011day average and price\u2011vs\u2011200d avg -24.7%",
+      "low liquidity: vol_ratio 0.07, avg dollar vol 5,306",
+      "ATR 0.7129 (9.47% of price) shows moderate volatility",
+      "Extreme Fear (7) but momentum signal now short"
+     ]
+    },
+    "best_style": "quant momentum",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -1.1% expected over 5 days, 50% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "A short\u2011term bounce could occur as extreme fear often precedes a rebound, and RSI is near oversold territory.",
+    "catalysts": [
+     "Potential technical bounce off the 20\u2011day SMA if price recovers",
+     "Risk\u2011off regime may push risk\u2011averse traders into crypto as a hedge",
+     "Kronos forecast shows a 50% chance of upside within 5 days"
+    ]
+   },
+   "bear": {
+    "case": "The asset is entrenched in a strong downtrend with weak liquidity and the desk\u2019s crypto win\u2011rate is zero; any bounce is likely shallow and could trigger a rapid reversal.",
+    "risks": [
+     "Regime is risk\u2011off; rule forbids long crypto trades",
+     "Historical crypto trades on this desk have a -0.8R average",
+     "Low volume (vol_ratio 0.07) makes price spikes unreliable"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If we entered a long position, the price could continue sliding below the 20\u2011day SMA, hitting the stop at ~6.8 (1.5\u202fATR) as low liquidity amplifies downward moves, resulting in a loss larger than the expected gain.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "The market regime is risk\u2011off and the desk\u2019s crypto win\u2011rate is 0%, which triggers the rule prohibiting long crypto trades; expected value is negative.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "N/A",
+    "horizon": "N/A",
+    "thesis": "No trade is taken because regime and internal rules block crypto longs and the edge is negative.",
+    "invalidation": "N/A",
+    "plain_english": "We are not buying LINK/USD because the overall market is in a defensive mode and our own record shows we lose on crypto trades. The rules say we must stay out, so we keep cash instead of risking a loss.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 30.630719
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 8.574878
+     },
+     {
+      "fact": "technicals.trend",
+      "value": "downtrend"
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 7
+     },
+     {
+      "fact": "desk_history_on_this_symbol[0].result_r",
+      "value": -0.86
+     },
+     {
+      "fact": "desk_record.by_asset.crypto.win_pct",
+      "value": 0
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 3,
+    "problems": [
+     "cited 'technicals.trend', which isn't in the data",
+     "cited 'desk_history_on_this_symbol[0].result_r', which isn't in the data",
+     "cited 'desk_record.by_asset.crypto.win_pct', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "USD_CHF",
+   "venue": "oanda",
+   "asset": "forex",
+   "status": "error",
+   "error": "All AI models failed:\ngroq:openai/gpt-oss-120b: Groq error 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m50794gmebsrgzvym9p211h9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8579,\ngroq:qwen/qwen3.8-27b: Groq error 4"
+  },
+  {
+   "symbol": "EUR_CHF",
+   "venue": "oanda",
+   "asset": "forex",
+   "status": "error",
+   "error": "All AI models failed:\ngroq:openai/gpt-oss-120b: answer was missing required fields\ngroq:qwen/qwen3.8-27b: Groq error 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\""
+  },
+  {
+   "symbol": "AUD_USD",
+   "venue": "oanda",
+   "asset": "forex",
+   "price_at_research": 0.65785,
+   "why_scanned": [],
+   "setups": [],
+   "atr_pct": 0.79,
+   "specialists": {
+    "technical": {
+     "score": 70,
+     "points": [
+      "RSI 25.8 (deeply oversold)",
+      "Price 0.65785 below SMA20 0.666618 and SMA50 0.68517",
+      "Kronos forecast direction up with 70% prob_up and signal_strength 0.75",
+      "Setup_history reversion win_pct 71% suggests mean\u2011reversion edge"
+     ]
+    },
+    "fundamental": {
+     "score": 60,
+     "points": [
+      "Futures positioning: AUD spec net -34% (bearish), USD +23.7% (bullish)",
+      "Weekly change: AUD spec net improving but still negative",
+      "Interest\u2011rate environment: USD rates higher than AUD (implied by strong DXY)",
+      "Macro risk flag: risk\u2011off regime favors USD"
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "Only one news item (EU\u2011China trade) with no direct AUD impact",
+      "No high\u2011volume sentiment spikes for AUD/USD"
+     ]
+    },
+    "smart_money": {
+     "score": 60,
+     "points": [
+      "CFTC net spec position: AUD -34% (net short), USD +23.7% (net long)",
+      "Weekly change points show AUD short pressure persisting"
+     ]
+    },
+    "fx_desk": {
+     "score": 55,
+     "points": [
+      "Interest\u2011rate gap: USD higher rates, AUD lower rates => negative carry for AUD/USD long",
+      "USD trend strong (DXY 124.58, USD_CHF uptrend)",
+      "Carry: AUD/USD negative carry in risk\u2011off",
+      "Key session: Asia session moves AUD/USD most",
+      "Round numbers: 0.6600, 0.6700 resistance; 0.6500 support"
+     ]
+    },
+    "best_style": "macro",
+    "kronos": {
+     "score": 2,
+     "points": [
+      "Kronos: +0.5% expected over 5 days, 70% of simulated futures end higher"
+     ]
+    },
+    "second_opinion": {
+     "score": -1,
+     "points": [
+      "Shorting into a 52-week low (0.65499) with an oversold RSI (25.8) is high risk, especially as Kronos forecasts a 70% probability of an upward move over the next 5 days."
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Kronos forecast shows 70% chance of upside and technicals are deeply oversold, suggesting a bounce.",
+    "catalysts": [
+     "RSI below 30",
+     "Price below 20\u2011day SMA",
+     "Kronos signal_strength 0.75"
+    ]
+   },
+   "bear": {
+    "case": "Macro fundamentals and smart\u2011money data are strongly bearish for AUD/USD; the pair is in a downtrend and USD carry is positive.",
+    "risks": [
+     "Continued USD strength",
+     "Negative carry penalises long AUD/USD",
+     "Risk\u2011off regime favours safe\u2011haven USD"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "Unexpected Australian economic data or an RBA rate cut triggers a rapid AUD rally, breaking above the 20\u2011day SMA (0.6666) and hitting the stop at ~0.6660, turning the short into a loss.",
+     "failure_more_likely": false
+    },
+    "decision": "short",
+    "reason": "Macro and smart\u2011money indicators are bearish, the pair is deep in a downtrend and oversold, and the desk's best\u2011performing style (macro) has a 62% win rate. Expected value is positive.",
+    "bucket": "tactical",
+    "style": "macro",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": 0.658,
+    "stop": 0.666,
+    "target": 0.648,
+    "conviction": 7,
+    "confidence_pct": 66,
+    "odds_reasoning": "Base macro win rate 62% + Kronos 70% prob_up \u2248 66% confidence; reward\u2011to\u2011risk 1.2:1 meets EV >0.",
+    "horizon": "1-5 days",
+    "thesis": "AUD/USD is deeply oversold (RSI 25.8) and below key moving averages. Macro data shows net short positioning on AUD and higher USD rates, giving a bearish bias. A short trade near 0.6580 with a stop just above the 20\u2011day SMA (0.6660) targets a realistic move toward the 20\u2011day low (\u22480.6480).",
+    "invalidation": "If price closes above 0.6660 and stays above the 20\u2011day SMA for two consecutive sessions, exit the short.",
+    "plain_english": "The Australian dollar is weak against the US dollar. It has fallen a lot and technical tools say it may bounce, but the overall economic picture and big traders are betting the dollar will stay strong. We sell AUD/USD at about 0.658, set a stop just above 0.666 to limit loss, and aim for a lower price around 0.648. If the price moves above 0.666 and holds, we close the trade.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 25.795425
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 0.666618
+     },
+     {
+      "fact": "technicals.price",
+      "value": 0.65785
+     },
+     {
+      "fact": "futures_positioning.AUD.spec_net_pct_of_open_interest",
+      "value": -34.0
+     },
+     {
+      "fact": "kronos_forecast.prob_up_pct",
+      "value": 70
+     },
+     {
+      "fact": "kronos_forecast.signal_strength",
+      "value": 0.75
+     }
+    ],
+    "reach_odds": {
+     "target_distance_atr": 1.82,
+     "holding_days": 5,
+     "reached_pct": 21.0,
+     "windows": 495
+    },
+    "base_win_pct": 62,
+    "base_trades": 8,
+    "reward_to_risk": 1.25,
+    "confidence_used_pct": 64.2,
+    "expected_r": 0.44
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "kronos_odds": {
+    "expected_r": -0.11,
+    "model_expected_r": -0.37,
+    "target_first_pct": 5,
+    "stop_first_pct": 45,
+    "paths": 20
+   },
+   "second_opinion": {
+    "score": -1,
+    "verdict": "disagree",
+    "reason": "Shorting into a 52-week low (0.65499) with an oversold RSI (25.8) is high risk, especially as Kronos forecasts a 70% probability of an upward move over the next 5 days.",
+    "size_multiplier": 0.8
+   },
+   "size_multiplier": 0.524,
+   "sizing": {
+    "risk_pct": 1.57,
+    "risk_usd": 124.63,
+    "units": 15578.76,
+    "notional_usd": 10242.72
+   },
+   "status": "approved"
+  },
+  {
+   "symbol": "CAD_JPY",
+   "venue": "oanda",
+   "asset": "forex",
+   "price_at_research": 112.654,
+   "why_scanned": [],
+   "setups": [
+    "trend pullback to 20-day average"
+   ],
+   "atr_pct": 0.59,
+   "specialists": {
+    "technical": {
+     "score": 45,
+     "points": [
+      "Price 112.654 is above SMA20 (111.9384) and SMA50 (111.91276), suggesting short-term strength",
+      "Price is below SMA200 (113.979475), confirming a long-term downtrend",
+      "RSI14 at 56.33 is neutral, providing no strong directional bias"
+     ]
+    },
+    "fundamental": {
+     "score": 85,
+     "points": [
+      "Market regime is 'risk-off/defensive', which fundamentally favors safe-haven JPY over risk-asset CAD",
+      "CAD is explicitly listed in the 'avoid' list as a weak risk asset",
+      "VIX is elevated at 23.26, reinforcing the defensive posture"
+     ]
+    },
+    "news_sentiment": {
+     "score": 70,
+     "points": [
+      "EU-China trade relations friction adds to global macro uncertainty, weighing on trade-sensitive currencies like CAD",
+      "Overall market sentiment is 'defensive' with high fear (Crypto Fear 7/100)"
+     ]
+    },
+    "smart_money": {
+     "score": 90,
+     "points": [
+      "Speculators are net short CAD (-18.4% of open interest)",
+      "Speculators are net long JPY (19.8% of open interest)",
+      "Strong directional imbalance favoring the JPY side of the pair"
+     ]
+    },
+    "fx_desk": {
+     "score": 80,
+     "points": [
+      "USD strength (DXY 124.58) typically pressures risk currencies",
+      "Risk-off regime drives flows into JPY",
+      "Key round-number levels at 110.00 and 115.00; current price is mid-range but trending lower long-term"
+     ]
+    },
+    "best_style": "macro",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: -0.0% expected over 5 days, 45% of simulated futures end higher"
+     ]
+    },
+    "second_opinion": {
+     "score": -2,
+     "points": [
+      "The target of 110.5 is 3.25 ATRs from entry, while historical data shows a 3.0 ATR move down occurs in only 1.2% of 5-day windows (6/495), making the target unrealistic for the horizon."
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "The pair is currently exhibiting a 'trend pullback to 20-day average' setup, with price holding above the SMA20 (111.9384). A bounce from this level could target the SMA200 at 113.98.",
+    "catalysts": [
+     "Unexpectedly dovish Fed decision on 2026-12-09",
+     "Sharp reversal in risk-off sentiment"
+    ]
+   },
+   "bear": {
+    "case": "The long-term trend is down, and the current 'pullback' is a bear-market rally. In a risk-off regime, CAD is a liability and JPY is the primary beneficiary. Positioning is heavily skewed toward JPY longs and CAD shorts.",
+    "risks": [
+     "JPY longs becoming too crowded, leading to a short-covering rally",
+     "Positive surprise in Canadian economic data"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "The Fed decision on 2026-12-09 is aggressively dovish, triggering a massive 'risk-on' rally. CAD surges as a risk asset while JPY is dumped, pushing the price through the SMA200 resistance at 113.98.",
+     "failure_more_likely": false
+    },
+    "decision": "short",
+    "reason": "Strong alignment between the risk-off market regime, negative CAD fundamentals, and bearish speculator positioning.",
+    "bucket": "tactical",
+    "style": "macro",
+    "expression": "shares",
+    "order_type": "market",
+    "entry": 112.654,
+    "stop": 113.98,
+    "target": 110.5,
+    "conviction": 6,
+    "confidence_pct": 58,
+    "odds_reasoning": "Based on the desk's 62% win rate for macro trades, adjusted down for the 'crowded' JPY long risk and Kronos's unclear direction (45% prob up).",
+    "horizon": "1-5 days",
+    "thesis": "The market is in a defensive, risk-off regime (VIX 23.26) which fundamentally supports JPY and pressures CAD. Speculators are heavily positioned for this move (CAD -18.4%, JPY 19.8%). The long-term trend is down, and the current price is below the SMA200. We are betting on a return toward the 52-week low of 110.17.",
+    "invalidation": "A daily close above the SMA200 (113.979475) would invalidate the bearish macro thesis.",
+    "plain_english": "We are betting that the Canadian Dollar (CAD) will lose value against the Japanese Yen (JPY) because investors are scared [risk-off] and moving money into safe assets like the Yen. We are selling the pair now and hope it drops toward 110.50. We will exit the trade if it rises above 113.98, which is a key average price [SMA200] that acts as a ceiling.",
+    "evidence": [
+     {
+      "fact": "technicals.sma200",
+      "value": 113.979475
+     },
+     {
+      "fact": "futures_positioning.CAD.spec_net_pct_of_open_interest",
+      "value": -18.4
+     },
+     {
+      "fact": "futures_positioning.JPY.spec_net_pct_of_open_interest",
+      "value": 19.8
+     },
+     {
+      "fact": "technicals.low_52w",
+      "value": 110.17
+     },
+     {
+      "fact": "technicals.price",
+      "value": 112.654
+     }
+    ],
+    "reach_odds": {
+     "target_distance_atr": 3.05,
+     "holding_days": 5,
+     "reached_pct": 5.5,
+     "windows": 495
+    },
+    "base_win_pct": 62,
+    "base_trades": 8,
+    "reward_to_risk": 1.62,
+    "confidence_used_pct": 59.8,
+    "expected_r": 0.57
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "kronos_odds": {
+    "expected_r": 0.0,
+    "model_expected_r": 0.01,
+    "target_first_pct": 0,
+    "stop_first_pct": 0,
+    "paths": 20
+   },
+   "second_opinion": {
+    "score": -2,
+    "verdict": "disagree",
+    "reason": "The target of 110.5 is 3.25 ATRs from entry, while historical data shows a 3.0 ATR move down occurs in only 1.2% of 5-day windows (6/495), making the target unrealistic for the horizon.",
+    "size_multiplier": 0.8
+   },
+   "size_multiplier": 0.529,
+   "sizing": {
+    "risk_pct": 1.06,
+    "risk_usd": 83.93,
+    "units": 10165.61,
+    "notional_usd": 7129.61
+   },
+   "status": "approved"
+  },
+  {
+   "symbol": "NZD_USD",
+   "venue": "oanda",
+   "asset": "forex",
+   "status": "error",
+   "error": "All AI models failed:\ngemma-4-31b-it: Gemini error 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  }
+ ],
+ "ai_calls": 9,
+ "ai_attempts": 38,
+ "minutes": 26.3
+}

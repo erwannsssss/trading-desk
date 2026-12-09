@@ -7286,8 +7286,8 @@
   "filled_qty": 9735.0,
   "filled_qty_initial": 9735.0,
   "opened_at": "2026-12-02T02:57:04-05:00",
-  "last_price": 1.42423,
-  "max_r": 0.13,
+  "last_price": 1.4296799999999998,
+  "max_r": 0.31,
   "min_r": -0.38
  },
  {
@@ -7533,10 +7533,11 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "254",
-  "status": "open",
+  "status": "closed",
   "notes": [
    "2026-12-04T10:54 entry order placed",
-   "2026-12-04T17:55 filled 13223 @ 1.08381"
+   "2026-12-04T17:55 filled 13223 @ 1.08381",
+   "2026-12-09T13:54 closed at 1.0884: stopped out, P&L $-60.69"
   ],
   "oanda_trade_id": "255",
   "entry_price": 1.08381,
@@ -7545,7 +7546,17 @@
   "opened_at": "2026-12-04T17:55:58-05:00",
   "last_price": 1.08639,
   "max_r": 0.24,
-  "min_r": -0.7
+  "min_r": -0.7,
+  "exit_price": 1.0884,
+  "exit_reason": "stopped out",
+  "closed_at": "2026-12-09T13:54:18-05:00",
+  "pnl_usd": -60.69,
+  "r_result": -1.0,
+  "postmortem": {
+   "verdict": "wrong and lost",
+   "what_happened": "EUR/USD rose after the short entry, hitting the stop at 1.0884 and wiping out the full risk ($60.69 loss). The anticipated downtrend did not materialize during the trade horizon.",
+   "lesson": "Size stops based on recent volatility (e.g., ATR) and wait for a clearer breakout confirmation to avoid premature entries."
+  }
  },
  {
   "id": "2026-12-04-evening-EUR_AUD",
@@ -7716,8 +7727,8 @@
   "filled_qty": 11827.0,
   "filled_qty_initial": 11827.0,
   "opened_at": "2026-12-09T00:05:36-05:00",
-  "last_price": 113.0455,
-  "max_r": 0,
+  "last_price": 112.8435,
+  "max_r": 0.0,
   "min_r": -0.18
  }
 ]

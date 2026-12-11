@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-11",
+ "session": "alert",
+ "created_at": "2026-12-11T11:45:46-05:00",
+ "dry_run": false,
+ "equity": 8019.07,
+ "macro": null,
+ "ideas": [
+  {
+   "symbol": "MUU",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 13.61,
+   "atr_pct": 18.12,
+   "why_scanned": [
+    "breaking move: +12.8% since research"
+   ],
+   "setups": [
+    "strong 20-day move (-24.9%)"
+   ],
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price at 13.61 is above 20-day SMA (12.83) but remains severely depressed below 50-day SMA (20.47) and 200-day SMA (25.13).",
+      "RSI14 sits at 46.57, reflecting a neutral momentum zone following the recent 12.76% 1-day bounce.",
+      "Composite score sits firmly within the 45-55% no-clear-edge band in a macro risk-off regime."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Zero earnings history, revisions, or valuation multiples available in the dossier.",
+      "No analyst consensus ratings or reported revenue growth to anchor intrinsic valuation.",
+      "Model outputs a neutral score of 0 due to absence of forward-looking fundamental data."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "News feed contains zero recent headlines or documented sentiment catalysts.",
+      "Social volume and media polarity metrics fail to clear the >70% directional confidence threshold.",
+      "Recommendation remains completely neutral."
+     ]
+    },
+    "smart_money": {
+     "score": 49,
+     "points": [
+      "Latest short volume percentage is 41.7%, comfortably within the standard 40-55% market-making band.",
+      "Zero insider buys or sells reported over the trailing 90-day window.",
+      "Order-flow imbalance fails to register a statistically significant edge."
+     ]
+    },
+    "best_style": "mean reversion"
+   },
+   "bull": {
+    "direction": "long",
+    "case": "MUU experienced a sharp 12.76% daily rebound, reclaiming its 20-day SMA (12.83) on volume ratio of 1.15. However, risk-adjusted expected returns fall below our 60% probability threshold given massive structural overhead at the 50-day SMA.",
+    "catalysts": [
+     "Potential continuation of short covering toward the 50-day SMA of 20.47",
+     "Stabilization above the 20-day low of 7.67"
+    ]
+   },
+   "bear": {
+    "case": "The stock is down 56.24% over 60 days and sits 78.15% below its 52-week high in a structural downtrend. With the market playbook explicitly ordering the desk to avoid high-beta US equities and zero fundamental data present, any bounce is a low-probability bull trap.",
+    "risks": [
+     "Sudden resumption of the prevailing macro downtrend toward the 20-day low of 7.67",
+     "High daily ATR of 18.12% creating severe whipsaw risk in a risk-off tape"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A long mean-reversion attempt gets chopped up by the stock's massive 18.12% daily ATR, rolling over toward the 7.67 low as market-wide risk-off pressure hits high-beta equities without fundamental support.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules forbid shorting high-beta stocks without a breakdown below the 20-day low (7.67), while longs in high-beta equities are barred by the defensive market plan and lack of fundamental catalyst.",
+    "bucket": "tactical",
+    "style": "mean reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 2,
+    "confidence_pct": 42,
+    "odds_reasoning": "Historical win rate for strong 20-day move long setups is only 43.7% with an expected R of 0.068, compounded by zero fundamental data and a risk-off macro backdrop.",
+    "horizon": "1-5 days",
+    "thesis": "MUU has rebounded 12.76% in one session, but remains in a severe downtrend below its 50-day SMA of 20.47 and 200-day SMA of 25.13. The desk rulebook prohibits shorting high-beta equities unless they break below their 20-day low (7.67), ruling out a fade. Concurrently, our market game plan mandates avoiding high-beta US equities on the long side during this risk-off regime. With all four specialists scoring neutral and no fundamental edge, the disciplined action is to pass.",
+    "invalidation": "A decisive breakout above 20.47 on high institutional volume with fundamental backing would reconsider a long, or a breakdown below 7.67 would activate short rules.",
+    "plain_english": "We are passing on MUU. Even though the stock jumped 12.76% yesterday, it remains stuck in a massive long-term downtrend and is down over 56% across the last two months. Our desk rules prevent us from betting against it [shorting] until it breaks below its 20-day low of $7.67, and our current game plan warns us against buying volatile, risky stocks in a defensive market. With no company news or financial metrics to support a move, staying on the sidelines protects our capital.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 13.61
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 20.4736
+     },
+     {
+      "fact": "technicals.low_20",
+      "value": 7.67
+     },
+     {
+      "fact": "technicals.ret_60d",
+      "value": -56.24
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 18.12
+     }
+    ]
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "status": "pass"
+  }
+ ]
+}

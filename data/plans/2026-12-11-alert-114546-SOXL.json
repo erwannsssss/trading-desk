@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-11",
+ "session": "alert",
+ "created_at": "2026-12-11T11:45:46-05:00",
+ "dry_run": false,
+ "equity": 8019.07,
+ "macro": null,
+ "ideas": [
+  {
+   "symbol": "SOXL",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 33.44,
+   "atr_pct": 25.33,
+   "why_scanned": [
+    "breaking move: +9.4% since research"
+   ],
+   "setups": [
+    "strong 20-day move (-49.0%)"
+   ],
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price ($33.44) trades below the 20-day SMA ($40.26), 50-day SMA ($75.77), and 200-day SMA ($121.68) in a steep multi-month downtrend (-70.86% over 60 days).",
+      "RSI14 is at 39.34, showing weak momentum despite the 1-day +9.42% bounce.",
+      "Composite technical score falls within the 45-55% no-clear-edge band, warranting a neutral stance."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "SOXL is a 3x leveraged semiconductor ETF with structural volatility decay in choppy or trending down markets.",
+      "Broad macro regime is defensive/risk-off with high sensitivity to upcoming PPI and retail sales prints.",
+      "Data-driven composite score sits at zero due to lack of idiosyncratic company earnings data and high macro risk flags."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "No specific news headlines or analyst revisions recorded in the dossier.",
+      "Quantitative sentiment polarity score is neutral and fails to clear the required 70% confidence threshold."
+     ]
+    },
+    "smart_money": {
+     "score": 50,
+     "points": [
+      "Short volume ratio is 50.9% (5-day average 51.5%), which aligns with routine market-maker hedging activity.",
+      "Volume ratio is 0.59, signaling light institutional participation on the single-day bounce; order-flow imbalance does not meet statistical significance."
+     ]
+    },
+    "best_style": "mean reversion"
+   },
+   "bull": {
+    "direction": "long",
+    "case": "SOXL showed a 1-day bounce of +9.42% off recent lows, and the 2-year backtest for 'strong 20-day move' shows a 43.7% win rate, but model confidence remains below the required 60% probability threshold for a positive Sharpe improvement.",
+    "catalysts": [
+     "Short-term oversold technical relief rally toward the 20-day SMA at $40.26",
+     "Semiconductor sector short-covering bounce"
+    ]
+   },
+   "bear": {
+    "case": "SOXL has lost 48.97% over 20 days and 70.86% over 60 days, operating with an extreme beta of 6.171. The overall macro regime is defensive/risk-off, explicitly mandating desks to avoid high-beta US equities.",
+    "risks": [
+     "Severe volatility drag from 3x daily leverage in a choppy downtrend",
+     "Potential breakdown through the 20-day low of $24.605 if macro inflation data comes in hot"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "Buying into a +9.42% bounce on a 3x leveraged product in a risk-off macro regime fails when macro data (PPI/retail sales) hits tech valuations, resuming the prevailing multi-month downtrend and driving price toward the $24.605 low.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules strictly prohibit long mean-reversion trades below both the 20-day ($40.26) and 50-day ($75.77) SMAs without a fundamental catalyst, while short trades on high-beta names require a breakdown below the 20-day low ($24.605). Furthermore, the market game plan explicitly avoids high-beta US equities.",
+    "bucket": "tactical",
+    "style": "mean reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 1,
+    "confidence_pct": 35,
+    "odds_reasoning": "Backtested edge on strong 20-day downward moves has only a 43.7% win rate with 0.068 R, and taking a long trade directly violates desk rules regarding moving averages in a risk-off regime.",
+    "horizon": "1-5 days",
+    "thesis": "SOXL is heavily compressed after a 70.86% drawdown over 60 days, but remains underneath all key moving averages ($40.26 SMA20 and $75.77 SMA50). The desk rulebook strictly forbids long mean-reversion setups when an asset is beneath both the 20-day and 50-day SMA without a clear fundamental catalyst. Simultaneously, shorting is blocked because price ($33.44) has not broken down below its 20-day low of $24.605. In addition, the macro playbook mandates avoiding high-beta equities (beta 6.171). Passing preserves capital for setups with unambiguous structural edges.",
+    "invalidation": "A verified daily close above the 20-day SMA ($40.26) accompanied by a shift in market regime out of defensive/risk-off.",
+    "plain_english": "SOXL is a 3x leveraged fund that tracks semiconductor stocks, meaning it moves three times as hard as the underlying index. Even though it popped 9.42% today, it is still down over 70% in the last 60 days and sits far below its 20-day and 50-day moving averages [trendline markers of recent average price]. Our trading rules explicitly forbid buying falling stocks under these moving averages without a major news catalyst, and also forbid shorting [betting against] high-volatility stocks unless they make fresh 20-day lows. Because the broader market is in defensive mode, the best move is to pass and keep our money safe.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 33.44
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 40.262
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 75.7662
+     },
+     {
+      "fact": "technicals.ret_60d",
+      "value": -70.86
+     },
+     {
+      "fact": "fundamentals.beta",
+      "value": 6.171
+     },
+     {
+      "fact": "technicals.low_20",
+      "value": 24.605
+     }
+    ]
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  }
+ ]
+}

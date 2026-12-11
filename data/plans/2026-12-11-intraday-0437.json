@@ -1,0 +1,1605 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-11",
+ "session": "intraday",
+ "created_at": "2026-12-11T04:37:57-05:00",
+ "dry_run": false,
+ "equity": 8050.41,
+ "macro": {
+  "regime": "panic/high volatility",
+  "risk_appetite": 50,
+  "bucket_weights": {
+   "core": 30,
+   "tactical": 50,
+   "high_risk": 20
+  },
+  "playbook": {
+   "use": [
+    "Short momentum in lagging sectors like semiconductors and high-beta tech",
+    "Long dollar and inverse ETF hedges (UUP, PSQ, SH)",
+    "Quick mean-reversion intraday scalps on deeply oversold assets with hard stops",
+    "Treasury flight-to-safety plays (IEF, TLT)"
+   ],
+   "avoid": [
+    "Blind dip-buying in growth and tech equities",
+    "Holding long commodity and precious metal positions into liquidations",
+    "Unhedged long risk-on crypto bets during extreme fear"
+   ]
+  },
+  "favored": [
+   "UUP (US Dollar Index Bullish Fund) - Uptrend with RSI at 75.63 and strong macro dollar strength",
+   "PSQ / SH - Inverse equity ETFs profiting from broad market liquidation (SPY -3.08% 1d, QQQ -3.23% 1d)",
+   "IEF / TLT - Treasuries catching safety flows with 10Y yield at 4.92% and IEF up 1.24% over 5 days",
+   "Short SMH / XLK - Heavy distribution with SMH down 18.44% and XLK down 11.69% over 20 days"
+  ],
+  "avoid": [
+   "SMH / XLK - Tech leadership collapsing with SMH falling 5.12% in 1 day",
+   "SLV / GLD - Severe commodity liquidation with SLV down 7.60% and GLD down 4.34% in 1 day",
+   "KRE - Regional banks under heavy pressure with 20-day return of -12.63% and RSI at 22.28",
+   "Crypto majors (BTC/USD, ETH/USD) - Broad weakness with BTC down 22.13% over 20 days and crypto sentiment at Extreme Fear (5)"
+  ],
+  "key_events": [
+   "ORCL earnings among the key reports over the next 3 days following Morgan Stanley's price target cut to $180",
+   "Dec 15 PPI producer inflation report - next major macro inflation catalyst",
+   "Dec 16 Retail sales and Industrial production data - gauge for consumer resilience amidst tight financial conditions"
+  ],
+  "overnight_read": "Global risk-off pressure dominates the tape: the U.S. dollar is surging (UUP at 30.26, USD_MXN at 20.072), while commodities and precious metals face forced liquidation (SLV -7.60%, GLD -4.34%). VIX spiking to 26.23 with VVIX at 115.52 confirms sustained hedging demand, signaling another weak, volatile open across equities.",
+  "summary": "Markets are in an aggressive risk-off flush with only 10% of stocks up on the day and the S&P 500 falling 3.08%. The U.S. Dollar is surging higher while tech, semiconductors, and commodities suffer steep liquidation. We are actively leaning into the trend by deploying tactical shorts and dollar strength plays rather than trying to catch falling knives. Risk is strictly managed through inverse ETFs and tighter profit-taking targets until volatility subsides."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "4.92",
+    "date": "2026-12-09"
+   },
+   "2-year Treasury yield": {
+    "value": "4.78",
+    "date": "2026-12-09"
+   },
+   "CPI (inflation index)": {
+    "value": "337.196",
+    "date": "2026-11-01"
+   },
+   "Unemployment rate": {
+    "value": "4",
+    "date": "2026-11-01"
+   },
+   "VIX (fear index)": {
+    "value": "20.73",
+    "date": "2026-12-09"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.15",
+    "date": "2026-12-10"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.65",
+    "date": "2026-12-09"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.13",
+    "date": "2026-12-10"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "124.5892",
+    "date": "2026-12-04"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.422",
+    "date": "2026-12-04"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-15",
+    "event": "PPI producer inflation"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Retail sales"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Industrial production"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Weekly jobless claims"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Consumer sentiment (UMich)"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 68.83,
+    "ret_1d": -4.48,
+    "ret_5d": -7.75,
+    "ret_20d": -12.28,
+    "rsi14": 40.70445,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -27.41,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 32.74,
+    "ret_1d": -3.05,
+    "ret_5d": -3.02,
+    "ret_20d": -13.23,
+    "rsi14": 34.52794,
+    "trend": "downtrend",
+    "pct_from_52w_high": -21.15,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 491.58,
+    "ret_1d": -3.16,
+    "ret_5d": -3.94,
+    "ret_20d": -6.16,
+    "rsi14": 37.138988,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -9.69,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 57.0,
+    "ret_1d": -3.39,
+    "ret_5d": -5.86,
+    "ret_20d": -8.12,
+    "rsi14": 41.697898,
+    "trend": "downtrend",
+    "pct_from_52w_high": -20.36,
+    "gap_pct": null
+   },
+   "EFA": {
+    "price": 98.5,
+    "ret_1d": -3.24,
+    "ret_5d": -3.44,
+    "ret_20d": -5.89,
+    "rsi14": 37.793659,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.54,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 39.57,
+    "ret_1d": -3.53,
+    "ret_5d": -2.42,
+    "ret_20d": -8.02,
+    "rsi14": 37.025738,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.77,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 87.11,
+    "ret_1d": -3.34,
+    "ret_5d": -5.18,
+    "ret_20d": -5.44,
+    "rsi14": 39.942935,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.87,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 70.03,
+    "ret_1d": -3.73,
+    "ret_5d": -4.11,
+    "ret_20d": -9.88,
+    "rsi14": 33.461089,
+    "trend": "downtrend",
+    "pct_from_52w_high": -12.97,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 30.16,
+    "ret_1d": -3.27,
+    "ret_5d": -3.83,
+    "ret_20d": -7.03,
+    "rsi14": 39.129574,
+    "trend": "downtrend",
+    "pct_from_52w_high": -31.3,
+    "gap_pct": null
+   },
+   "FXI": {
+    "price": 30.9,
+    "ret_1d": -1.28,
+    "ret_5d": -1.06,
+    "ret_20d": -8.9,
+    "rsi14": 33.109399,
+    "trend": "downtrend",
+    "pct_from_52w_high": -24.38,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 338.14,
+    "ret_1d": -4.13,
+    "ret_5d": -1.37,
+    "ret_20d": -7.4,
+    "rsi14": 43.380192,
+    "trend": "downtrend",
+    "pct_from_52w_high": -33.66,
+    "gap_pct": null
+   },
+   "HYG": {
+    "price": 75.95,
+    "ret_1d": -0.51,
+    "ret_5d": -0.5,
+    "ret_20d": -1.3,
+    "rsi14": 39.177795,
+    "trend": "downtrend",
+    "pct_from_52w_high": -3.09,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 91.52,
+    "ret_1d": 0.28,
+    "ret_5d": 1.25,
+    "ret_20d": 0.97,
+    "rsi14": 60.091631,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.49,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 52.45,
+    "ret_1d": -1.21,
+    "ret_5d": -0.13,
+    "ret_20d": 1.67,
+    "rsi14": 56.701386,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.93,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 90.89,
+    "ret_1d": -3.87,
+    "ret_5d": -3.95,
+    "ret_20d": -4.78,
+    "rsi14": 43.543372,
+    "trend": "downtrend",
+    "pct_from_52w_high": -20.19,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 264.13,
+    "ret_1d": -3.05,
+    "ret_5d": -4.55,
+    "ret_20d": -6.7,
+    "rsi14": 39.185865,
+    "trend": "downtrend",
+    "pct_from_52w_high": -13.22,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 63.75,
+    "ret_1d": -2.15,
+    "ret_5d": -4.88,
+    "ret_20d": -12.61,
+    "rsi14": 22.299884,
+    "trend": "downtrend",
+    "pct_from_52w_high": -18.17,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.68,
+    "ret_1d": -0.64,
+    "ret_5d": 1.45,
+    "ret_20d": -8.41,
+    "rsi14": 43.643182,
+    "trend": "downtrend",
+    "pct_from_52w_high": -42.54,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 28.72,
+    "ret_1d": 3.2,
+    "ret_5d": 6.13,
+    "ret_20d": 8.25,
+    "rsi14": 59.066037,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -12.52,
+    "gap_pct": null
+   },
+   "QQQ": {
+    "price": 632.6,
+    "ret_1d": -3.23,
+    "ret_5d": -5.89,
+    "ret_20d": -8.37,
+    "rsi14": 40.097321,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -17.08,
+    "gap_pct": null
+   },
+   "RSP": {
+    "price": 212.25,
+    "ret_1d": -2.75,
+    "ret_5d": -3.5,
+    "ret_20d": -4.67,
+    "rsi14": 40.209621,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.33,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 35.27,
+    "ret_1d": 2.98,
+    "ret_5d": 5.13,
+    "ret_20d": 7.99,
+    "rsi14": 64.649053,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.32,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 39.27,
+    "ret_1d": -7.62,
+    "ret_5d": -5.44,
+    "ret_20d": -15.82,
+    "rsi14": 40.283554,
+    "trend": "downtrend",
+    "pct_from_52w_high": -64.24,
+    "gap_pct": null
+   },
+   "SMH": {
+    "price": 413.49,
+    "ret_1d": -5.11,
+    "ret_5d": -11.87,
+    "ret_20d": -18.44,
+    "rsi14": 39.037595,
+    "trend": "downtrend",
+    "pct_from_52w_high": -38.45,
+    "gap_pct": null
+   },
+   "SPY": {
+    "price": 703.5,
+    "ret_1d": -2.93,
+    "ret_5d": -4.83,
+    "ret_20d": -7.41,
+    "rsi14": 35.726037,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -9.99,
+    "gap_pct": null
+   },
+   "TAN": {
+    "price": 36.18,
+    "ret_1d": -4.18,
+    "ret_5d": -8.06,
+    "ret_20d": -17.68,
+    "rsi14": 39.346322,
+    "trend": "downtrend",
+    "pct_from_52w_high": -52.14,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 81.55,
+    "ret_1d": 0.59,
+    "ret_5d": 2.1,
+    "ret_20d": 1.18,
+    "rsi14": 58.894298,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.7,
+    "gap_pct": null
+   },
+   "UNG": {
+    "price": 11.31,
+    "ret_1d": 9.17,
+    "ret_5d": 9.7,
+    "ret_20d": 10.67,
+    "rsi14": 63.511824,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -33.57,
+    "gap_pct": null
+   },
+   "URA": {
+    "price": 28.47,
+    "ret_1d": -5.32,
+    "ret_5d": -9.01,
+    "ret_20d": -15.37,
+    "rsi14": 38.641675,
+    "trend": "downtrend",
+    "pct_from_52w_high": -54.29,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 136.33,
+    "ret_1d": -0.65,
+    "ret_5d": -2.75,
+    "ret_20d": -3.63,
+    "rsi14": 41.970405,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.66,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 30.27,
+    "ret_1d": 1.17,
+    "ret_5d": 0.77,
+    "ret_20d": 3.13,
+    "rsi14": 75.823853,
+    "trend": "uptrend",
+    "pct_from_52w_high": 0.0,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 156.48,
+    "ret_1d": -2.52,
+    "ret_5d": -4.94,
+    "ret_20d": 0.11,
+    "rsi14": 50.437227,
+    "trend": "uptrend",
+    "pct_from_52w_high": -7.89,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 49.75,
+    "ret_1d": -3.92,
+    "ret_5d": -4.69,
+    "ret_20d": -6.17,
+    "rsi14": 41.217441,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.93,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 109.53,
+    "ret_1d": -1.63,
+    "ret_5d": 0.83,
+    "ret_20d": 0.86,
+    "rsi14": 54.401968,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.2,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 61.79,
+    "ret_1d": -1.64,
+    "ret_5d": -1.66,
+    "ret_20d": -2.49,
+    "rsi14": 43.300891,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -11.92,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 54.67,
+    "ret_1d": -2.72,
+    "ret_5d": -3.41,
+    "ret_20d": -6.75,
+    "rsi14": 37.23685,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.94,
+    "gap_pct": null
+   },
+   "XLI": {
+    "price": 162.46,
+    "ret_1d": -3.63,
+    "ret_5d": -5.71,
+    "ret_20d": -4.98,
+    "rsi14": 42.60939,
+    "trend": "downtrend",
+    "pct_from_52w_high": -13.44,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 154.2,
+    "ret_1d": -4.15,
+    "ret_5d": -7.71,
+    "ret_20d": -11.56,
+    "rsi14": 39.033208,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -24.13,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 89.91,
+    "ret_1d": -1.62,
+    "ret_5d": -1.95,
+    "ret_20d": -1.68,
+    "rsi14": 46.032917,
+    "trend": "uptrend",
+    "pct_from_52w_high": -4.1,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 43.37,
+    "ret_1d": -1.88,
+    "ret_5d": -1.18,
+    "ret_20d": -2.74,
+    "rsi14": 46.804608,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -5.86,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 42.88,
+    "ret_1d": -1.92,
+    "ret_5d": -3.96,
+    "ret_20d": -2.15,
+    "rsi14": 42.480877,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.88,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 179.64,
+    "ret_1d": -2.27,
+    "ret_5d": -1.58,
+    "ret_20d": -4.93,
+    "rsi14": 43.87342,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.59,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 114.36,
+    "ret_1d": -2.01,
+    "ret_5d": -5.31,
+    "ret_20d": -5.48,
+    "rsi14": 40.526032,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.95,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "AMD",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 407.45,
+   "why_scanned": [
+    "trending on Reddit (#6)"
+   ],
+   "setups": [
+    "strong 20-day move (-26.3%)"
+   ],
+   "atr_pct": 9.38,
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price of 407.45 trades well below the 20-day SMA of 462.591, 50-day SMA of 515.598, and 200-day SMA of 444.727, signaling persistent macro downtrend.",
+      "RSI at 41.05 shows weakening momentum but has not reached deeply oversold levels.",
+      "Composite scoring model stands at 48% confidence, remaining within the 45-55% neutral band where no clear statistical edge exists."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Impressive trailing growth with revenue up 41.87% YoY and EPS growth of 127.4%, but premium valuation persists at a P/E of 88.838.",
+      "Citigroup reduced its price target from $800 to $720, reflecting multiple compression across the semiconductor space.",
+      "Systematic composite score nets to 0 due to strong operating metrics offset by tight macro financial conditions and sector-wide multiple contraction."
+     ]
+    },
+    "news_sentiment": {
+     "score": 52,
+     "points": [
+      "Sentiment volume is elevated with Reddit rank at #6 (80 mentions in 24h vs 57 prior), driven by the appointment of Fei-Fei Li as Chief Scientist and the Robotec physical AI partnership.",
+      "Headlines are mixed, balanced by Citigroup's price target reduction to $720.",
+      "Aggregate sentiment confidence is 52%, below the required 70% threshold for an actionable directional signal."
+     ]
+    },
+    "smart_money": {
+     "score": 46,
+     "points": [
+      "Short volume stands at 54.3%, within typical market-making inventory ranges (40-55%).",
+      "Options put/call volume ratio is moderate at 0.76 with an implied move of 6.86%.",
+      "Insiders logged 49 open-market sales totaling $63,668,593 with zero open-market buys over the last 90 days, but institutional net order flow lacks statistically significant extreme imbalance."
+     ]
+    },
+    "event_desk": {
+     "score": 40,
+     "points": [
+      "No immediate earnings date is listed in the current window following the 2026-09-30 report where EPS beat at 2.09 vs 1.9704 expected (6.1% surprise).",
+      "Historical EPS surprises have been positive (14.8%, 4.8%, 1.8%, 6.1%), yet shares fell -6.94% 1-day and -16.92% 5-day on broader macro tech liquidations.",
+      "With 14-day ATR at 38.21 (9.38%) and 3-day options implied move at 6.86%, gap risk is acute; desk recommends trading price reactions post-catalyst rather than holding naked risk."
+     ]
+    },
+    "best_style": "mean reversion",
+    "kronos": {
+     "score": 3,
+     "points": [
+      "Kronos: +6.5% expected over 5 days, 85% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "AMD has plunged 26.31% over 20 days and 38.13% from its 52-week high, presenting strong long-term valuation upside toward the analyst target mean of 646.19. Strategic expansion into physical AI via Robotec and the addition of Fei-Fei Li provide technical leadership catalysts.",
+    "catalysts": [
+     "Mean-reversion bounce toward 20-day SMA of 462.591",
+     "Analyst price target consensus upside of 58.6%"
+    ]
+   },
+   "bear": {
+    "case": "The bull thesis attempts to catch a falling knife in a high-beta stock (beta 2.611) amid an aggressive market-wide panic regime where semiconductors are being dumped (SMH -18.44% in 20 days). AMD trades below its 200-day SMA of 444.727, insiders dumped $63.67M in stock with zero buys, and desk rules expressly forbid buying falling tech equities below both their 20-day and 50-day moving averages without a confirmed higher low.",
+    "risks": [
+     "Forced systematic liquidation across semiconductor holdings",
+     "Break of the 20-day low at 370.4 leading to further downside"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A premature long entry gets crushed as broad tech liquidation accelerates, pushing AMD straight through its 20-day low of 370.40 without finding support. Conversely, shorting here fails because the stock is already down 26.31% in 20 days, triggering an abrupt short-covering squeeze toward 450.00.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules strictly prohibit taking long mean-reversion trades on assets below both the 20-day SMA (462.591) and 50-day SMA (515.598) without a confirmed higher-low candle close, while the market playbook prohibits blind dip-buying in tech. Simultaneously, desk rules prohibit shorting high-beta stocks (beta 2.611) unless the 20-day low (370.40) is broken.",
+    "bucket": "tactical",
+    "style": "mean reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 4,
+    "confidence_pct": 42,
+    "odds_reasoning": "Historical setup win rate on strong 20-day declines is 43.7% for longs and 42.6% for shorts, with both directional styles currently bounded by rulebook gating criteria.",
+    "horizon": "1-5 days",
+    "thesis": "AMD is caught between heavy macro semiconductor liquidation and conflicting rulebook criteria. Long positions are barred because price is trapped below the 20-day, 50-day, and 200-day moving averages without a technical reversal base. Short positions are barred because high-beta names cannot be shorted until breaking below their 20-day low of 370.40. Standing aside preserves capital until either a structural breakdown or an actionable reversal setup triggers.",
+    "invalidation": "A daily close above the 20-day SMA (462.591) with a confirmed higher low would enable long setups, whereas a decisive breakdown below 370.40 would activate short momentum setups.",
+    "plain_english": "We are passing on AMD right now. The stock has dropped sharply (-26.31% over 20 days), but market rules prevent us from buying falling tech stocks that are below their key moving averages [trend lines showing average prices over 20, 50, and 200 days] before they show a clear bounce. At the same time, we cannot short-sell [bet against] the stock because our rules require a high-volatility stock to break its recent 20-day low of 370.40 before jumping in. Sitting out preserves our cash until a clear, permitted edge appears.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 407.45
+     },
+     {
+      "fact": "technicals.low_20",
+      "value": 370.4
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 462.591
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 515.5984
+     },
+     {
+      "fact": "fundamentals.beta",
+      "value": 2.611
+     },
+     {
+      "fact": "insiders_last_90d.sell_value_usd",
+      "value": 63668593
+     }
+    ],
+    "base_win_pct": 17,
+    "base_trades": 12
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "ASTS",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 24.93,
+   "why_scanned": [
+    "trending on Reddit (#27)"
+   ],
+   "setups": [
+    "strong 20-day move (-31.9%)"
+   ],
+   "atr_pct": 12.18,
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price of $24.93 is well below the 20-day ($27.61), 50-day ($37.45), and 200-day ($67.66) SMAs, confirming an entrenched downtrend.",
+      "RSI14 is at 36.21, approaching oversold territory but lacking positive divergence or a confirmed higher-low candle close.",
+      "Composite technical score falls within the 45-55% neutral band, indicating no high-probability directional edge at current levels."
+     ]
+    },
+    "fundamental": {
+     "score": -15,
+     "points": [
+      "Top-line revenue grew 671.04% YoY, but net margin stands at -439.71% with return on equity at -33.32%.",
+      "Debt-to-equity ratio is high at 2.37, and the company has missed EPS expectations in each of the last four quarters.",
+      "Fundamental composite score sits in a narrow band around zero given speculative valuation (P/S of 67.0) offset by rapid top-line scaling."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "Company reaffirmed its $1B revenue target and highlighted in-house rocket cost reduction plans on Dec 8.",
+      "Social sentiment increased with Reddit rank rising from 41 to 27 (25 mentions in 24h), but overall sentiment polarity does not exceed the required 70% confidence threshold.",
+      "Net news and sentiment score remains neutral given the conflicting impact of positive company PR versus broad tech sector liquidations."
+     ]
+    },
+    "smart_money": {
+     "score": -20,
+     "points": [
+      "Short volume ratio remains elevated at 61.0% latest and 61.9% 5-day average, showing sustained selling pressure.",
+      "Insiders sold $3,063,880 against $1,025,401 bought over the last 90 days.",
+      "Institutional ownership is 51.3% with short interest at 25.3% of float; however, net order-flow imbalance does not exceed statistical significance to trigger a directional trade."
+     ]
+    },
+    "event_desk": {
+     "score": -25,
+     "points": [
+      "Earnings history shows four consecutive negative surprises (-7.0%, -8.7%, -188.5%, -59.3%), highlighting persistent execution risk.",
+      "Options market prices a 13.04% implied move into the upcoming Dec 18 expiry with 40% implied volatility.",
+      "Stock dropped 7.39% in 1 day and 17.97% in 5 days despite recent reaffirmed guidance, indicating market skepticism; trade the post-catalyst reaction rather than holding through binary events."
+     ]
+    },
+    "best_style": "short/fade",
+    "kronos": {
+     "score": -2,
+     "points": [
+      "Kronos: -3.4% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "ASTS is down 81.38% from its 52-week high of $133.86 and trades at $24.93, offering deep valuation repricing for a company growing revenue at 671.04% YoY. Wall Street consensus price target sits at $55.68 (123.4% upside), and high short interest (25.3% of float, 3.8 days to cover) provides powder for a rapid short squeeze if execution milestones are hit. However, model confidence remains under 60% probability of positive Sharpe improvement due to macro headwinds.",
+    "catalysts": [
+     "Short squeeze triggered by high short interest (25.3% of float) on positive commercial updates",
+     "Analyst price target revisions toward consensus mean of $55.68"
+    ]
+   },
+   "bear": {
+    "case": "ASTS is a high-beta (3.07) speculative growth stock bleeding cash with a net margin of -439.71% and four consecutive quarterly earnings misses. In a panic/high-volatility macro regime where the playbook strictly forbids dip-buying in growth tech equities, catching this falling knife is unacceptable. Furthermore, short volume dominates trading at 61.0%, and the Kronos model projects another -3.42% expected decline over the next 5 days.",
+    "risks": [
+     "Continued multiple compression in high-beta tech during broad market risk-off liquidation",
+     "Further dilution or balance sheet strain given debt-to-equity of 2.37"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If shorted, a sudden short squeeze could trigger violently on high short interest (25.3% of float), while entering short violates desk rules because price ($24.93) has not broken down below its 20-day low ($22.50). If bought long, the persistent downtrend and panic macro regime would continue pushing the stock toward new 52-week lows, violating the rule against longing assets below both the 20-day and 50-day SMAs without a higher-low candle close.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Passing due to negative expected value and desk rulebook restrictions: shorting a high-beta stock requires a confirmed breakdown below its 20-day low ($22.50, currently $24.93), while longing is prohibited because the asset is trading below its 20-day and 50-day SMAs without a confirmed higher-low daily candle close.",
+    "bucket": "tactical",
+    "style": "short/fade",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 1,
+    "confidence_pct": 35,
+    "odds_reasoning": "Historical setup momentum win rate is only 34% with negative average R (-0.07), Kronos predicts a negative 5-day move with only 40% probability up, and both long and short entries are currently blocked by desk risk rules.",
+    "horizon": "1-5 days",
+    "thesis": "ASTS is in a severe technical downtrend, falling 31.92% over the last 20 days and trading below all major moving averages. However, desk rulebook constraints prohibit taking a short on high-beta single stocks unless the price confirms a breakdown below its 20-day low of $22.50. Simultaneously, going long is invalid under rulebook criteria because price is below the 20-day and 50-day SMAs without a daily higher-low reversal candle close. With no clear edge and negative expected return, capital is preserved by passing.",
+    "invalidation": "A decisive daily breakdown below $22.50 would permit tactical shorting, while a daily close above the 20-day SMA ($27.61) with a confirmed higher low would allow reassessment for a mean-reversion long.",
+    "plain_english": "We are passing on AST SpaceMobile right now because it is caught in a difficult spot between our strict trading rules. To bet against the stock [shorting], our rules require it to break below its 20-day low ($22.50), but it is currently at $24.93. To bet on a bounce [going long], the stock would need to show a clear turning point on the daily chart, which has not happened yet as it falls alongside the broader tech market. Because neither side offers a safe, profitable setup today, the best move is to sit out and protect our money.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 24.93
+     },
+     {
+      "fact": "technicals.low_20",
+      "value": 22.5
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 27.612
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 37.4532
+     },
+     {
+      "fact": "fundamentals.net_margin_pct",
+      "value": -439.71
+     },
+     {
+      "fact": "short_interest_and_analysts.short_pct_of_float",
+      "value": 25.3
+     }
+    ],
+    "base_win_pct": 12,
+    "base_trades": 8
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "SNDK",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 85.43,
+   "why_scanned": [
+    "one of today's most-traded stocks",
+    "trending on Reddit (#20)"
+   ],
+   "setups": [
+    "strong 20-day move (-30.1%)"
+   ],
+   "atr_pct": 13.36,
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "RSI 38.8 indicates oversold",
+      "Price 13% below SMA20",
+      "Long\u2011term downtrend (price -47% vs 200\u2011day avg)"
+     ]
+    },
+    "fundamental": {
+     "score": 55,
+     "points": [
+      "EPS surprises +5% to +76%",
+      "Analyst target upside 176%",
+      "High beta 3.387 raises risk"
+     ]
+    },
+    "news_sentiment": {
+     "score": 40,
+     "points": [
+      "Insider sales 55,798 shares",
+      "Negative news MiniMax open\u2011source launch",
+      "Reddit mentions down from 40 to 34"
+     ]
+    },
+    "smart_money": {
+     "score": 42,
+     "points": [
+      "Short volume latest 60.3% (high)",
+      "Short interest 5.1% of float",
+      "Days\u2011to\u2011cover 0.5 (low)"
+     ]
+    },
+    "event_desk": {
+     "score": 50,
+     "points": [
+      "No earnings date in next 5 days",
+      "Past EPS surprises strongly positive",
+      "Gap risk moderate"
+     ]
+    },
+    "best_style": "short/fade",
+    "kronos": {
+     "score": 1,
+     "points": [
+      "Kronos: +3.8% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "short",
+    "case": "Despite strong fundamentals, the macro\u2011risk\u2011off regime, heavy short\u2011sale pressure and bearish sentiment suggest the stock will continue its steep decline. A short position aligns with the desk's short\u2011momentum playbook for lagging semiconductors.",
+    "catalysts": [
+     "Continued risk\u2011off flow into Treasury safe\u2011havens",
+     "Potential further insider selling",
+     "No positive catalyst on the horizon"
+    ]
+   },
+   "bear": {
+    "case": "The stock\u2019s valuation is absurdly cheap (PE 5.5) and earnings have been exploding (+57% surprise Q3). If any positive news or a short\u2011squeeze ignites, the price could gap sharply higher, wiping out shorts. The high short interest also creates a squeeze risk.",
+    "risks": [
+     "Unexpected positive earnings revision",
+     "Short\u2011interest squeeze if news turns bullish",
+     "Analyst target median $236 implies >170% upside"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If we entered a short, a surprise earnings beat or a short\u2011squeeze triggered by the 5.1% float short could drive the price up 15\u201120% in a day, hitting our stop and causing a loss.",
+     "failure_more_likely": false
+    },
+    "decision": "pass",
+    "reason": "The mixed signals (bullish fundamentals vs bearish sentiment and short\u2011sale pressure) together with the desk's historically poor short/fade win rate make the expected value negative. In a panic regime we avoid adding a new directional stock bet.",
+    "bucket": "tactical",
+    "style": "short/fade",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base\u2011rate for short/fade is 0% win, Kronos shows unclear direction, and short\u2011interest risk of squeeze outweighs upside potential.",
+    "horizon": "1-5 days",
+    "thesis": "We stay out of SNDK for now. The stock is deeply down and oversold, but the macro environment is risk\u2011off and the desk\u2019s short\u2011fade track record is terrible. Potential upside from earnings surprise or a squeeze is too high to risk a new position.",
+    "invalidation": "Enter only if a clear positive catalyst (e.g., earnings beat) appears and short\u2011interest drops sharply.",
+    "plain_english": "We decided not to trade SNDK. The stock is falling hard and many traders are short, but the company\u2019s earnings have been blowing past expectations, so a surprise could push the price up fast. Our own short\u2011selling track record on similar setups is zero wins, so the odds of making money are low. Better to wait for a clearer signal before risking money.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 38.798985
+     },
+     {
+      "fact": "fundamentals.pe_ratio",
+      "value": 5.475
+     },
+     {
+      "fact": "short_interest_and_analysts.short_pct_of_float",
+      "value": 5.1
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 14.51
+     },
+     {
+      "fact": "kronos_forecast.signal_strength",
+      "value": 0.22
+     }
+    ],
+    "base_win_pct": 12,
+    "base_trades": 8
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "SGOV",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 100.5,
+   "why_scanned": [
+    "trending on Reddit (#23)"
+   ],
+   "setups": [
+    "very overbought (fade or momentum candidate)",
+    "near 52-week high"
+   ],
+   "atr_pct": 0.02,
+   "specialists": {
+    "technical": {
+     "score": 50,
+     "points": [
+      "RSI14 is printed at 98.89, but this is an ultra-short 0-3 month Treasury ETF reflecting daily yield accrual rather than speculative momentum.",
+      "14-day ATR is 0.0194 (0.02%), indicating virtually nonexistent price dispersion.",
+      "Composite technical score falls squarely within the 45-55% neutral band, offering no actionable directional edge."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Beta is 0.004, confirming complete decorrelation from equity risk factors.",
+      "Underlying asset is short-dated US Treasury bills yielding standard risk-free rate with zero corporate earnings revisions.",
+      "Data-driven scoring model yields a neutral composite score centered around zero."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "Reddit mentions increased from 9 to 28 over 24 hours, but absolute volume is low and ambiguous retail flight-to-safety chatter.",
+      "No material news catalysts or company headlines present in the feed.",
+      "Polarity metrics do not breach the >70% confidence threshold, warranting a neutral stance."
+     ]
+    },
+    "smart_money": {
+     "score": 50,
+     "points": [
+      "Short volume ratio is 54.8%, perfectly in line with typical market-maker inventory turnover.",
+      "Options put/call volume ratio is 1.43 on near-zero volume and 0.0% implied volatility.",
+      "Order flow displays no statistically significant institutional accumulation or distribution edge."
+     ]
+    },
+    "best_style": "macro",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: +0.0% expected over 5 days, 55% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "SGOV is a capital preservation vehicle during a severe market panic where SPY fell 3.08% and commodities are liquidating. It offers a safe risk-free yield with virtually zero beta (0.004) and uninterrupted 60-day gains of 0.9%.",
+    "catalysts": [
+     "Flight to safety amid rising market-wide volatility (VIX at 26.23)",
+     "Accrual of 0-3 month Treasury bill yield"
+    ]
+   },
+   "bear": {
+    "case": "Bull thesis confuses active alpha with parking cash. With an ATR of 0.0194 and an expected 5-day move of just 0.02%, allocating active desk risk budget here generates negligible expected monetary value and ties up buying power needed for high-conviction risk-off shorts or dollar trends.",
+    "risks": [
+     "Zero tradable volatility to cover spreads or realize trading alpha",
+     "Opportunity cost during high-volatility market flush"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "Entering SGOV locks desk equity into a dead-flat cash instrument moving 2 cents a week, missing prime tactical short setups while generating zero trading R-multiples.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "SGOV has virtually zero daily volatility (ATR $0.0194 or 0.02%) and a beta of 0.004, offering zero trading edge or expected capital appreciation for an active trading desk.",
+    "bucket": "core",
+    "style": "macro",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 1,
+    "confidence_pct": 50,
+    "odds_reasoning": "Kronos projects an expected move of only 0.02% with signal strength 0.17, confirming price fluctuations are indistinguishable from zero alpha.",
+    "horizon": "1-5 days",
+    "thesis": "SGOV tracks 0-3 month Treasury bills and acts essentially as a cash equivalent. The 14-day ATR is under $0.02 on a $100.50 share price, meaning price action is dominated by fractional interest accruals rather than tradable momentum. Options implied volatility is 0.0% and Kronos predicts an expected move of only 0.02%. Trading this product fails the desk's mandate to generate positive expected value from real market swings.",
+    "invalidation": "A macro regime change triggering structural yield inversion or massive ETF dislocation exceeding 1% price swings.",
+    "plain_english": "We are passing on SGOV because it is an exchange-traded fund that holds ultra-short government debt and acts like cash. Its price barely wiggles\u2014its daily range [ATR, average true range] is less than two pennies on a hundred-dollar share. While safe, buying it on an active trading desk ties up money for practically zero profit potential. Our mandate requires trading setups that actually move enough to generate meaningful gains.",
+    "evidence": [
+     {
+      "fact": "technicals.atr14",
+      "value": 0.019388
+     },
+     {
+      "fact": "fundamentals.beta",
+      "value": 0.004
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 0.02
+     },
+     {
+      "fact": "kronos_forecast.expected_move_pct",
+      "value": 0.02
+     },
+     {
+      "fact": "options_market.implied_vol_pct",
+      "value": 0.0
+     }
+    ],
+    "base_win_pct": 56,
+    "base_trades": 9
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 5,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "CRM",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 169.42,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-22.3%)"
+   ],
+   "atr_pct": 5.3,
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price of $169.42 is trading well below the 20-day SMA ($191.23), 50-day SMA ($216.03), and 200-day SMA ($197.23), confirming a severe long-term downtrend (-14.1% vs 200-day SMA).",
+      "RSI14 is deeply oversold at 26.31 with a 20-day return of -22.29% and a 60-day drawdown of -32.26%.",
+      "Weighted composite score sits at 48% (within the 45-55% no-clear-edge band); oversold conditions conflict with severe downward momentum and failure to break the 20-day low ($167.88)."
+     ]
+    },
+    "fundamental": {
+     "score": 50,
+     "points": [
+      "Valuation has compressed significantly with P/E at 14.48, Price-to-Sales at 3.07, and gross margins robust at 77.25% with net margin of 21.21%.",
+      "YoY revenue growth remains steady at 12.38% (13.36% last quarter) and EPS growth YoY at 50.08%, with four consecutive positive EPS surprises (+19.2% to +78.4%).",
+      "Offsetting these strong metrics are negative earnings revisions and price target cuts (Daiwa lowered target to $263 from $315), leaving the systematic composite score neutral at zero."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "Headlines highlight Agentic AI partnerships (Geminiforce with Google Cloud, Pulse Platform investment, and Alto launch), but the market completely faded the Q3 earnings release from Dec 9.",
+      "Sentiment polarity score remains ambiguous across retail and institutional channels, falling short of the >70% confidence threshold required to trigger a directional trade call."
+     ]
+    },
+    "smart_money": {
+     "score": 49,
+     "points": [
+      "Short volume stands at 44.4% (5-day average 49.2%), reflecting typical market-maker inventory rebalancing rather than an acute institutional short squeeze or dump.",
+      "Insiders show light net selling over 90 days ($25.38M sells vs $1.00M buys), while institutional ownership is high at 86.8% with Coatue holding 3.4% ($1.84B).",
+      "Net order-flow imbalance does not breach statistical significance thresholds; smart-money tracker remains neutral."
+     ]
+    },
+    "event_desk": {
+     "score": 45,
+     "points": [
+      "Upcoming earnings event is behind us: Salesforce reported Q3 fiscal 2027 earnings on Dec 9 ($11.6B rev, up 13% YoY), extending its streak of beats (past surprises: +19.2%, +78.4%, +23.2%, +23.9%).",
+      "Market reaction to earnings was intensely negative, driving CRM down -7.36% over 5 days and -3.06% on the day, ignoring AI partnership announcements.",
+      "Options implied move for Dec 18 expiry is 5.57% with a put/call volume ratio of 0.34; with the major catalyst passed and the market actively liquidating, event recommendation is to trade the reaction post-stabilization rather than initiating fresh directional event risk."
+     ]
+    },
+    "best_style": "mean reversion",
+    "kronos": {
+     "score": 5,
+     "points": [
+      "Kronos: +5.5% expected over 5 days, 85% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "CRM is severely washed out at RSI 26.31, sitting near 52-week support with valuation down to 14.48x P/E despite 13.36% quarterly revenue growth. Kronos forecast projects an 85% probability of an upward move with a 5-day expected gain of +5.47%. However, without a confirmed higher-low daily candle close and given macro tech liquidations, confidence score falls below our 60% Sharpe improvement threshold, requiring a neutral stance.",
+    "catalysts": [
+     "Kronos 5-day forecast projecting +5.47% move with 85% up probability",
+     "Heavily oversold RSI of 26.31 and low P/E multiple of 14.48"
+    ]
+   },
+   "bear": {
+    "case": "CRM is caught in an aggressive tech liquidation wave, down -22.29% over 20 days and -32.26% over 60 days. The post-earnings rally failed instantly, and Daiwa's price target slash to $263 reflects expanding operational expenses. However, shorting here directly violates desk rules: CRM beta is 1.334 and price ($169.42) has not confirmed a breakdown below its 20-day low of $167.88, while shorting into an RSI of 26 carries severe squeeze risk.",
+    "risks": [
+     "Violating desk rule by shorting a high-beta stock above its 20-day low of $167.88",
+     "Overextended downside with RSI at 26.31 inviting sharp counter-trend squeezes"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A long trade entered here gets run over as broader market panic and tech liquidation drag CRM straight through its 20-day low of $167.88 toward 52-week lows ($146.06). Conversely, a short trade gets chopped by an aggressive oversold mean-reversion bounce toward the 20-day SMA ($191.23) given RSI at 26.31 and an 85% Kronos upward probability.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules strictly forbid both sides: long mean-reversion trades are barred below the 20-day and 50-day SMAs without a confirmed higher-low daily close, while shorting high-beta CRM (beta 1.334) is barred because price ($169.42) has not broken below its 20-day low ($167.88).",
+    "bucket": "tactical",
+    "style": "mean reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 4,
+    "confidence_pct": 45,
+    "odds_reasoning": "Base rate for mean reversion is negative (-0.44R on the desk), and the stock is trapped between an oversold condition (RSI 26.31) and forbidden rule thresholds on both long and short sides.",
+    "horizon": "1-5 days",
+    "thesis": "Salesforce is caught in heavy distribution, falling -22.29% over 20 days and closing at $169.42 following its earnings report. The stock is deeply oversold with an RSI of 26.31 and an 85% Kronos 5-day upward simulation, but desk rules explicitly forbid long entries without a higher-low candle close when trading below both the 20-day SMA ($191.23) and 50-day SMA ($216.03). At the same time, shorting is blocked because CRM's beta is 1.334 and its price remains above the 20-day low of $167.88. Sitting on the sidelines protects capital during this high-volatility panic regime.",
+    "invalidation": "A daily close forming a confirmed higher-low candle above $175.00 would validate a long mean-reversion setup, whereas a confirmed daily breakdown below $167.88 would permit a trend short.",
+    "plain_english": "Salesforce stock has fallen sharply by over 22% in the last month, leaving it very oversold [a condition where price drops so fast that a rebound becomes common]. While an AI forecast suggests it could bounce soon, our desk rules strictly forbid buying falling stocks until they prove they can stop dropping by printing a higher daily low. At the same time, our rules prevent us from betting against the stock [shorting] because it has not fallen below its recent 20-day bottom of $167.88. We are choosing to stand aside and keep our cash safe until a clean, compliant setup appears.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 169.42
+     },
+     {
+      "fact": "technicals.low_20",
+      "value": 167.88
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 191.227
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 216.0338
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 26.313322
+     },
+     {
+      "fact": "fundamentals.beta",
+      "value": 1.334
+     }
+    ],
+    "base_win_pct": 17,
+    "base_trades": 12
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "MUU",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 12.07,
+   "why_scanned": [
+    "one of today's most-traded stocks"
+   ],
+   "setups": [
+    "strong 20-day move (-35.6%)"
+   ],
+   "atr_pct": 20.82,
+   "specialists": {
+    "technical": {
+     "score": 35,
+     "points": [
+      "trend downtrend",
+      "price far below SMA20/50/200",
+      "RSI 42.8 (neutral)",
+      "strong 20\u2011day move -35.6%"
+     ]
+    },
+    "fundamental": {
+     "score": 40,
+     "points": [
+      "no earnings revisions",
+      "sector momentum negative",
+      "short volume 41.7% latest",
+      "Kronos forecast down"
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "no news items",
+      "no sentiment spikes"
+     ]
+    },
+    "smart_money": {
+     "score": 38,
+     "points": [
+      "high short\u2011interest (41.7% latest)",
+      "options implied move -26.5% (down)",
+      "no large block trades"
+     ]
+    },
+    "best_style": "short/fade",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -5.2% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "short",
+    "case": "MUU is in a deep, multi\u2011month downtrend, trading 80% below its 52\u2011week high with a 35% 20\u2011day drop and heavy short interest. The Kronos AI model and options market both signal further downside, giving a clear short edge.",
+    "catalysts": [
+     "Continued risk\u2011off regime and dollar strength",
+     "Sector weakness in high\u2011beta tech",
+     "Potential earnings\u2011related weakness (no upcoming positive news)"
+    ]
+   },
+   "bear": {
+    "case": "If any positive catalyst (e.g., unexpected earnings beat or acquisition rumor) appears, the massive short interest could trigger a squeeze, forcing the price sharply higher.",
+    "risks": [
+     "Implied volatility is extremely low (0.8%), suggesting the market does not price a big move",
+     "RSI near 43 indicates the stock is not yet oversold",
+     "Potential macro\u2011turnaround could lift risk\u2011on assets"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A sudden positive news flash sparks a short\u2011squeeze; MUU rallies above the 20\u2011day SMA, hitting the stop at $13.5 and wiping out the put premium.",
+     "failure_more_likely": false
+    },
+    "decision": "short",
+    "reason": "Multiple bearish signals (downtrend, high short interest, Kronos forecast, options implied move) give a positive expected value for a short\u2011biased trade.",
+    "bucket": "high_risk",
+    "style": "short/fade",
+    "expression": "put_options",
+    "order_type": "market",
+    "entry": 12.07,
+    "stop": 13.5,
+    "target": 8.9,
+    "conviction": 6,
+    "confidence_pct": 55,
+    "odds_reasoning": "Base short\u2011fade win rate is low, but combining high short interest (41.7%), Kronos down forecast, and a 26.5% implied move yields a ~55% chance of a 2.5R payoff.",
+    "horizon": "1-5 days",
+    "thesis": "MUU is entrenched in a long\u2011term downtrend and is heavily shorted. The risk\u2011off environment and a 26% implied downside move support a bearish put. If the price falls to ~9, the put will be deep ITM, delivering >2R on the risk of the premium.",
+    "invalidation": "If MUU closes above $13.5 or breaks above the 20\u2011day SMA (13.05) with strong volume, exit the position.",
+    "plain_english": "The stock is falling fast and many traders are betting it will keep dropping. We buy a put option, which makes money if the price goes down. If the price rises above $13.5 or breaks its short\u2011term average, we sell the option to cut losses.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 12.07
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 42.821473
+     },
+     {
+      "fact": "short_volume.short_volume_pct_latest",
+      "value": 41.7
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 26.51
+     },
+     {
+      "fact": "kronos_forecast.direction",
+      "value": "down"
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 13.0545
+     }
+    ],
+    "reach_odds": {
+     "target_distance_atr": 1.29,
+     "holding_days": 5,
+     "reached_pct": 36.6,
+     "windows": 495
+    },
+    "base_win_pct": 12,
+    "base_trades": 8,
+    "reward_to_risk": 2.22,
+    "confidence_used_pct": 35.9,
+    "expected_r": 0.16
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 5,
+    "problems": [
+     "cited 'kronos_forecast.direction', which isn't in the data"
+    ]
+   },
+   "kronos_odds": {
+    "expected_r": 0.14,
+    "model_expected_r": 0.48,
+    "target_first_pct": 35,
+    "stop_first_pct": 50,
+    "paths": 20
+   },
+   "status": "blocked_by_fact_check"
+  },
+  {
+   "symbol": "RIVN",
+   "venue": "alpaca",
+   "asset": "stock",
+   "status": "error",
+   "error": "All AI models failed:\ngemini-3.8-flash: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current us"
+  },
+  {
+   "symbol": "SOL/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 56.76,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-19.1%)"
+   ],
+   "atr_pct": 9.46,
+   "specialists": {
+    "technical": {
+     "score": 30,
+     "points": [
+      "Price (56.76) is significantly below SMA20 (66.09), SMA50 (78.74), and SMA200 (86.14)",
+      "Strong 20-day downtrend (-19.1%)",
+      "RSI at 30.55 indicates oversold conditions, but trend remains aggressively bearish"
+     ]
+    },
+    "fundamental": {
+     "score": 20,
+     "points": [
+      "DeFi Value Locked decreased by 23.98% over the last 30 days",
+      "Lack of positive forward-looking catalysts in the provided data"
+     ]
+    },
+    "news_sentiment": {
+     "score": 10,
+     "points": [
+      "Crypto Fear & Greed Index is at 5 (Extreme Fear)",
+      "Broad market regime is 'panic/high volatility'"
+     ]
+    },
+    "smart_money": {
+     "score": 50,
+     "points": [
+      "Insufficient order-flow or execution-size data to establish a statistically significant imbalance"
+     ]
+    },
+    "crypto_desk": {
+     "score": 15,
+     "points": [
+      "Broad weakness in majors: BTC down 22.13% over 20 days",
+      "Stablecoin supply decreasing (-2.66% 30d), suggesting a lack of fresh dry powder",
+      "High volatility regime with extreme fear dominating the tape"
+     ]
+    },
+    "best_style": "short/fade",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: -0.5% expected over 5 days, 55% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "SOL is approaching its 52-week low (52.13) and is technically oversold (RSI 30.55), presenting a potential mean-reversion opportunity if the panic peaks.",
+    "catalysts": [
+     "Touch of 52-week low support at 52.13",
+     "Potential bounce from extreme fear (Fear & Greed = 5)"
+    ]
+   },
+   "bear": {
+    "case": "The trend is violently down across all timeframes. SOL is lagging Bitcoin, which is in a freefall, and the macro regime is an aggressive risk-off flush. Buying here is catching a falling knife in a market where liquidity is drying up.",
+    "risks": [
+     "Continued liquidation of high-beta crypto assets",
+     "Breakdown below the 20-day low of 52.13",
+     "Sustained USD strength (UUP uptrend) crushing risk assets"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "A long position is entered based on the RSI being oversold, but the asset continues to slide as the broader crypto market enters a deeper liquidation phase, breaking the 52-week low of 52.13.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Direct violation of Desk Rulebook: All cryptocurrency trades are suspended until the crypto win-rate rises above 10% and average R-ratio improves to -0.3 (current win-rate: 0%, avg R: -0.8). Additionally, the Market Game Plan explicitly forbids unhedged long risk-on crypto bets during 'Extreme Fear' and 'risk-off' regimes.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 1,
+    "confidence_pct": 0,
+    "odds_reasoning": "Trade is prohibited by hard desk rules and the current risk-off regime.",
+    "horizon": null,
+    "thesis": null,
+    "invalidation": null,
+    "plain_english": "We are not trading SOL right now. The firm's rules forbid buying crypto when the market is in a 'panic' [a state of extreme selling] and specifically when our recent crypto trades have been losing money. It is too risky to buy while prices are crashing and everyone is afraid.",
+    "evidence": [
+     {
+      "fact": "desk_history_on_this_symbol.win_pct",
+      "value": 0
+     },
+     {
+      "fact": "desk_history_on_this_symbol.avg_r",
+      "value": -0.8
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 5
+     },
+     {
+      "fact": "technicals.trend",
+      "value": "downtrend"
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 1,
+    "problems": [
+     "cited 'desk_history_on_this_symbol.win_pct', which isn't in the data",
+     "cited 'desk_history_on_this_symbol.avg_r', which isn't in the data",
+     "cited 'technicals.trend', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "DOT/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 0.5334,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-18.4%)"
+   ],
+   "atr_pct": 9.83,
+   "specialists": {
+    "technical": {
+     "score": 0,
+     "points": [
+      "Rule violation: Long crypto trades are prohibited in risk-off regime.",
+      "Rule violation: All crypto trades suspended due to win rate (0%) < 10% and avg R (-0.8) < -0.3."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Rule violation: Long crypto trades are prohibited in risk-off regime.",
+      "Rule violation: All crypto trades suspended due to win rate (0%) < 10% and avg R (-0.8) < -0.3."
+     ]
+    },
+    "news_sentiment": {
+     "score": 0,
+     "points": [
+      "Rule violation: Long crypto trades are prohibited in risk-off regime.",
+      "Rule violation: All crypto trades suspended due to win rate (0%) < 10% and avg R (-0.8) < -0.3."
+     ]
+    },
+    "smart_money": {
+     "score": 0,
+     "points": [
+      "Rule violation: Long crypto trades are prohibited in risk-off regime.",
+      "Rule violation: All crypto trades suspended due to win rate (0%) < 10% and avg R (-0.8) < -0.3."
+     ]
+    },
+    "crypto_desk": {
+     "score": 0,
+     "points": [
+      "Rule violation: Long crypto trades are prohibited in risk-off regime.",
+      "Rule violation: All crypto trades suspended due to win rate (0%) < 10% and avg R (-0.8) < -0.3."
+     ]
+    },
+    "best_style": "pass",
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: -1.6% expected over 5 days, 35% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "No valid case. Desk rules prohibit long crypto in risk-off regime and suspend all crypto trading due to poor historical performance.",
+    "catalysts": []
+   },
+   "bear": {
+    "case": "No valid case. Desk rules prohibit long crypto in risk-off regime and suspend all crypto trading due to poor historical performance.",
+    "risks": []
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "The trade would have been rejected by the desk's automated rulebook before execution because the market regime is 'panic/high volatility' (risk-off) and the desk's crypto win rate (0%) is below the 10% threshold required to resume trading. Attempting to override this would violate the mandate to follow the rulebook.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rules explicitly prohibit long cryptocurrency trades in a risk-off/panic regime and suspend all crypto trading until win rate exceeds 10% and avg R exceeds -0.3. Current crypto stats are 0% win rate and -0.8 avg R. Therefore, no trade is permitted.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "N/A - Trade prohibited by desk rules.",
+    "horizon": null,
+    "thesis": "The desk is in a panic/high volatility regime. The rulebook forbids long crypto bets in this environment. Furthermore, the desk's historical performance in crypto (0% win rate, -0.8 avg R) triggers a suspension of all crypto trading until performance improves. DOT/USD cannot be traded.",
+    "invalidation": "N/A",
+    "plain_english": "We are not trading this coin. The market is in a panic, and our rules say we cannot buy crypto when the market is falling. Also, our past trades in crypto have lost money, so we have paused all crypto trading until we get better at it.",
+    "evidence": [
+     {
+      "fact": "market_game_plan.regime",
+      "value": "panic/high volatility"
+     },
+     {
+      "fact": "desk_rules[7]",
+      "value": "Do not execute long cryptocurrency trades when the broader market regime is classified as risk-off."
+     },
+     {
+      "fact": "desk_rules[14]",
+      "value": "Suspend all cryptocurrency trades (both long and short) until the overall crypto win\u2011rate rises above 10% and the average R\u2011ratio improves to at least \u20130.3."
+     },
+     {
+      "fact": "desk_record.by_asset.crypto.win_pct",
+      "value": 0
+     },
+     {
+      "fact": "desk_record.by_asset.crypto.avg_r",
+      "value": -0.8
+     }
+    ],
+    "base_win_pct": 0,
+    "base_trades": 7
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 0,
+    "problems": [
+     "cited 'market_game_plan.regime', which isn't in the data",
+     "cited 'desk_rules[7]', which isn't in the data",
+     "cited 'desk_rules[14]', which isn't in the data",
+     "cited 'desk_record.by_asset.crypto.win_pct', which isn't in the data",
+     "cited 'desk_record.by_asset.crypto.avg_r', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  }
+ ],
+ "ai_calls": 8,
+ "ai_attempts": 29,
+ "minutes": 10.9
+}

@@ -7287,7 +7287,7 @@
   "filled_qty": 9735.0,
   "filled_qty_initial": 9735.0,
   "opened_at": "2026-12-02T02:57:04-05:00",
-  "last_price": 1.4362599999999999,
+  "last_price": 1.438265,
   "max_r": 1.18,
   "min_r": -0.38,
   "stop_history": [
@@ -7738,8 +7738,8 @@
   "filled_qty": 11827.0,
   "filled_qty_initial": 11827.0,
   "opened_at": "2026-12-09T00:05:36-05:00",
-  "last_price": 112.328,
-  "max_r": 0.54,
+  "last_price": 112.212,
+  "max_r": 0.56,
   "min_r": -0.18
  },
  {
@@ -7787,7 +7787,7 @@
   "filled_qty": 8247.0,
   "filled_qty_initial": 8247.0,
   "opened_at": "2026-12-10T20:16:43-05:00",
-  "last_price": 19.857305,
+  "last_price": 19.824875,
   "max_r": 1.41,
   "min_r": 0,
   "stop_history": [
@@ -7835,9 +7835,54 @@
   "loan_apr": 0.08,
   "loan_basis": "cash",
   "entry_order_id": "b698fefc-c90b-4758-bf6a-a6bafa04f960",
-  "status": "pending",
+  "status": "cancelled",
   "notes": [
-   "2026-12-11T11:44 entry order placed"
-  ]
+   "2026-12-11T11:44 entry order placed",
+   "2026-12-12T03:28 entry never filled before the idea expired"
+  ],
+  "closed_at": "2026-12-12T03:28:19-05:00",
+  "exit_reason": "entry never filled before the idea expired"
+ },
+ {
+  "id": "2026-12-11-morning-PANW",
+  "plan_file": "2026-12-11-morning.json",
+  "symbol": "PANW",
+  "venue": "alpaca",
+  "asset": "stock",
+  "direction": "long",
+  "status": "skipped",
+  "skip_reason": "idea expired before an entry was possible",
+  "entry_plan": 438.26,
+  "initial_stop": 413.2,
+  "stop": 413.2,
+  "target": 478.0,
+  "bucket": "tactical",
+  "style": "pair trade",
+  "conviction": 4,
+  "thesis": "PANW is showing relative strength in a fearful market, supported by positive analyst target revisions and strong 20-day returns.",
+  "created_at": "2026-12-12T03:28:19-05:00",
+  "pair_id": "pair-2026-12-11-PANW-MSTR",
+  "pair_with": "MSTR"
+ },
+ {
+  "id": "2026-12-11-overnight-1316-USD_CHF",
+  "plan_file": "2026-12-11-overnight-1316.json",
+  "symbol": "USD_CHF",
+  "venue": "oanda",
+  "asset": "forex",
+  "direction": "long",
+  "status": "skipped",
+  "skip_reason": "idea expired before an entry was possible",
+  "entry_plan": 0.8624,
+  "initial_stop": 0.8521,
+  "stop": 0.8521,
+  "target": 0.8747,
+  "bucket": "core",
+  "style": "macro",
+  "conviction": 6,
+  "thesis": "USD/CHF is in a steady uptrend, trading above its 20\u2011day SMA and supported by net long USD speculators. The pair is near its 52\u2011week high but the macro bias remains bullish, offering a modest upside target about 1.2\u202fR above entry. A stop just below the 20\u2011day SMA limits downside if the overbought condition triggers a pull\u2011back.",
+  "created_at": "2026-12-12T03:28:19-05:00",
+  "pair_id": null,
+  "pair_with": null
  }
 ]

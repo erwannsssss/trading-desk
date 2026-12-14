@@ -7287,8 +7287,8 @@
   "filled_qty": 9735.0,
   "filled_qty_initial": 9735.0,
   "opened_at": "2026-12-02T02:57:04-05:00",
-  "last_price": 1.4378799999999998,
-  "max_r": 1.18,
+  "last_price": 1.4428100000000001,
+  "max_r": 1.41,
   "min_r": -0.38,
   "stop_history": [
    {
@@ -7738,8 +7738,8 @@
   "filled_qty": 11827.0,
   "filled_qty_initial": 11827.0,
   "opened_at": "2026-12-09T00:05:36-05:00",
-  "last_price": 112.2525,
-  "max_r": 0.56,
+  "last_price": 112.15950000000001,
+  "max_r": 0.6,
   "min_r": -0.18
  },
  {
@@ -7775,12 +7775,13 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "270",
-  "status": "open",
+  "status": "closed",
   "notes": [
    "2026-12-10T02:59 entry order placed",
    "2026-12-10T20:16 filled 8247 @ 19.79645",
    "2026-12-10T20:16 stop moved to breakeven",
-   "2026-12-11T11:45 emergency huddle (-0.9%): hold. The price move is normal\u2011day noise, the thesis is unchanged, and the stop at breakeven still protects risk adequately."
+   "2026-12-11T11:45 emergency huddle (-0.9%): hold. The price move is normal\u2011day noise, the thesis is unchanged, and the stop at breakeven still protects risk adequately.",
+   "2026-12-14T16:37 closed at 19.79645: stopped out, P&L $+0.00"
   ],
   "oanda_trade_id": "271",
   "entry_price": 19.79645,
@@ -7800,7 +7801,17 @@
     "stop": 19.79645
    }
   ],
-  "last_huddle": "2026-12-11T11:45:42-05:00"
+  "last_huddle": "2026-12-11T11:45:42-05:00",
+  "exit_price": 19.79645,
+  "exit_reason": "stopped out",
+  "closed_at": "2026-12-14T16:37:32-05:00",
+  "pnl_usd": 0.0,
+  "r_result": 0.0,
+  "postmortem": {
+   "verdict": "right but lost",
+   "what_happened": "The pair initially moved in our favor, reaching about 1.41R before reversing. After moving the stop to breakeven, the price fell back to the entry level and the trade was closed with zero P&L.",
+   "lesson": "On strong macro\u2011driven trades, avoid tightening the stop to breakeven too early; allow enough time for the expected move to materialize."
+  }
  },
  {
   "id": "2026-12-11-morning-MSTR",

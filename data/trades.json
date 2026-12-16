@@ -7276,12 +7276,13 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "245",
-  "status": "open",
+  "status": "closed",
   "notes": [
    "2026-12-01T05:02 entry order placed",
    "2026-12-02T02:57 filled 9735 @ 1.42597",
    "2026-12-10T20:16 stop moved to breakeven",
-   "2026-12-16T02:29 took half off at 1.4442 (+$60.55)"
+   "2026-12-16T02:29 took half off at 1.4442 (+$60.55)",
+   "2026-12-16T13:14 closed at 1.44457: hit target, P&L $+124.05"
   ],
   "oanda_trade_id": "246",
   "entry_price": 1.42597,
@@ -7302,7 +7303,17 @@
    }
   ],
   "partial_pnl": 60.55,
-  "partial_taken": true
+  "partial_taken": true,
+  "exit_price": 1.44457,
+  "exit_reason": "hit target",
+  "closed_at": "2026-12-16T13:14:18-05:00",
+  "pnl_usd": 124.05,
+  "r_result": 1.52,
+  "postmortem": {
+   "verdict": "right and won",
+   "what_happened": "The pair rallied from the entry around 1.426 to the target 1.445, hitting the target and generating a 1.52\u202fR profit. The stop was moved to breakeven as the trade progressed, and the position was fully closed at 1.44457.",
+   "lesson": "When macro fundamentals support a directional bias, place the stop just below a key moving\u2011average support and move it to breakeven once the trade is in profit to lock in gains."
+  }
  },
  {
   "id": "2026-12-01-evening-USD_CHF",

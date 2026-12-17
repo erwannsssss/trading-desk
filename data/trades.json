@@ -8048,9 +8048,9 @@
   "filled_qty": 9321.0,
   "filled_qty_initial": 9321.0,
   "opened_at": "2026-12-17T00:44:35-05:00",
-  "last_price": 1.99372,
+  "last_price": 1.992155,
   "max_r": 0,
-  "min_r": -0.18
+  "min_r": -0.27
  },
  {
   "id": "2026-12-16-morning-USD_CAD",
@@ -8095,9 +8095,9 @@
   "filled_qty": 17726.0,
   "filled_qty_initial": 17726.0,
   "opened_at": "2026-12-17T00:44:35-05:00",
-  "last_price": 1.4464899999999998,
+  "last_price": 1.4447800000000002,
   "max_r": 0,
-  "min_r": -0.07
+  "min_r": -0.21
  },
  {
   "id": "2026-12-16-evening-USD_JPY",
@@ -8132,9 +8132,39 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "302",
-  "status": "pending",
+  "status": "open",
   "notes": [
-   "2026-12-17T00:44 entry order placed"
-  ]
+   "2026-12-17T00:44 entry order placed",
+   "2026-12-17T06:56 filled 14313 @ 162.085"
+  ],
+  "oanda_trade_id": "303",
+  "entry_price": 162.085,
+  "filled_qty": 14313.0,
+  "filled_qty_initial": 14313.0,
+  "opened_at": "2026-12-17T06:56:22-05:00",
+  "last_price": 161.94,
+  "max_r": 0,
+  "min_r": -0.13
+ },
+ {
+  "id": "2026-12-17-overnight-0336-NZD_USD",
+  "plan_file": "2026-12-17-overnight-0336.json",
+  "symbol": "NZD_USD",
+  "venue": "oanda",
+  "asset": "forex",
+  "direction": "short",
+  "status": "skipped",
+  "skip_reason": "same bet: already 2 positions betting the USD goes up (USD_CAD, USD_JPY); one more would just be the same bet again",
+  "entry_plan": 0.53085,
+  "initial_stop": 0.53747,
+  "stop": 0.53747,
+  "target": 0.52291,
+  "bucket": "tactical",
+  "style": "macro",
+  "conviction": 7,
+  "thesis": "The NZD/USD is breaking below its 20\u2011day low, sits well under all moving averages and is heavily shorted by speculators. In a risk\u2011off environment the USD is favored, and the desk's macro style historically yields positive expectancy. A short position targets a 1.8\u2011ATR move to ~0.523 with a stop at ~0.537, offering a 1.2R reward.",
+  "created_at": "2026-12-17T06:56:22-05:00",
+  "pair_id": null,
+  "pair_with": null
  }
 ]

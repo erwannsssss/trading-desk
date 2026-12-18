@@ -1,0 +1,981 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-18",
+ "session": "intraday",
+ "created_at": "2026-12-18T14:07:51-05:00",
+ "dry_run": false,
+ "equity": 7770.62,
+ "macro": {
+  "regime": "recovery",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 40,
+   "tactical": 45,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "momentum swings in leading sectors like XLC and XBI",
+    "oversold relief bounces in crypto following extreme fear readings",
+    "tactical intraday momentum on broad index breadth expansions"
+   ],
+   "avoid": [
+    "initiating fresh longs in rate-sensitive laggards like ITB and KRE",
+    "chasing overextended USD pairs where positioning is crowded",
+    "holding unhedged high-beta positions through Friday close"
+   ]
+  },
+  "favored": [
+   "XLC (strong relative momentum up 2.42% 1d and 10.75% 20d)",
+   "XBI (leading sector with 10.91% 20d gain in established uptrend)",
+   "RSP (equal-weight broad market participation up 1.82% 1d, near highs)",
+   "ETH/USD (oversold recovery bouncing 4.79% 1d against extreme fear sentiment at 10)"
+  ],
+  "avoid": [
+   "KRE (severe weakness, down 10.58% over 20 days with RSI at 28.52)",
+   "ITB (pressured by 10-year Treasury yield at 4.90%, down 6.74% over 5 days)",
+   "GLD and SLV (precious metals facing persistent liquidation, GLD down 1.44% and SLV down 1.85% 1d)",
+   "UUP (overbought USD with RSI at 69.41 and speculator net positioning at 84th percentile)"
+  ],
+  "key_events": [
+   "2026-12-18: Consumer sentiment (UMich) - monitor consumer expectations and inflation gauge for rate path clues.",
+   "2026-12-23: Heavy macro data release (GDP, Durable Goods, PCE inflation) - tighten trailing stops ahead of the holiday week.",
+   "2026-12-18 Friday close: Pre-weekend squaring - trim speculative laggards before the 2-day session break."
+  ],
+  "overnight_read": "Risk appetite is rebounding briskly into Friday midday, with 79% of monitored stocks rising and VIX easing to 18.01. The US Dollar remains elevated near highs (UUP RSI at 69.41), but oversold crypto assets are generating sharp relief rallies out of extreme sentiment lows.",
+  "summary": "The broader market is staging a powerful relief rally, led by cyclical momentum in communications, discretionary, and equal-weight indexes. The VIX has compressed to 18.01 from a 20-day average of 22.95, confirming that immediate market stress has cooled. We are tactically leaning into momentum leaders and oversold mean-reversion plays while strictly avoiding rate-sensitive sectors hit by high bond yields. Because it is Friday, we will lock in intraday gains and avoid carrying unhedged speculative risk into the weekend."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "4.9",
+    "date": "2026-12-16"
+   },
+   "2-year Treasury yield": {
+    "value": "4.71",
+    "date": "2026-12-16"
+   },
+   "CPI (inflation index)": {
+    "value": "337.196",
+    "date": "2026-11-01"
+   },
+   "Unemployment rate": {
+    "value": "4",
+    "date": "2026-11-01"
+   },
+   "VIX (fear index)": {
+    "value": "20.38",
+    "date": "2026-12-17"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.18",
+    "date": "2026-12-17"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.71",
+    "date": "2026-12-17"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.13",
+    "date": "2026-12-17"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "125.1602",
+    "date": "2026-12-11"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.433",
+    "date": "2026-12-11"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-18",
+    "event": "Consumer sentiment (UMich)"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "GDP"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "Durable goods"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "PCE inflation / spending"
+   },
+   {
+    "date": "2026-12-24",
+    "event": "Weekly jobless claims"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 76.27,
+    "ret_1d": 1.73,
+    "ret_5d": 10.07,
+    "ret_20d": 10.65,
+    "rsi14": 57.339445,
+    "trend": "downtrend",
+    "pct_from_52w_high": -19.56,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 32.46,
+    "ret_1d": -0.55,
+    "ret_5d": -0.09,
+    "ret_20d": -3.85,
+    "rsi14": 39.192664,
+    "trend": "downtrend",
+    "pct_from_52w_high": -21.82,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 495.68,
+    "ret_1d": 1.35,
+    "ret_5d": 1.35,
+    "ret_20d": 1.34,
+    "rsi14": 47.306084,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.72,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 57.23,
+    "ret_1d": -0.52,
+    "ret_5d": 1.27,
+    "ret_20d": 2.27,
+    "rsi14": 47.900725,
+    "trend": "downtrend",
+    "pct_from_52w_high": -18.91,
+    "gap_pct": null
+   },
+   "EFA": {
+    "price": 97.845,
+    "ret_1d": 0.52,
+    "ret_5d": 0.02,
+    "ret_20d": -0.33,
+    "rsi14": 42.988767,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.59,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 39.45,
+    "ret_1d": 0.54,
+    "ret_5d": 0.1,
+    "ret_20d": -1.84,
+    "rsi14": 40.953467,
+    "trend": "downtrend",
+    "pct_from_52w_high": -12.04,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 88.945,
+    "ret_1d": 0.65,
+    "ret_5d": 2.38,
+    "ret_20d": 2.64,
+    "rsi14": 50.538092,
+    "trend": "downtrend",
+    "pct_from_52w_high": -10.68,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 69,
+    "ret_1d": 1.2,
+    "ret_5d": -0.12,
+    "ret_20d": -3.25,
+    "rsi14": 40.740866,
+    "trend": "downtrend",
+    "pct_from_52w_high": -12.81,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 29.66,
+    "ret_1d": 0.2,
+    "ret_5d": 1.96,
+    "ret_20d": 4.47,
+    "rsi14": 45.596597,
+    "trend": "downtrend",
+    "pct_from_52w_high": -29.77,
+    "gap_pct": null
+   },
+   "FXI": {
+    "price": 30.69,
+    "ret_1d": 0.85,
+    "ret_5d": -0.58,
+    "ret_20d": -1.63,
+    "rsi14": 43.368351,
+    "trend": "downtrend",
+    "pct_from_52w_high": -23.47,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 334.76,
+    "ret_1d": -1.31,
+    "ret_5d": -1.77,
+    "ret_20d": -0.13,
+    "rsi14": 42.985073,
+    "trend": "downtrend",
+    "pct_from_52w_high": -34.32,
+    "gap_pct": null
+   },
+   "HYG": {
+    "price": 76.025,
+    "ret_1d": 0.24,
+    "ret_5d": 0.43,
+    "ret_20d": 0.42,
+    "rsi14": 55.279033,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -2.44,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 90.94,
+    "ret_1d": 0.11,
+    "ret_5d": -0.49,
+    "ret_20d": 0.83,
+    "rsi14": 52.166946,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.75,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 53.015,
+    "ret_1d": 0.01,
+    "ret_5d": -0.55,
+    "ret_20d": 1.93,
+    "rsi14": 58.75037,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.89,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 84.57,
+    "ret_1d": -0.46,
+    "ret_5d": -7.4,
+    "ret_20d": -6.59,
+    "rsi14": 33.664091,
+    "trend": "downtrend",
+    "pct_from_52w_high": -25.55,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 266.965,
+    "ret_1d": 0.77,
+    "ret_5d": 1.82,
+    "ret_20d": 1.45,
+    "rsi14": 48.327162,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.94,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 61.63,
+    "ret_1d": 0.49,
+    "ret_5d": -1.46,
+    "ret_20d": -11.02,
+    "rsi14": 26.396901,
+    "trend": "downtrend",
+    "pct_from_52w_high": -20.9,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.92,
+    "ret_1d": 0.6,
+    "ret_5d": -2.1,
+    "ret_20d": 2.86,
+    "rsi14": 47.790874,
+    "trend": "downtrend",
+    "pct_from_52w_high": -41.9,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 26.86,
+    "ret_1d": -1.25,
+    "ret_5d": -5.36,
+    "ret_20d": -5.39,
+    "rsi14": 43.564299,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.18,
+    "gap_pct": null
+   },
+   "QQQ": {
+    "price": 676.06,
+    "ret_1d": 1.3,
+    "ret_5d": 5.54,
+    "ret_20d": 4.81,
+    "rsi14": 55.692526,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.38,
+    "gap_pct": null
+   },
+   "RSP": {
+    "price": 215.38,
+    "ret_1d": 1.32,
+    "ret_5d": 1.64,
+    "ret_20d": 1.77,
+    "rsi14": 50.921833,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.93,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 34.06,
+    "ret_1d": -1.28,
+    "ret_5d": -3.21,
+    "ret_20d": -1.79,
+    "rsi14": 47.927129,
+    "trend": "uptrend",
+    "pct_from_52w_high": -11.46,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 38.69,
+    "ret_1d": -1.53,
+    "ret_5d": -1.6,
+    "ret_20d": -2.4,
+    "rsi14": 41.40962,
+    "trend": "downtrend",
+    "pct_from_52w_high": -64.77,
+    "gap_pct": null
+   },
+   "SMH": {
+    "price": 468.865,
+    "ret_1d": 0.12,
+    "ret_5d": 9.8,
+    "ret_20d": 4.78,
+    "rsi14": 53.479004,
+    "trend": "downtrend",
+    "pct_from_52w_high": -30.21,
+    "gap_pct": null
+   },
+   "SPY": {
+    "price": 726.37,
+    "ret_1d": 1.34,
+    "ret_5d": 3.32,
+    "ret_20d": 1.8,
+    "rsi14": 52.004039,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.77,
+    "gap_pct": null
+   },
+   "TAN": {
+    "price": 38.48,
+    "ret_1d": -0.13,
+    "ret_5d": 5.19,
+    "ret_20d": 5.05,
+    "rsi14": 50.554106,
+    "trend": "downtrend",
+    "pct_from_52w_high": -49.1,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 80.335,
+    "ret_1d": 0.11,
+    "ret_5d": -1.37,
+    "ret_20d": 0.78,
+    "rsi14": 48.348513,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.72,
+    "gap_pct": null
+   },
+   "UNG": {
+    "price": 10.135,
+    "ret_1d": -1.41,
+    "ret_5d": -9.99,
+    "ret_20d": -1.22,
+    "rsi14": 47.360988,
+    "trend": "downtrend",
+    "pct_from_52w_high": -40.47,
+    "gap_pct": null
+   },
+   "URA": {
+    "price": 30.375,
+    "ret_1d": 0.95,
+    "ret_5d": 5.95,
+    "ret_20d": 5.95,
+    "rsi14": 50.307676,
+    "trend": "downtrend",
+    "pct_from_52w_high": -51.23,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 136.83,
+    "ret_1d": 0.6,
+    "ret_5d": 6.18,
+    "ret_20d": -0.91,
+    "rsi14": 47.846217,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.36,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 30.43,
+    "ret_1d": 0.3,
+    "ret_5d": 0.86,
+    "ret_20d": 2.7,
+    "rsi14": 69.414555,
+    "trend": "uptrend",
+    "pct_from_52w_high": -0.33,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 159,
+    "ret_1d": -0.95,
+    "ret_5d": 1.71,
+    "ret_20d": 10.32,
+    "rsi14": 53.932511,
+    "trend": "uptrend",
+    "pct_from_52w_high": -6.41,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 49.075,
+    "ret_1d": 1.25,
+    "ret_5d": -1.57,
+    "ret_20d": -0.7,
+    "rsi14": 42.025512,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.17,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 113.775,
+    "ret_1d": 2.39,
+    "ret_5d": 2.52,
+    "ret_20d": 10.72,
+    "rsi14": 62.416579,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.65,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 59.955,
+    "ret_1d": 2.16,
+    "ret_5d": 1.93,
+    "ret_20d": -1.54,
+    "rsi14": 44.110866,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -14.53,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 55,
+    "ret_1d": 1.38,
+    "ret_5d": 1.27,
+    "ret_20d": -1.04,
+    "rsi14": 46.485941,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.39,
+    "gap_pct": null
+   },
+   "XLI": {
+    "price": 166.225,
+    "ret_1d": 1.58,
+    "ret_5d": 1.65,
+    "ret_20d": 3.01,
+    "rsi14": 51.529293,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.44,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 167.66,
+    "ret_1d": 1.32,
+    "ret_5d": 7.43,
+    "ret_20d": 4.34,
+    "rsi14": 54.523846,
+    "trend": "downtrend",
+    "pct_from_52w_high": -17.51,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 89.25,
+    "ret_1d": 1.4,
+    "ret_5d": -0.03,
+    "ret_20d": -0.68,
+    "rsi14": 46.421923,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.8,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 44.525,
+    "ret_1d": 0.71,
+    "ret_5d": 2.19,
+    "ret_20d": 3.84,
+    "rsi14": 59.989484,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.35,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 42.96,
+    "ret_1d": 0.56,
+    "ret_5d": 2.75,
+    "ret_20d": -0.12,
+    "rsi14": 48.826566,
+    "trend": "downtrend",
+    "pct_from_52w_high": -8.71,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 178.16,
+    "ret_1d": 0.2,
+    "ret_5d": -0.72,
+    "ret_20d": 0.39,
+    "rsi14": 43.411734,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.36,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 117.765,
+    "ret_1d": 2.08,
+    "ret_5d": 2.16,
+    "ret_20d": 1.63,
+    "rsi14": 52.683237,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.21,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "META",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 714.105,
+   "why_scanned": [],
+   "setups": [
+    "breakout above 20-day high",
+    "strong 20-day move (+19.9%)"
+   ],
+   "atr_pct": 3.58,
+   "specialists": {
+    "technical": {
+     "score": 0,
+     "points": [
+      "Price of 714.105 cleared the 20-day high of 712.45, trading comfortably above SMA20 (643.63), SMA50 (649.29), and SMA200 (627.07) with RSI at 65.23.",
+      "Breakout lacks volume confirmation with vol_ratio at 0.49, representing less than half of normal volume.",
+      "Quantitative momentum signals for META have historically delivered only a 27% win rate with an average R of -0.55 across 11 instances, while Kronos projects a 5-day move of -1.81% with prob_up_pct at 25%.",
+      "Weighted scoring model composite sits at 50% confidence, landing directly inside the 45-55% neutral band where no clear edge exists."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Core growth metrics remain solid with revenue expanding 27.53% YoY, gross margin at 81.03%, net margin at 31.15%, and return on equity at 30.27%.",
+      "Valuation is reasonable relative to growth with a trailing P/E of 23.029 and debt-to-equity ratio low at 0.297.",
+      "Insiders recorded 91 open-market sales totaling $88,057,544 in the last 90 days against zero open-market purchases.",
+      "Scoring model composite balances strong operational margins against heavy insider liquidation, resulting in a score near zero and a neutral stance."
+     ]
+    },
+    "news_sentiment": {
+     "score": 0,
+     "points": [
+      "Headlines reflect product traction with the rollout of Muse AI on smart glasses and planned enterprise versions for 2027.",
+      "Regulatory friction persists following the UK High Court dismissal of Meta's Ofcom penalty appeal and a lawsuit from four US states targeting advanced AI model development.",
+      "Internal cost discipline is indicated by employee monthly AI token budgets starting in January.",
+      "Model-derived net sentiment polarity scores at 54% positive, failing to meet the >70% confidence threshold required to trigger a directional trade."
+     ]
+    },
+    "smart_money": {
+     "score": 0,
+     "points": [
+      "Options positioning leans moderately bullish with a put/call volume ratio of 0.44 into the 2026-12-21 expiry.",
+      "Daily short volume percentage is standard market-making at 48.9%, aligned with the 5-day average of 47.7%.",
+      "Top institutional holders maintain substantial backing (Pershing Square 11.1%, Third Point 10.4%, Tiger Global 8.1%), but no statistically significant net order-flow imbalance or block accumulation is observed today."
+     ]
+    },
+    "event_desk": {
+     "score": 0,
+     "points": [
+      "Next quarterly earnings report is not scheduled in the immediate 1-5 day window following the Q3 report (actual EPS 7.4 vs 6.8723 expected, a 7.7% beat).",
+      "Historical EPS surprises show 3 beats and 1 miss over the last 4 quarters: Q3 2026 (+7.7%), Q2 2026 (-16.0%), Q1 2026 (+5.6%), and Q4 2025 (+5.7%).",
+      "Options market prices a 2.32% implied move for the December 21 expiry with implied volatility at 24.0%, indicating low event gap risk.",
+      "Recommendation is to trade reactions to upcoming macro releases (PCE, GDP on 2026-12-23) rather than carry unhedged single-stock risk over the weekend."
+     ]
+    },
+    "best_style": "breakout",
+    "kronos": {
+     "score": -2,
+     "points": [
+      "Kronos: -1.8% expected over 5 days, 25% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "META is breaking out to new local highs at 714.105, comfortably surpassing its 20-day high of 712.45. It is supported by the Communication Services sector (XLC up 2.42% 1d, 10.75% 20d) and attractive valuation metrics (23.03 P/E against 29.84% EPS growth). Analyst targets average 841.31, representing 17.8% upside.",
+    "catalysts": [
+     "Broad market relief rally and XLC leadership",
+     "Continued deployment of Muse AI ecosystem",
+     "Options put/call volume ratio of 0.44 confirming bullish options flow"
+    ]
+   },
+   "bear": {
+    "case": "The breakout above 712.45 is unsupported by volume, printing a vol_ratio of only 0.49. Desk history on META momentum signals is poor at a 27% win rate and -0.55 average R, while Kronos projects a 5-day decline of -1.81% with prob_up_pct of just 25%. Furthermore, insiders have dumped $88M in stock over 90 days with zero buys, and the playbook explicitly forbids carrying unhedged high-beta risk (beta 1.26) into Friday close.",
+    "risks": [
+     "Low volume breakout trap reversing back under 712.45",
+     "Regulatory litigation from four US states and UK Ofcom penalties",
+     "Kronos simulation showing 75% probability of downward movement over 5 days"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "Buying the breakout at 714.105 fails because trading volume is anemic at 0.49 of average, causing buyers to exhaust quickly. Profit-taking before the weekend drags the stock back below the 20-day high of 712.45, triggering stop cascades down toward the SMA20 at 643.63 in line with Kronos's 25% prob_up projection.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Breakout above the 20-day high lacks volume confirmation (vol_ratio 0.49), Kronos assigns only a 25% probability of upside over 5 days, and desk momentum setup history on META shows a 27% win rate with negative expected value (-0.55 avg R). Desk rule requires >=60% model confidence and >=8 conviction to execute, which this setup fails to achieve.",
+    "bucket": "tactical",
+    "style": "breakout",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 4,
+    "confidence_pct": 42,
+    "odds_reasoning": "Historical 2-year backtest for 20-day high breakouts yields a 41.4% win rate with -0.006 avg R, META's own momentum setup history on the desk is 27% win rate, and Kronos gives only a 25% prob_up.",
+    "horizon": "1-5 days",
+    "thesis": "META is demonstrating price leadership by reaching 714.105 above its prior 20-day high. However, the move is occurring on volume less than half its daily average (vol_ratio 0.49). With 91 insider sales over 90 days, an unfavorable Kronos trajectory (-1.81% expected return), and Friday pre-weekend squaring guidelines, entering a long here offers negative expected value.",
+    "invalidation": "A decisive surge in volume above 1.5x average with a daily close holding firmly above 725.00, accompanied by a shift in quantitative momentum indicators.",
+    "plain_english": "Meta stock has ticked above its recent peak of 712.45, but it did so on very light volume [trading activity was less than half of normal], which often indicates a false breakout. Our forecasting models indicate a 75% likelihood of the stock drifting lower over the next 5 days. Furthermore, our trading rules require at least 60% confidence and high conviction before risking capital, especially ahead of the weekend. Because the odds do not favor a continued rally right now, we are sitting on our hands and passing on this trade.",
+    "evidence": [
+     {
+      "fact": "technicals.vol_ratio",
+      "value": 0.49
+     },
+     {
+      "fact": "kronos_forecast.prob_up_pct",
+      "value": 25
+     },
+     {
+      "fact": "setup_history.momentum_signal_record.win_pct",
+      "value": 27
+     },
+     {
+      "fact": "setup_history.momentum_signal_record.avg_r",
+      "value": -0.55
+     },
+     {
+      "fact": "short_interest_and_analysts.beta",
+      "value": 1.26
+     },
+     {
+      "fact": "insiders_last_90d.open_market_sells",
+      "value": 91
+     }
+    ],
+    "base_win_pct": 31,
+    "base_trades": 13
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 4,
+    "problems": [
+     "cited 'setup_history.momentum_signal_record.win_pct', which isn't in the data",
+     "cited 'setup_history.momentum_signal_record.avg_r', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "NKE",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 32.465,
+   "why_scanned": [
+    "one of today's most-traded stocks",
+    "trending on Reddit (#10)"
+   ],
+   "setups": [
+    "breakdown below 20-day low"
+   ],
+   "atr_pct": 3.86,
+   "specialists": {
+    "technical": {
+     "score": 45,
+     "points": [
+      "RSI 36.99 indicates oversold but price 32.465 is below SMA20 34.61875 and SMA50 36.1233 showing downtrend",
+      "Breakdown below 20\u2011day low listed in setups triggers short bias",
+      "Volatility ratio 1.49 shows elevated volume on a falling price"
+     ]
+    },
+    "fundamental": {
+     "score": 48,
+     "points": [
+      "Recent Q2 earnings missed consensus despite a 10% EPS surprise",
+      "Revenue growth yoy -1.18% and last\u2011quarter -4.33% signal weakening demand",
+      "Analyst rating mean 2.93 (near neutral) and target upside 11.2% modest",
+      "PE 16.13 is reasonable but not compelling",
+      "Short interest 9% of float is modest"
+     ]
+    },
+    "news_sentiment": {
+     "score": 42,
+     "points": [
+      "News headlines focus on earnings miss and price\u2011target adjustments (negative)",
+      "Reddit mentions rose to 42 with upvotes 74 but sentiment unclear",
+      "Put/Call volume ratio 0.86 shows slight call bias but overall sentiment muted"
+     ]
+    },
+    "smart_money": {
+     "score": 40,
+     "points": [
+      "Short volume 53.5% (high) suggests bearish pressure",
+      "Short interest 9% of float adds to downside bias",
+      "Put/Call ratio 0.86 indicates more calls but not enough to offset short flow"
+     ]
+    },
+    "event_desk": {
+     "score": 45,
+     "points": [
+      "Earnings were reported 2026-12-17 and missed estimates",
+      "Past surprises have been positive (10%, 50.2%, 22.9%, 39.2%) but recent miss raises gap\u2011down risk",
+      "No upcoming earnings date provided; best to trade the reaction rather than hold"
+     ]
+    },
+    "best_style": "short/fade",
+    "kronos": {
+     "score": 5,
+     "points": [
+      "Kronos: +4.2% expected over 5 days, 95% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Nike remains a premium brand with strong cash generation and a history of positive earnings surprises; a short\u2011cover rally could be sparked by holiday\u2011season demand and any upbeat guidance",
+    "catalysts": [
+     "Potential upbeat FY2027 guidance",
+     "Holiday sales lift",
+     "Short\u2011cover bounce if price breaches 20\u2011day SMA"
+    ]
+   },
+   "bear": {
+    "case": "The stock is in a clear downtrend, trading well below its 20\u2011day (34.62) and 50\u2011day (36.12) SMAs, with a breakdown below the 20\u2011day low and high short\u2011sale activity; recent earnings miss and weak revenue growth increase downside risk",
+    "risks": [
+     "Unexpected positive earnings guidance",
+     "Rapid short\u2011squeeze if sentiment flips",
+     "Macro recovery boosting consumer spending"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If we had entered a short, a surprise upbeat earnings outlook or a rapid short\u2011cover rally could have driven the price above the 20\u2011day SMA, hitting our stop and producing a loss",
+     "failure_more_likely": false
+    },
+    "decision": "pass",
+    "reason": "Technical and smart\u2011money signals are bearish but reward\u2011to\u2011risk is below the required 1.2x and the desk's short/fade win rate is only 12%; expected value is negative",
+    "bucket": "high_risk",
+    "style": "short/fade",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base win rate for short/fade is 12% and reward/risk <1.2, giving negative EV",
+    "horizon": "1-5 days",
+    "thesis": "No trade is taken because the downside bias does not offer a sufficient reward relative to risk and the historical edge for this style is poor",
+    "invalidation": "If price breaks above 34.62 (20\u2011day SMA) with strong volume, the short bias would be invalidated",
+    "plain_english": "We decided not to trade Nike. The stock is falling and short\u2011sale pressure is high, but the possible profit is smaller than the possible loss. Because the odds of winning are low, we stay out. If the price suddenly jumps above the 20\u2011day average, we would reconsider.",
+    "evidence": [
+     {
+      "fact": "technicals.rsi14",
+      "value": 36.9898
+     },
+     {
+      "fact": "technicals.price",
+      "value": 32.465
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 34.61875
+     },
+     {
+      "fact": "technicals.setups[0]",
+      "value": "breakdown below 20-day low"
+     },
+     {
+      "fact": "earnings_history[0].surprise_pct",
+      "value": 10.0
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 3.77
+     }
+    ],
+    "base_win_pct": 12,
+    "base_trades": 8
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 4,
+    "problems": [
+     "cited 'technicals.setups[0]', which isn't in the data",
+     "cited 'earnings_history[0].surprise_pct', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "DOGE/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "price_at_research": 0.047091,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (-17.0%)"
+   ],
+   "atr_pct": 8.34,
+   "specialists": {
+    "technical": {
+     "score": 48,
+     "points": [
+      "Price of 0.047091 sits below the 20-day SMA of 0.049628, 50-day SMA of 0.058439, and 200-day SMA of 0.075297, confirming a dominant downtrend.",
+      "RSI(14) is at 38.87 with 1-day return at 3.29%, showing weak bounce characteristics rather than trend reversal.",
+      "Composite technical score falls within the neutral 45-55% band, dictating a neutral posture under model rules."
+     ]
+    },
+    "fundamental": {
+     "score": 0,
+     "points": [
+      "Network stablecoin supply contracted by -1.87% over 30 days to 280.1 BUSD, indicating declining liquidity inflow.",
+      "DeFi total value locked contracted sharply by -17.1% over 30 days to 59.1 BUSD, signaling persistent capital outflow from crypto protocols.",
+      "Systematic composite score hovers around zero, requiring a neutral fundamental stance."
+     ]
+    },
+    "news_sentiment": {
+     "score": 50,
+     "points": [
+      "Crypto Fear & Greed index stands at 10 (Extreme Fear) with a 7-day average of 7.0 and 30-day average of 9.0.",
+      "News feed is empty with no verified narrative catalysts or corporate adoption headlines.",
+      "Quantified sentiment metrics fail to exceed the 70% directional threshold, warranting neutrality."
+     ]
+    },
+    "smart_money": {
+     "score": 50,
+     "points": [
+      "20-day average dollar volume is thin at $2,513, showing no institutional accumulation or statistically significant order flow imbalance.",
+      "Volume ratio stands at 1.08, inline with baseline turnover and lacking aggressive smart-money buying absorption."
+     ]
+    },
+    "crypto_desk": {
+     "score": 35,
+     "points": [
+      "Severe relative weakness against majors: DOGE is down -16.99% over 20 days and -40.88% over 60 days, lagging general recovery attempts.",
+      "Volatility is elevated with ATR% at 8.34% ($0.003928) in an illiquid regime, exposing positions to adverse weekend slippage.",
+      "Extreme fear (10) represents broad risk liquidation rather than organic spot accumulation."
+     ]
+    },
+    "best_style": "mean reversion",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: -0.5% expected over 5 days, 40% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Extreme Fear reading of 10 combined with a 2-year backtested win rate of 58.7% for deeply oversold crypto bounces suggests potential for mean reversion back toward the 20-day SMA at 0.049628.",
+    "catalysts": [
+     "Short squeeze from deeply compressed RSI(14) at 38.87",
+     "Mean-reversion bounce toward the 20-day SMA of 0.049628"
+    ]
+   },
+   "bear": {
+    "case": "DOGE is caught in an entrenched long-term downtrend trading -36.9% below its 200-day moving average. Kronos projects a 5-day expected decline of -0.45% with only a 40% probability of moving higher. The token sits below both the 20-day and 50-day SMAs with zero fundamental support.",
+    "risks": [
+     "Rulebook violation: crypto desk win rate is 0% with -0.80 average R, triggering an automatic trading suspension.",
+     "Break of 20-day low at 0.041585 opening air pocket to lower multi-year lows."
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "Buying into this modest 3.29% 1-day bounce would fail as broader crypto outflows resume ahead of the weekend, driving price below 20-day support at 0.041585 and repeating the desk's past -1.03 R loss on this token.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "Desk rulebook mandates suspending all cryptocurrency trades until the desk crypto win rate exceeds 10% and average R improves to at least -0.3 (currently 0% and -0.8 R across 7 trades). In addition, DOGE is below both its 20-day and 50-day SMAs without a confirmed fundamental catalyst, and model confidence is below the required 60% threshold.",
+    "bucket": "high_risk",
+    "style": "mean reversion",
+    "expression": "shares",
+    "order_type": "limit",
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 1,
+    "confidence_pct": 35,
+    "odds_reasoning": "The desk's crypto base rate is 0% over 7 trades, Kronos gives only a 40% probability of an upward move over 5 days, and setup history shows negative average returns in downtrending conditions.",
+    "horizon": "1-5 days",
+    "thesis": "DOGE/USD remains in a structural downtrend, trading at 0.047091 below its 20-day SMA of 0.049628 and 50-day SMA of 0.058439. Macro crypto liquidity is contracting with DeFi TVL down -17.1% over 30 days and stablecoin supply down -1.87%. The desk is strictly forbidden from initiating crypto exposure by rulebook limits until historical crypto metrics recover. We pass on all trades in this symbol.",
+    "invalidation": "A decisive break and daily close above the 50-day SMA at 0.058439 alongside desk crypto win rate clearing 10%.",
+    "plain_english": "We are passing on DOGE/USD and taking no position. The desk has a strict rule to stop trading cryptocurrencies because past crypto trades have a 0% win rate and negative returns. Furthermore, Dogecoin is trending downward below its key moving averages [trend lines showing average past prices], and market liquidity is leaving the crypto sector. We protect our capital by staying in cash.",
+    "evidence": [
+     {
+      "fact": "technicals.price",
+      "value": 0.047091
+     },
+     {
+      "fact": "technicals.sma20",
+      "value": 0.049628
+     },
+     {
+      "fact": "technicals.sma50",
+      "value": 0.058439
+     },
+     {
+      "fact": "crypto_sentiment.fear_greed_now_0_100",
+      "value": 10
+     },
+     {
+      "fact": "kronos_forecast.prob_up_pct",
+      "value": 40
+     },
+     {
+      "fact": "crypto_sentiment.defi_value_locked_change_30d_pct",
+      "value": -17.1
+     }
+    ],
+    "base_win_pct": 17,
+    "base_trades": 12
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 6,
+    "problems": []
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "XRP/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "status": "error",
+   "error": "All AI models failed:\ngemini-3.8-flash: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current us"
+  },
+  {
+   "symbol": "RENDER/USD",
+   "venue": "alpaca",
+   "asset": "crypto",
+   "status": "error",
+   "error": "All AI models failed:\ngemini-flash-latest: Gemini error 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current"
+  }
+ ],
+ "ai_calls": 3,
+ "ai_attempts": 22,
+ "minutes": 11.6
+}

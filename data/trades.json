@@ -8106,9 +8106,9 @@
   "filled_qty": 17726.0,
   "filled_qty_initial": 17726.0,
   "opened_at": "2026-12-17T00:44:35-05:00",
-  "last_price": 1.4432,
+  "last_price": 1.4414850000000001,
   "max_r": 0,
-  "min_r": -0.34
+  "min_r": -0.47
  },
  {
   "id": "2026-12-16-evening-USD_JPY",
@@ -8143,10 +8143,11 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "302",
-  "status": "open",
+  "status": "closed",
   "notes": [
    "2026-12-17T00:44 entry order placed",
-   "2026-12-17T06:56 filled 14313 @ 162.085"
+   "2026-12-17T06:56 filled 14313 @ 162.085",
+   "2026-12-18T01:04 closed at 160.948: stopped out, P&L $-102.12"
   ],
   "oanda_trade_id": "303",
   "entry_price": 162.085,
@@ -8155,7 +8156,17 @@
   "opened_at": "2026-12-17T06:56:22-05:00",
   "last_price": 161.35399999999998,
   "max_r": 0,
-  "min_r": -0.64
+  "min_r": -0.64,
+  "exit_price": 160.948,
+  "exit_reason": "stopped out",
+  "closed_at": "2026-12-18T01:04:51-05:00",
+  "pnl_usd": -102.12,
+  "r_result": -1.02,
+  "postmortem": {
+   "verdict": "wrong and lost",
+   "what_happened": "The trade was entered at 162.085 but the pair fell through the 20\u2011day SMA, hitting the stop at 160.949 and exiting at 160.948, resulting in a loss of about 1.02\u202fR. The anticipated USD strength in a risk\u2011off environment did not materialize, and the price moved lower instead.",
+   "lesson": "Align macro directional bias with the actual safe\u2011haven dynamics of the currencies; in risk\u2011off periods USDJPY often favors JPY, so avoid long USDJPY unless you have a clear USD\u2011specific catalyst."
+  }
  },
  {
   "id": "2026-12-17-overnight-0336-NZD_USD",

@@ -8038,10 +8038,11 @@
   "loan_apr": 0.08,
   "loan_basis": "margin",
   "entry_order_id": "294",
-  "status": "open",
+  "status": "closed",
   "notes": [
    "2026-12-16T19:06 entry order placed",
-   "2026-12-17T00:44 filled 9321 @ 1.99677"
+   "2026-12-17T00:44 filled 9321 @ 1.99677",
+   "2026-12-17T19:55 closed at 1.97949: stopped out, P&L $-104.85"
   ],
   "oanda_trade_id": "295",
   "entry_price": 1.99677,
@@ -8050,7 +8051,17 @@
   "opened_at": "2026-12-17T00:44:35-05:00",
   "last_price": 1.98292,
   "max_r": 0,
-  "min_r": -0.81
+  "min_r": -0.81,
+  "exit_price": 1.97949,
+  "exit_reason": "stopped out",
+  "closed_at": "2026-12-17T19:55:07-05:00",
+  "pnl_usd": -104.85,
+  "r_result": -1.03,
+  "postmortem": {
+   "verdict": "wrong and lost",
+   "what_happened": "The pair failed to break through the 2.000 psychological resistance and the overbought RSI signaled a pull\u2011back, pushing price below the 20\u2011day SMA and triggering the stop\u2011loss at 1.97949. The trade was exited at a loss of about \u20131.03\u202fR.",
+   "lesson": "Avoid long entries near round\u2011number resistance when RSI is overbought; give the bearish signal more weight or tighten the stop to protect against rapid reversals."
+  }
  },
  {
   "id": "2026-12-16-morning-USD_CAD",
@@ -8095,9 +8106,9 @@
   "filled_qty": 17726.0,
   "filled_qty_initial": 17726.0,
   "opened_at": "2026-12-17T00:44:35-05:00",
-  "last_price": 1.4434399999999998,
+  "last_price": 1.4432,
   "max_r": 0,
-  "min_r": -0.32
+  "min_r": -0.34
  },
  {
   "id": "2026-12-16-evening-USD_JPY",
@@ -8142,9 +8153,9 @@
   "filled_qty": 14313.0,
   "filled_qty_initial": 14313.0,
   "opened_at": "2026-12-17T06:56:22-05:00",
-  "last_price": 161.521,
+  "last_price": 161.35399999999998,
   "max_r": 0,
-  "min_r": -0.5
+  "min_r": -0.64
  },
  {
   "id": "2026-12-17-overnight-0336-NZD_USD",

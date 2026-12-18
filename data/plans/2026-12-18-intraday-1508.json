@@ -1,0 +1,691 @@
+{
+ "earnings_season": false,
+ "date": "2026-12-18",
+ "session": "intraday",
+ "created_at": "2026-12-18T15:08:09-05:00",
+ "dry_run": false,
+ "equity": 7775.44,
+ "macro": {
+  "regime": "recovery",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 40,
+   "tactical": 45,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "momentum swings in leading sectors like XLC and XBI",
+    "oversold relief bounces in crypto following extreme fear readings",
+    "tactical intraday momentum on broad index breadth expansions"
+   ],
+   "avoid": [
+    "initiating fresh longs in rate-sensitive laggards like ITB and KRE",
+    "chasing overextended USD pairs where positioning is crowded",
+    "holding unhedged high-beta positions through Friday close"
+   ]
+  },
+  "favored": [
+   "XLC (strong relative momentum up 2.42% 1d and 10.75% 20d)",
+   "XBI (leading sector with 10.91% 20d gain in established uptrend)",
+   "RSP (equal-weight broad market participation up 1.82% 1d, near highs)",
+   "ETH/USD (oversold recovery bouncing 4.79% 1d against extreme fear sentiment at 10)"
+  ],
+  "avoid": [
+   "KRE (severe weakness, down 10.58% over 20 days with RSI at 28.52)",
+   "ITB (pressured by 10-year Treasury yield at 4.90%, down 6.74% over 5 days)",
+   "GLD and SLV (precious metals facing persistent liquidation, GLD down 1.44% and SLV down 1.85% 1d)",
+   "UUP (overbought USD with RSI at 69.41 and speculator net positioning at 84th percentile)"
+  ],
+  "key_events": [
+   "2026-12-18: Consumer sentiment (UMich) - monitor consumer expectations and inflation gauge for rate path clues.",
+   "2026-12-23: Heavy macro data release (GDP, Durable Goods, PCE inflation) - tighten trailing stops ahead of the holiday week.",
+   "2026-12-18 Friday close: Pre-weekend squaring - trim speculative laggards before the 2-day session break."
+  ],
+  "overnight_read": "Risk appetite is rebounding briskly into Friday midday, with 79% of monitored stocks rising and VIX easing to 18.01. The US Dollar remains elevated near highs (UUP RSI at 69.41), but oversold crypto assets are generating sharp relief rallies out of extreme sentiment lows.",
+  "summary": "The broader market is staging a powerful relief rally, led by cyclical momentum in communications, discretionary, and equal-weight indexes. The VIX has compressed to 18.01 from a 20-day average of 22.95, confirming that immediate market stress has cooled. We are tactically leaning into momentum leaders and oversold mean-reversion plays while strictly avoiding rate-sensitive sectors hit by high bond yields. Because it is Friday, we will lock in intraday gains and avoid carrying unhedged speculative risk into the weekend."
+ },
+ "macro_inputs": {
+  "economy": {
+   "Fed funds rate": {
+    "value": "3.88",
+    "date": "2026-11-01"
+   },
+   "10-year Treasury yield": {
+    "value": "4.9",
+    "date": "2026-12-16"
+   },
+   "2-year Treasury yield": {
+    "value": "4.71",
+    "date": "2026-12-16"
+   },
+   "CPI (inflation index)": {
+    "value": "337.196",
+    "date": "2026-11-01"
+   },
+   "Unemployment rate": {
+    "value": "4",
+    "date": "2026-11-01"
+   },
+   "VIX (fear index)": {
+    "value": "20.38",
+    "date": "2026-12-17"
+   },
+   "Yield curve, 10-year minus 2-year (negative = inverted)": {
+    "value": "0.18",
+    "date": "2026-12-17"
+   },
+   "Junk bond spread over Treasuries (credit stress gauge, %)": {
+    "value": "3.71",
+    "date": "2026-12-17"
+   },
+   "10-year inflation expectations (%)": {
+    "value": "2.13",
+    "date": "2026-12-17"
+   },
+   "Dollar index (broad, trade-weighted)": {
+    "value": "125.1602",
+    "date": "2026-12-11"
+   },
+   "Financial conditions index (negative = loose, positive = tight)": {
+    "value": "-0.433",
+    "date": "2026-12-11"
+   }
+  },
+  "calendar_next_10_days": [
+   {
+    "date": "2026-12-18",
+    "event": "Consumer sentiment (UMich)"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "GDP"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "Durable goods"
+   },
+   {
+    "date": "2026-12-23",
+    "event": "PCE inflation / spending"
+   },
+   {
+    "date": "2026-12-24",
+    "event": "Weekly jobless claims"
+   }
+  ],
+  "etfs": {
+   "ARKK": {
+    "price": 76.38,
+    "ret_1d": 1.88,
+    "ret_5d": 10.23,
+    "ret_20d": 10.81,
+    "rsi14": 57.531726,
+    "trend": "downtrend",
+    "pct_from_52w_high": -19.45,
+    "gap_pct": null
+   },
+   "CPER": {
+    "price": 32.47,
+    "ret_1d": -0.52,
+    "ret_5d": -0.06,
+    "ret_20d": -3.82,
+    "rsi14": 39.250259,
+    "trend": "downtrend",
+    "pct_from_52w_high": -21.8,
+    "gap_pct": null
+   },
+   "DIA": {
+    "price": 496.09,
+    "ret_1d": 1.43,
+    "ret_5d": 1.44,
+    "ret_20d": 1.43,
+    "rsi14": 47.599595,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.65,
+    "gap_pct": null
+   },
+   "EEM": {
+    "price": 57.21,
+    "ret_1d": -0.56,
+    "ret_5d": 1.24,
+    "ret_20d": 2.23,
+    "rsi14": 47.833517,
+    "trend": "downtrend",
+    "pct_from_52w_high": -18.94,
+    "gap_pct": null
+   },
+   "EFA": {
+    "price": 97.91,
+    "ret_1d": 0.59,
+    "ret_5d": 0.08,
+    "ret_20d": -0.26,
+    "rsi14": 43.295228,
+    "trend": "downtrend",
+    "pct_from_52w_high": -9.53,
+    "gap_pct": null
+   },
+   "EWG": {
+    "price": 39.48,
+    "ret_1d": 0.61,
+    "ret_5d": 0.18,
+    "ret_20d": -1.77,
+    "rsi14": 41.302224,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.97,
+    "gap_pct": null
+   },
+   "EWJ": {
+    "price": 88.93,
+    "ret_1d": 0.63,
+    "ret_5d": 2.36,
+    "ret_20d": 2.62,
+    "rsi14": 50.491187,
+    "trend": "downtrend",
+    "pct_from_52w_high": -10.69,
+    "gap_pct": null
+   },
+   "EWW": {
+    "price": 68.88,
+    "ret_1d": 1.03,
+    "ret_5d": -0.29,
+    "ret_20d": -3.42,
+    "rsi14": 40.078747,
+    "trend": "downtrend",
+    "pct_from_52w_high": -12.96,
+    "gap_pct": null
+   },
+   "EWZ": {
+    "price": 29.705,
+    "ret_1d": 0.35,
+    "ret_5d": 2.11,
+    "ret_20d": 4.63,
+    "rsi14": 45.939676,
+    "trend": "downtrend",
+    "pct_from_52w_high": -29.66,
+    "gap_pct": null
+   },
+   "FXI": {
+    "price": 30.67,
+    "ret_1d": 0.79,
+    "ret_5d": -0.65,
+    "ret_20d": -1.7,
+    "rsi14": 43.06524,
+    "trend": "downtrend",
+    "pct_from_52w_high": -23.52,
+    "gap_pct": null
+   },
+   "GLD": {
+    "price": 334.64,
+    "ret_1d": -1.34,
+    "ret_5d": -1.8,
+    "ret_20d": -0.16,
+    "rsi14": 42.913342,
+    "trend": "downtrend",
+    "pct_from_52w_high": -34.35,
+    "gap_pct": null
+   },
+   "HYG": {
+    "price": 76.025,
+    "ret_1d": 0.24,
+    "ret_5d": 0.43,
+    "ret_20d": 0.42,
+    "rsi14": 55.279033,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -2.44,
+    "gap_pct": null
+   },
+   "IEF": {
+    "price": 90.96,
+    "ret_1d": 0.13,
+    "ret_5d": -0.47,
+    "ret_20d": 0.85,
+    "rsi14": 52.411677,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.73,
+    "gap_pct": null
+   },
+   "INDA": {
+    "price": 53.015,
+    "ret_1d": 0.01,
+    "ret_5d": -0.55,
+    "ret_20d": 1.93,
+    "rsi14": 58.75037,
+    "trend": "uptrend",
+    "pct_from_52w_high": -2.89,
+    "gap_pct": null
+   },
+   "ITB": {
+    "price": 84.61,
+    "ret_1d": -0.41,
+    "ret_5d": -7.36,
+    "ret_20d": -6.55,
+    "rsi14": 33.728391,
+    "trend": "downtrend",
+    "pct_from_52w_high": -25.51,
+    "gap_pct": null
+   },
+   "IWM": {
+    "price": 266.87,
+    "ret_1d": 0.74,
+    "ret_5d": 1.78,
+    "ret_20d": 1.41,
+    "rsi14": 48.212787,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.97,
+    "gap_pct": null
+   },
+   "KRE": {
+    "price": 61.54,
+    "ret_1d": 0.34,
+    "ret_5d": -1.6,
+    "ret_20d": -11.15,
+    "rsi14": 25.744628,
+    "trend": "downtrend",
+    "pct_from_52w_high": -21.01,
+    "gap_pct": null
+   },
+   "KWEB": {
+    "price": 21.91,
+    "ret_1d": 0.55,
+    "ret_5d": -2.14,
+    "ret_20d": 2.82,
+    "rsi14": 47.664316,
+    "trend": "downtrend",
+    "pct_from_52w_high": -41.93,
+    "gap_pct": null
+   },
+   "PSQ": {
+    "price": 26.82,
+    "ret_1d": -1.4,
+    "ret_5d": -5.5,
+    "ret_20d": -5.53,
+    "rsi14": 43.323312,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -18.31,
+    "gap_pct": null
+   },
+   "QQQ": {
+    "price": 676.7,
+    "ret_1d": 1.39,
+    "ret_5d": 5.64,
+    "ret_20d": 4.91,
+    "rsi14": 55.859293,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.29,
+    "gap_pct": null
+   },
+   "RSP": {
+    "price": 215.365,
+    "ret_1d": 1.31,
+    "ret_5d": 1.63,
+    "ret_20d": 1.76,
+    "rsi14": 50.895295,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -3.94,
+    "gap_pct": null
+   },
+   "SH": {
+    "price": 34.03,
+    "ret_1d": -1.36,
+    "ret_5d": -3.3,
+    "ret_20d": -1.87,
+    "rsi14": 47.687667,
+    "trend": "uptrend",
+    "pct_from_52w_high": -11.54,
+    "gap_pct": null
+   },
+   "SLV": {
+    "price": 38.63,
+    "ret_1d": -1.68,
+    "ret_5d": -1.75,
+    "ret_20d": -2.55,
+    "rsi14": 41.243371,
+    "trend": "downtrend",
+    "pct_from_52w_high": -64.83,
+    "gap_pct": null
+   },
+   "SMH": {
+    "price": 469.51,
+    "ret_1d": 0.26,
+    "ret_5d": 9.95,
+    "ret_20d": 4.92,
+    "rsi14": 53.609227,
+    "trend": "downtrend",
+    "pct_from_52w_high": -30.11,
+    "gap_pct": null
+   },
+   "SPY": {
+    "price": 727.07,
+    "ret_1d": 1.43,
+    "ret_5d": 3.42,
+    "ret_20d": 1.9,
+    "rsi14": 52.273269,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -6.68,
+    "gap_pct": null
+   },
+   "TAN": {
+    "price": 38.55,
+    "ret_1d": 0.05,
+    "ret_5d": 5.39,
+    "ret_20d": 5.24,
+    "rsi14": 50.865897,
+    "trend": "downtrend",
+    "pct_from_52w_high": -49.01,
+    "gap_pct": null
+   },
+   "TLT": {
+    "price": 80.37,
+    "ret_1d": 0.15,
+    "ret_5d": -1.33,
+    "ret_20d": 0.83,
+    "rsi14": 48.634156,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.68,
+    "gap_pct": null
+   },
+   "UNG": {
+    "price": 10.17,
+    "ret_1d": -1.07,
+    "ret_5d": -9.68,
+    "ret_20d": -0.88,
+    "rsi14": 47.761571,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -40.26,
+    "gap_pct": null
+   },
+   "URA": {
+    "price": 30.39,
+    "ret_1d": 1.0,
+    "ret_5d": 6.0,
+    "ret_20d": 6.0,
+    "rsi14": 50.387327,
+    "trend": "downtrend",
+    "pct_from_52w_high": -51.2,
+    "gap_pct": null
+   },
+   "USO": {
+    "price": 136.32,
+    "ret_1d": 0.22,
+    "ret_5d": 5.78,
+    "ret_20d": -1.28,
+    "rsi14": 47.168979,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -20.66,
+    "gap_pct": null
+   },
+   "UUP": {
+    "price": 30.43,
+    "ret_1d": 0.3,
+    "ret_5d": 0.86,
+    "ret_20d": 2.7,
+    "rsi14": 69.414555,
+    "trend": "uptrend",
+    "pct_from_52w_high": -0.33,
+    "gap_pct": null
+   },
+   "XBI": {
+    "price": 158.47,
+    "ret_1d": -1.28,
+    "ret_5d": 1.37,
+    "ret_20d": 9.96,
+    "rsi14": 53.07576,
+    "trend": "uptrend",
+    "pct_from_52w_high": -6.72,
+    "gap_pct": null
+   },
+   "XLB": {
+    "price": 49.095,
+    "ret_1d": 1.29,
+    "ret_5d": -1.53,
+    "ret_20d": -0.66,
+    "rsi14": 42.154742,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -10.13,
+    "gap_pct": null
+   },
+   "XLC": {
+    "price": 113.94,
+    "ret_1d": 2.54,
+    "ret_5d": 2.67,
+    "ret_20d": 10.88,
+    "rsi14": 62.701261,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.51,
+    "gap_pct": null
+   },
+   "XLE": {
+    "price": 59.845,
+    "ret_1d": 1.97,
+    "ret_5d": 1.74,
+    "ret_20d": -1.72,
+    "rsi14": 43.609048,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -14.69,
+    "gap_pct": null
+   },
+   "XLF": {
+    "price": 55.025,
+    "ret_1d": 1.43,
+    "ret_5d": 1.32,
+    "ret_20d": -1.0,
+    "rsi14": 46.646355,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -8.35,
+    "gap_pct": null
+   },
+   "XLI": {
+    "price": 166.12,
+    "ret_1d": 1.52,
+    "ret_5d": 1.58,
+    "ret_20d": 2.95,
+    "rsi14": 51.366415,
+    "trend": "downtrend",
+    "pct_from_52w_high": -11.49,
+    "gap_pct": null
+   },
+   "XLK": {
+    "price": 167.93,
+    "ret_1d": 1.48,
+    "ret_5d": 7.6,
+    "ret_20d": 4.51,
+    "rsi14": 54.750331,
+    "trend": "downtrend",
+    "pct_from_52w_high": -17.38,
+    "gap_pct": null
+   },
+   "XLP": {
+    "price": 89.11,
+    "ret_1d": 1.24,
+    "ret_5d": -0.19,
+    "ret_20d": -0.83,
+    "rsi14": 45.680724,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -4.95,
+    "gap_pct": null
+   },
+   "XLRE": {
+    "price": 44.54,
+    "ret_1d": 0.75,
+    "ret_5d": 2.23,
+    "ret_20d": 3.87,
+    "rsi14": 60.131228,
+    "trend": "uptrend",
+    "pct_from_52w_high": -3.32,
+    "gap_pct": null
+   },
+   "XLU": {
+    "price": 42.92,
+    "ret_1d": 0.47,
+    "ret_5d": 2.65,
+    "ret_20d": -0.21,
+    "rsi14": 48.419773,
+    "trend": "downtrend",
+    "pct_from_52w_high": -8.8,
+    "gap_pct": null
+   },
+   "XLV": {
+    "price": 178.24,
+    "ret_1d": 0.25,
+    "ret_5d": -0.68,
+    "ret_20d": 0.44,
+    "rsi14": 43.617459,
+    "trend": "sideways/mixed",
+    "pct_from_52w_high": -7.32,
+    "gap_pct": null
+   },
+   "XLY": {
+    "price": 117.775,
+    "ret_1d": 2.09,
+    "ret_5d": 2.17,
+    "ret_20d": 1.64,
+    "rsi14": 52.708168,
+    "trend": "uptrend",
+    "pct_from_52w_high": -5.2,
+    "gap_pct": null
+   }
+  }
+ },
+ "ideas": [
+  {
+   "symbol": "RKLB",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 59.555,
+   "why_scanned": [],
+   "setups": [
+    "strong 20-day move (+16.8%)"
+   ],
+   "atr_pct": 7.3,
+   "specialists": {
+    "technical": {
+     "score": 52,
+     "points": [
+      "price up 4.94% 1d and 16.8% 20d",
+      "price above SMA20 (54.61) and SMA50 (55.75)",
+      "price below SMA200 (76.20) indicating long\u2011term downtrend",
+      "RSI 55.4 (neutral) and high beta 3.176"
+     ]
+    },
+    "fundamental": {
+     "score": 48,
+     "points": [
+      "revenue growth YoY 59.03% and Q\u2011last 72.71%",
+      "analyst target mean 90.32 (51.7% upside)",
+      "negative net margin -25.73% and ROE -6.83%",
+      "price\u2011to\u2011sales 38.55 (very high valuation)"
+     ]
+    },
+    "news_sentiment": {
+     "score": 45,
+     "points": [
+      "three recent positive news items (Space Force contract, Iridium acquisition, FCC approval)",
+      "no quantitative sentiment numbers provided, volume unknown"
+     ]
+    },
+    "smart_money": {
+     "score": 40,
+     "points": [
+      "short volume latest 58.2% (well above normal 40\u201155%)",
+      "short volume 5\u2011day avg 61.3% indicating bearish pressure",
+      "no large block trade data to offset"
+     ]
+    },
+    "event_desk": {
+     "score": 45,
+     "points": [
+      "no earnings date listed in dossier",
+      "past earnings surprises mixed (\u201112%, \u20114.6%, +14.1%, +4.5%)",
+      "recent news has been positive, risk of gap up exists"
+     ]
+    },
+    "best_style": "short",
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: +1.0% expected over 5 days, 50% of simulated futures end higher"
+     ]
+    }
+   },
+   "bull": {
+    "direction": "long",
+    "case": "Bull sees the strong 20\u2011day price rally, high revenue growth and analyst upside as a catalyst for further upside, believing the positive news flow will keep buying pressure alive.",
+    "catalysts": [
+     "16.8% 20\u2011day price gain",
+     "Revenue growth >70% Q\u2011last",
+     "Analyst target 51.7% upside"
+    ]
+   },
+   "bear": {
+    "case": "Bear warns that RKLB is still far below its 200\u2011day average, carries a high beta, negative earnings and a heavy short\u2011interest load that could trigger a sharp correction if the positive news fades.",
+    "risks": [
+     "Price 21.8% below 200\u2011day SMA",
+     "Net margin -25.73% and ROE -6.83%",
+     "Short volume >58% of daily flow"
+    ]
+   },
+   "decision": {
+    "premortem": {
+     "failure_story": "If the trade goes wrong, the stock could reverse sharply on a profit\u2011taking rally to the 200\u2011day average, the high short\u2011interest could flip into a squeeze that drives price above the entry, or the positive news could be priced in and a sudden earnings miss could trigger a gap down.",
+     "failure_more_likely": true
+    },
+    "decision": "pass",
+    "reason": "All specialist scores hover around neutral, the expected move from Kronos is only 1% with low confidence, and the desk's historical edge for this type of short\u2011term momentum setup is negative. Expected value is below zero, so the prudent action is to stay out.",
+    "bucket": null,
+    "style": null,
+    "expression": null,
+    "order_type": null,
+    "entry": null,
+    "stop": null,
+    "target": null,
+    "conviction": 0,
+    "confidence_pct": 0,
+    "odds_reasoning": "Base win\u2011rate for strong\u201120\u2011day\u2011move longs is 43% with avg R 0.061; Kronos adds only 12% confidence, yielding EV < 0.",
+    "horizon": null,
+    "thesis": "No clear edge after weighing technical momentum, strong but unprofitable fundamentals, high short interest, and modest news\u2011driven upside. The trade\u2019s risk of a gap or reversal outweighs the modest upside potential.",
+    "invalidation": "If price breaks above the 200\u2011day SMA (76.20) with volume confirming, or if a clear earnings\u2011beat surprise >10% is announced, reconsider a long.",
+    "plain_english": "We decided not to trade RKLB because the upside looks limited and the downside risks are high. The stock has risen recently but is still far below its long\u2011term average and is losing money. Lots of traders are short, so a bad surprise could push it lower. Staying out avoids a likely loss.",
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": 16.8
+     },
+     {
+      "fact": "technicals.sma200",
+      "value": 76.199675
+     },
+     {
+      "fact": "fundamentals.revenue_growth_last_quarter_pct",
+      "value": 72.71
+     },
+     {
+      "fact": "short_interest_and_analysts.short_pct_of_float",
+      "value": 7.8
+     },
+     {
+      "fact": "options_market.implied_move_pct",
+      "value": 7.46
+     },
+     {
+      "fact": "analyst_ratings.analyst_target_upside_pct",
+      "value": 51.7
+     }
+    ],
+    "base_win_pct": 31,
+    "base_trades": 13
+   },
+   "fact_check": {
+    "passed": false,
+    "verified_facts": 5,
+    "problems": [
+     "cited 'analyst_ratings.analyst_target_upside_pct', which isn't in the data"
+    ]
+   },
+   "status": "pass"
+  }
+ ],
+ "ai_calls": 1,
+ "ai_attempts": 4,
+ "minutes": 0.9
+}

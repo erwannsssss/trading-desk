@@ -1,0 +1,791 @@
+{
+ "date": "2026-12-18",
+ "session": "quant",
+ "created_at": "2026-12-18T13:04:55-05:00",
+ "dry_run": false,
+ "equity": 7772.84,
+ "macro": {
+  "regime": "recovery",
+  "risk_appetite": 65,
+  "bucket_weights": {
+   "core": 40,
+   "tactical": 45,
+   "high_risk": 15
+  },
+  "playbook": {
+   "use": [
+    "momentum swings in leading sectors like XLC and XBI",
+    "oversold relief bounces in crypto following extreme fear readings",
+    "tactical intraday momentum on broad index breadth expansions"
+   ],
+   "avoid": [
+    "initiating fresh longs in rate-sensitive laggards like ITB and KRE",
+    "chasing overextended USD pairs where positioning is crowded",
+    "holding unhedged high-beta positions through Friday close"
+   ]
+  },
+  "favored": [
+   "XLC (strong relative momentum up 2.42% 1d and 10.75% 20d)",
+   "XBI (leading sector with 10.91% 20d gain in established uptrend)",
+   "RSP (equal-weight broad market participation up 1.82% 1d, near highs)",
+   "ETH/USD (oversold recovery bouncing 4.79% 1d against extreme fear sentiment at 10)"
+  ],
+  "avoid": [
+   "KRE (severe weakness, down 10.58% over 20 days with RSI at 28.52)",
+   "ITB (pressured by 10-year Treasury yield at 4.90%, down 6.74% over 5 days)",
+   "GLD and SLV (precious metals facing persistent liquidation, GLD down 1.44% and SLV down 1.85% 1d)",
+   "UUP (overbought USD with RSI at 69.41 and speculator net positioning at 84th percentile)"
+  ],
+  "key_events": [
+   "2026-12-18: Consumer sentiment (UMich) - monitor consumer expectations and inflation gauge for rate path clues.",
+   "2026-12-23: Heavy macro data release (GDP, Durable Goods, PCE inflation) - tighten trailing stops ahead of the holiday week.",
+   "2026-12-18 Friday close: Pre-weekend squaring - trim speculative laggards before the 2-day session break."
+  ],
+  "overnight_read": "Risk appetite is rebounding briskly into Friday midday, with 79% of monitored stocks rising and VIX easing to 18.01. The US Dollar remains elevated near highs (UUP RSI at 69.41), but oversold crypto assets are generating sharp relief rallies out of extreme sentiment lows.",
+  "summary": "The broader market is staging a powerful relief rally, led by cyclical momentum in communications, discretionary, and equal-weight indexes. The VIX has compressed to 18.01 from a 20-day average of 22.95, confirming that immediate market stress has cooled. We are tactically leaning into momentum leaders and oversold mean-reversion plays while strictly avoiding rate-sensitive sectors hit by high bond yields. Because it is Friday, we will lock in intraday gains and avoid carrying unhedged speculative risk into the weekend."
+ },
+ "ideas": [
+  {
+   "symbol": "SNDK",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 88.8,
+   "atr_pct": 11.6,
+   "setups": [],
+   "why_scanned": [
+    "quant momentum signal (quantdesk)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "quant momentum",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 88.8,
+    "stop": 104.25,
+    "target": 57.9,
+    "conviction": 6,
+    "confidence_pct": 41,
+    "horizon": "1-5 days",
+    "reason": "Our quant momentum model shows a strong historical edge on SNDK, but the Kronos simulation flags a low probability of hitting the aggressive 35% target within five days, and recent price action has already moved the stock up 3.75%\u2014the move is unlikely to materialize. Quant desk: a momentum signal. the same signal on SNDK over 2 years: 21 trades, 67% winners, +0.41R on average; Kronos: target first in 5% of 20 simulated futures, stop first in 25%, expected +0.06R.",
+    "thesis": "A momentum signal on SNDK. The same signal on sndk over 2 years: 21 trades, 67% winners, +0.41r on average. Kronos: target first in 5% of 20 simulated futures, stop first in 25%, expected +0.06R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": -5.93
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 43.278245
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 11.6
+     },
+     {
+      "fact": "quant_backtest.avg_r",
+      "value": 0.41
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.06
+     }
+    ],
+    "quant_edge_r": 0.24,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "momentum",
+    "seat": "quantdesk",
+    "edge_r": 0.24,
+    "reach": {
+     "target_distance_atr": 3.38,
+     "holding_days": 5,
+     "reached_pct": 2.7,
+     "windows": 445
+    },
+    "history": {
+     "signals": 21,
+     "win_pct": 67,
+     "avg_r": 0.41,
+     "best_r": 2.0,
+     "worst_r": -1.0
+    },
+    "kronos": {
+     "expected_r": 0.06,
+     "model_expected_r": 0.2,
+     "target_first_pct": 5,
+     "stop_first_pct": 25,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -1,
+     "points": [
+      "Kronos: target first in 5% of 20 simulated futures, stop first in 25%, expected +0.06R"
+     ]
+    },
+    "quant_momentum": {
+     "score": -3,
+     "points": [
+      "the same signal on SNDK over 2 years: 21 trades, 67% winners, +0.41R on average"
+     ]
+    }
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "BAC",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 46.715,
+   "atr_pct": 2.42,
+   "setups": [],
+   "why_scanned": [
+    "quant momentum signal (quantdesk)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "quant momentum",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 46.72,
+    "stop": 48.41,
+    "target": 43.32,
+    "conviction": 5,
+    "confidence_pct": 38,
+    "horizon": "1-5 days",
+    "reason": "BAC\u2019s short signal has modest historical success, yet Kronos forecasts a flat to slightly up move and the 5\u2011day price has risen 3%; the stop is close, making the trade high risk. Quant desk: a momentum signal. the same signal on BAC over 2 years: 16 trades, 56% winners, +0.25R on average; Kronos: target first in 5% of 20 simulated futures, stop first in 20%, expected +0.04R.",
+    "thesis": "A momentum signal on BAC. The same signal on bac over 2 years: 16 trades, 56% winners, +0.25r on average. Kronos: target first in 5% of 20 simulated futures, stop first in 20%, expected +0.04R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": -3.16
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 45.949168
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 2.42
+     },
+     {
+      "fact": "quant_backtest.avg_r",
+      "value": 0.25
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.04
+     }
+    ],
+    "quant_edge_r": 0.15,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "momentum",
+    "seat": "quantdesk",
+    "edge_r": 0.15,
+    "reach": {
+     "target_distance_atr": 3.14,
+     "holding_days": 5,
+     "reached_pct": 7.7,
+     "windows": 495
+    },
+    "history": {
+     "signals": 16,
+     "win_pct": 56,
+     "avg_r": 0.25,
+     "best_r": 2.0,
+     "worst_r": -1.0
+    },
+    "kronos": {
+     "expected_r": 0.04,
+     "model_expected_r": 0.12,
+     "target_first_pct": 5,
+     "stop_first_pct": 20,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": 0,
+     "points": [
+      "Kronos: target first in 5% of 20 simulated futures, stop first in 20%, expected +0.04R"
+     ]
+    },
+    "quant_momentum": {
+     "score": -3,
+     "points": [
+      "the same signal on BAC over 2 years: 16 trades, 56% winners, +0.25R on average"
+     ]
+    }
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "IREN",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 13.67,
+   "atr_pct": 12.75,
+   "setups": [],
+   "why_scanned": [
+    "quant momentum signal (quantdesk)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "quant momentum",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 13.67,
+    "stop": 16.28,
+    "target": 8.44,
+    "conviction": 6,
+    "confidence_pct": 38,
+    "horizon": "1-5 days",
+    "reason": "IREN\u2019s short signal is backed by decent history, but the stock jumped 13% in the last five days and Kronos only gives a 25% chance of reaching the deep target\u2014unlikely within the horizon. Quant desk: a momentum signal. the same signal on IREN over 2 years: 25 trades, 60% winners, +0.20R on average; Kronos: target first in 25% of 20 simulated futures, stop first in 25%, expected +0.17R.",
+    "thesis": "A momentum signal on IREN. The same signal on iren over 2 years: 25 trades, 60% winners, +0.20r on average. Kronos: target first in 25% of 20 simulated futures, stop first in 25%, expected +0.17R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": -5.14
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 42.284825
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 12.75
+     },
+     {
+      "fact": "quant_backtest.avg_r",
+      "value": 0.2
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.17
+     }
+    ],
+    "quant_edge_r": 0.14,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "momentum",
+    "seat": "quantdesk",
+    "edge_r": 0.14,
+    "reach": {
+     "target_distance_atr": 3.69,
+     "holding_days": 5,
+     "reached_pct": 1.2,
+     "windows": 495
+    },
+    "history": {
+     "signals": 25,
+     "win_pct": 60,
+     "avg_r": 0.2,
+     "best_r": 2.0,
+     "worst_r": -1.0
+    },
+    "kronos": {
+     "expected_r": 0.17,
+     "model_expected_r": 0.58,
+     "target_first_pct": 25,
+     "stop_first_pct": 25,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -2,
+     "points": [
+      "Kronos: target first in 25% of 20 simulated futures, stop first in 25%, expected +0.17R"
+     ]
+    },
+    "quant_momentum": {
+     "score": -3,
+     "points": [
+      "the same signal on IREN over 2 years: 25 trades, 60% winners, +0.20R on average"
+     ]
+    }
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "CAT",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 574.66,
+   "atr_pct": 4.03,
+   "setups": [],
+   "why_scanned": [
+    "kronos forecast signal (mlquant)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "kronos forecast",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 574.66,
+    "stop": 609.4,
+    "target": 516.76,
+    "conviction": 5,
+    "confidence_pct": 43,
+    "horizon": "1-5 days",
+    "reason": "Quant desk: a strong Kronos forecast. no history for this signal; Kronos: target first in 60% of 20 simulated futures, stop first in 5%, expected +0.37R.",
+    "thesis": "CAT lacks a track record, but Kronos gives a 60% chance of hitting the target before the stop and a strong model\u2011expected R of 1.23; the downtrend aligns with the forecast, making it our only keep. A strong kronos forecast on CAT. No history for this signal. Kronos: target first in 60% of 20 simulated futures, stop first in 5%, expected +0.37R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": 6.94
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 49.880798
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 4.03
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.37
+     }
+    ],
+    "quant_edge_r": 0.14,
+    "plain_english": "Our AI model thinks Caterpillar will likely drop enough to hit the target soon.",
+    "reward_to_risk": 1.67,
+    "expected_r": 0.15
+   },
+   "quant": {
+    "kind": "kronos",
+    "seat": "mlquant",
+    "edge_r": 0.14,
+    "reach": {
+     "target_distance_atr": 2.87,
+     "holding_days": 5,
+     "reached_pct": 6.5,
+     "windows": 495
+    },
+    "history": null,
+    "kronos": {
+     "expected_r": 0.37,
+     "model_expected_r": 1.23,
+     "target_first_pct": 60,
+     "stop_first_pct": 5,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -3,
+     "points": [
+      "Kronos: target first in 60% of 20 simulated futures, stop first in 5%, expected +0.37R"
+     ]
+    }
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 4,
+    "problems": []
+   },
+   "size_multiplier": 0.525,
+   "sizing": {
+    "risk_pct": 1.05,
+    "risk_usd": 81.61,
+    "units": 2.35,
+    "notional_usd": 1350.05
+   },
+   "status": "approved"
+  },
+  {
+   "symbol": "C",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 110.61,
+   "atr_pct": 2.87,
+   "setups": [],
+   "why_scanned": [
+    "quant momentum signal (quantdesk)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "quant momentum",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 110.61,
+    "stop": 115.37,
+    "target": 101.09,
+    "conviction": 5,
+    "confidence_pct": 36,
+    "horizon": "1-5 days",
+    "reason": "C\u2019s short signal shows weak historical edge and Kronos never hits the target first; with the price up 2.72% over five days, the trade offers little upside. Quant desk: a momentum signal. the same signal on C over 2 years: 24 trades, 50% winners, +0.13R on average; Kronos: target first in 0% of 20 simulated futures, stop first in 0%, expected +0.11R.",
+    "thesis": "A momentum signal on C. The same signal on c over 2 years: 24 trades, 50% winners, +0.13r on average. Kronos: target first in 0% of 20 simulated futures, stop first in 0%, expected +0.11R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": -4.05
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 43.247064
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 2.87
+     },
+     {
+      "fact": "quant_backtest.avg_r",
+      "value": 0.13
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.11
+     }
+    ],
+    "quant_edge_r": 0.09,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "momentum",
+    "seat": "quantdesk",
+    "edge_r": 0.09,
+    "reach": {
+     "target_distance_atr": 3.13,
+     "holding_days": 5,
+     "reached_pct": 6.1,
+     "windows": 495
+    },
+    "history": {
+     "signals": 24,
+     "win_pct": 50,
+     "avg_r": 0.13,
+     "best_r": 2.0,
+     "worst_r": -1.0
+    },
+    "kronos": {
+     "expected_r": 0.11,
+     "model_expected_r": 0.37,
+     "target_first_pct": 0,
+     "stop_first_pct": 0,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -4,
+     "points": [
+      "Kronos: target first in 0% of 20 simulated futures, stop first in 0%, expected +0.11R"
+     ]
+    },
+    "quant_momentum": {
+     "score": -3,
+     "points": [
+      "the same signal on C over 2 years: 24 trades, 50% winners, +0.13R on average"
+     ]
+    }
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "PFE",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 25.875,
+   "atr_pct": 2.66,
+   "setups": [],
+   "why_scanned": [
+    "kronos forecast signal (mlquant)"
+   ],
+   "decision": {
+    "decision": "long",
+    "style": "kronos forecast",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 25.88,
+    "stop": 24.84,
+    "target": 27.6,
+    "conviction": 5,
+    "confidence_pct": 41,
+    "horizon": "1-5 days",
+    "reason": "Quant desk: a strong Kronos forecast. no history for this signal; Kronos: target first in 15% of 20 simulated futures, stop first in 10%, expected +0.23R.",
+    "thesis": "PFE is oversold (RSI 31) and Kronos predicts a 3.9% rise, matching our modest target; despite a downtrend, the upside is realistic and the stop is tight. A strong kronos forecast on PFE. No history for this signal. Kronos: target first in 15% of 20 simulated futures, stop first in 10%, expected +0.23R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": -6.05
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 30.99023
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 2.66
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.23
+     }
+    ],
+    "quant_edge_r": 0.08,
+    "plain_english": "Pfizer looks cheap now and could bounce a bit.",
+    "reward_to_risk": 1.65,
+    "expected_r": 0.09
+   },
+   "quant": {
+    "kind": "kronos",
+    "seat": "mlquant",
+    "edge_r": 0.08,
+    "reach": {
+     "target_distance_atr": 2.45,
+     "holding_days": 5,
+     "reached_pct": 10.3,
+     "windows": 495
+    },
+    "history": null,
+    "kronos": {
+     "expected_r": 0.23,
+     "model_expected_r": 0.77,
+     "target_first_pct": 15,
+     "stop_first_pct": 10,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": 5,
+     "points": [
+      "Kronos: target first in 15% of 20 simulated futures, stop first in 10%, expected +0.23R"
+     ]
+    }
+   },
+   "fact_check": {
+    "passed": true,
+    "verified_facts": 4,
+    "problems": []
+   },
+   "size_multiplier": 0.525,
+   "sizing": {
+    "risk_pct": 1.05,
+    "risk_usd": 81.61,
+    "units": 78.48,
+    "notional_usd": 2030.95
+   },
+   "status": "approved"
+  },
+  {
+   "symbol": "MU",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 794.24,
+   "atr_pct": 8.17,
+   "setups": [
+    "strong 20-day move (+15.0%)"
+   ],
+   "why_scanned": [
+    "kronos forecast signal (mlquant)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "kronos forecast",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 794.24,
+    "stop": 891.57,
+    "target": 632.02,
+    "conviction": 5,
+    "confidence_pct": 40,
+    "horizon": "1-5 days",
+    "reason": "MU\u2019s short has no historical backing and the target is far beyond Kronos\u2019s median move; recent strong upside makes the downside risk high. Quant desk: a strong Kronos forecast. no history for this signal; Kronos: target first in 25% of 20 simulated futures, stop first in 15%, expected +0.18R.",
+    "thesis": "A strong kronos forecast on MU. No history for this signal. Kronos: target first in 25% of 20 simulated futures, stop first in 15%, expected +0.18R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": 15.03
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 53.575255
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 8.17
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.18
+     }
+    ],
+    "quant_edge_r": 0.07,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "kronos",
+    "seat": "mlquant",
+    "edge_r": 0.07,
+    "reach": {
+     "target_distance_atr": 2.65,
+     "holding_days": 5,
+     "reached_pct": 10.3,
+     "windows": 495
+    },
+    "history": null,
+    "kronos": {
+     "expected_r": 0.18,
+     "model_expected_r": 0.59,
+     "target_first_pct": 25,
+     "stop_first_pct": 15,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -2,
+     "points": [
+      "Kronos: target first in 25% of 20 simulated futures, stop first in 15%, expected +0.18R"
+     ]
+    }
+   },
+   "status": "pass"
+  },
+  {
+   "symbol": "MUU",
+   "venue": "alpaca",
+   "asset": "stock",
+   "price_at_research": 14.755,
+   "atr_pct": 16.56,
+   "setups": [],
+   "why_scanned": [
+    "kronos forecast signal (mlquant)"
+   ],
+   "decision": {
+    "decision": "short",
+    "style": "kronos forecast",
+    "bucket": "tactical",
+    "order_type": "limit",
+    "expression": "shares",
+    "entry": 14.76,
+    "stop": 18.42,
+    "target": 8.65,
+    "conviction": 5,
+    "confidence_pct": 40,
+    "horizon": "1-5 days",
+    "reason": "MUU shows a downtrend but recent momentum is positive; Kronos gives only a 15% chance of hitting the deep target, so the risk outweighs the reward. Quant desk: a strong Kronos forecast. no history for this signal; Kronos: target first in 15% of 20 simulated futures, stop first in 15%, expected +0.20R.",
+    "thesis": "A strong kronos forecast on MUU. No history for this signal. Kronos: target first in 15% of 20 simulated futures, stop first in 15%, expected +0.20R.",
+    "premortem": {
+     "failure_story": "the signal fails as it does in the losing share of its history",
+     "failure_more_likely": false
+    },
+    "evidence": [
+     {
+      "fact": "technicals.ret_20d",
+      "value": 14.56
+     },
+     {
+      "fact": "technicals.rsi14",
+      "value": 50.139281
+     },
+     {
+      "fact": "technicals.atr_pct",
+      "value": 16.56
+     },
+     {
+      "fact": "kronos_odds.expected_r",
+      "value": 0.2
+     }
+    ],
+    "quant_edge_r": 0.07,
+    "decision_by_desk": "dropped at the quant desk meeting"
+   },
+   "quant": {
+    "kind": "kronos",
+    "seat": "mlquant",
+    "edge_r": 0.07,
+    "reach": {
+     "target_distance_atr": 2.8,
+     "holding_days": 5,
+     "reached_pct": 9.3,
+     "windows": 495
+    },
+    "history": null,
+    "kronos": {
+     "expected_r": 0.2,
+     "model_expected_r": 0.67,
+     "target_first_pct": 15,
+     "stop_first_pct": 15,
+     "paths": 20
+    },
+    "kronos_weight": 0.29
+   },
+   "specialists": {
+    "kronos": {
+     "score": -4,
+     "points": [
+      "Kronos: target first in 15% of 20 simulated futures, stop first in 15%, expected +0.20R"
+     ]
+    }
+   },
+   "status": "pass"
+  }
+ ],
+ "quant_summary": {
+  "markets": 158,
+  "signals": 15,
+  "kronos": 60,
+  "kronos_weight": 0.29,
+  "candidates_with_edge": 8,
+  "pace": {
+   "goal": 30,
+   "placed_today": 0,
+   "expected_by_now": 16,
+   "behind_by": 16
+  },
+  "desk_note": "Arjun: The market is in a relief rally, with cyclical leaders pulling higher, but volatility is low and rate\u2011sensitive sectors remain weak. We're focusing on high\u2011conviction momentum shorts and selective mean\u2011reversion longs while staying flat over the weekend."
+ },
+ "ai_calls": 1,
+ "minutes": 3.5
+}
